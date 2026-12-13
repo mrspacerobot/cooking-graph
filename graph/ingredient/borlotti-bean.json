@@ -35,11 +35,11 @@
     },
     {
       "thing": "ingredient/tinned-chickpeas",
-      "allows": true,
-      "when": ["dish/pasta-e-ceci"],
-      "not_when": [],
-      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
-      "caveat": "Choose cooked, tinned borlotti beans. They can be crushed to thicken the broth and give it a pinker colour and a nuttier taste.",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/pasta-e-ceci"],
+      "ratio": null,
+      "caveat": "Dried borlotti beans need soaking and a long, hard boil. This soup only rinses and warms its beans, so it cannot take them dried.",
       "tier": "drafted"
     }
   ],

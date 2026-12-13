@@ -31,7 +31,7 @@
       "when": ["dish/merluzzo-alla-livornese", "technique/poach-in-sauce"],
       "not_when": [],
       "ratio": null,
-      "caveat": "Choose a mild, firm white fish in thick portions and check it against a trusted guide to doneness.",
+      "caveat": "Choose a mild, firm white fish in thick portions. Thinner pieces need less time in the sauce.",
       "tier": "drafted"
     }
   ],

@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/tuna-melt",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "held-back",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "american",
+  "written_for": "sandwiches",
+  "dish": "tuna melt",
+  "also_called": ["tuna cheese toastie", "tuna melt sandwich"],
+  "techniques": ["drain", "mix filling", "assemble", "grill", "toast"],
+  "ingredients": ["tinned tuna", "mayonnaise", "sweetcorn", "spring onion", "cheddar", "bread", "butter"]
+}

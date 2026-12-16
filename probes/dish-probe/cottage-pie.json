@@ -1,0 +1,23 @@
+{
+  "id": "dish-probe/cottage-pie",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "british",
+  "written_for": "pies",
+  "dish": "cottage pie",
+  "also_called": ["minced beef pie with mashed potato"],
+  "techniques": ["brown mince", "simmer", "boil potato", "mash", "bake"],
+  "ingredients": [
+    "minced beef",
+    "onion",
+    "carrot",
+    "tinned tomato",
+    "beef stock",
+    "worcestershire sauce",
+    "potato",
+    "butter",
+    "milk"
+  ]
+}

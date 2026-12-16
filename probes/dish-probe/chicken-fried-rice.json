@@ -1,0 +1,22 @@
+{
+  "id": "dish-probe/chicken-fried-rice",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "chinese",
+  "written_for": "rice",
+  "dish": "chicken fried rice",
+  "also_called": ["chicken egg fried rice"],
+  "techniques": ["cook rice", "cool rice", "stir fry", "scramble egg", "toss"],
+  "ingredients": [
+    "cooked rice",
+    "chicken breast",
+    "egg",
+    "pea",
+    "carrot",
+    "spring onion",
+    "soy sauce",
+    "vegetable oil"
+  ]
+}

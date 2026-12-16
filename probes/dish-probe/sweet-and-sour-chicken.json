@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/sweet-and-sour-chicken",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "chinese",
+  "written_for": "frying",
+  "dish": "sweet and sour chicken",
+  "also_called": ["sweet and sour chicken balls"],
+  "techniques": ["coat in batter", "deep fry", "simmer sauce", "stir fry", "toss"],
+  "ingredients": ["chicken breast", "pepper", "pineapple", "onion", "ketchup", "vinegar", "sugar", "cornflour", "egg"]
+}

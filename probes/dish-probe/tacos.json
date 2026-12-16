@@ -1,0 +1,22 @@
+{
+  "id": "dish-probe/tacos",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "mexican",
+  "written_for": "tortilla-dishes",
+  "dish": "beef tacos",
+  "also_called": ["minced beef tacos", "taco night"],
+  "techniques": ["brown mince", "fry spices", "warm tortilla", "chop salad", "assemble"],
+  "ingredients": [
+    "minced beef",
+    "taco seasoning",
+    "taco shell",
+    "lettuce",
+    "tomato",
+    "cheddar",
+    "soured cream",
+    "onion"
+  ]
+}

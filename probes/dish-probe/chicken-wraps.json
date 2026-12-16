@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/chicken-wraps",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "american",
+  "written_for": "sandwiches",
+  "dish": "chicken wraps",
+  "also_called": ["chicken salad wrap", "chicken tortilla wrap"],
+  "techniques": ["pan fry", "slice", "season", "warm tortilla", "roll"],
+  "ingredients": ["chicken breast", "flour tortilla", "lettuce", "tomato", "cucumber", "mayonnaise", "cheddar"]
+}

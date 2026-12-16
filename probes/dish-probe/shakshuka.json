@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/shakshuka",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "moroccan",
+  "written_for": "eggs",
+  "dish": "shakshuka",
+  "also_called": ["shakshouka", "chakchouka", "eggs poached in tomato sauce"],
+  "techniques": ["soften onion", "simmer", "poach egg", "fry spices", "reduce sauce"],
+  "ingredients": ["egg", "tinned tomato", "pepper", "onion", "garlic", "cumin", "paprika", "coriander"]
+}

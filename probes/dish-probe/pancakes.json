@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/pancakes",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "british",
+  "written_for": "breakfast-baking",
+  "dish": "pancakes",
+  "also_called": ["crepes", "shrove tuesday pancakes", "thin pancakes"],
+  "techniques": ["whisk batter", "rest batter", "pan fry", "flip", "toss"],
+  "ingredients": ["plain flour", "egg", "milk", "butter", "sugar", "lemon"]
+}

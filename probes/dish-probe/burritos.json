@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/burritos",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "held-back",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "mexican",
+  "written_for": "tortilla-dishes",
+  "dish": "burritos",
+  "also_called": ["bean and rice burrito", "beef burrito"],
+  "techniques": ["cook rice", "fry mince", "warm tortilla", "fold", "roll"],
+  "ingredients": ["flour tortilla", "rice", "black bean", "minced beef", "cheddar", "salsa", "soured cream", "onion"]
+}

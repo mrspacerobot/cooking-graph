@@ -1,0 +1,23 @@
+{
+  "id": "dish-probe/beef-and-broccoli-stir-fry",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "chinese",
+  "written_for": "stir-frying",
+  "dish": "beef and broccoli stir-fry",
+  "also_called": ["beef and broccoli", "broccoli beef"],
+  "techniques": ["slice thinly", "marinate", "blanch", "stir fry", "thicken sauce"],
+  "ingredients": [
+    "beef steak",
+    "broccoli",
+    "garlic",
+    "ginger",
+    "soy sauce",
+    "oyster sauce",
+    "cornflour",
+    "vegetable oil",
+    "rice"
+  ]
+}

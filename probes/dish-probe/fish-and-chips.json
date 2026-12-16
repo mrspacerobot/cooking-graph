@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/fish-and-chips",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "british",
+  "written_for": "frying",
+  "dish": "fish and chips",
+  "also_called": ["battered fish and chips", "chippy tea"],
+  "techniques": ["make batter", "deep fry", "double fry", "season", "drain"],
+  "ingredients": ["white fish", "potato", "plain flour", "sparkling water", "vegetable oil", "salt", "vinegar", "pea"]
+}

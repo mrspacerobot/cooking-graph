@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/chicken-caesar-salad",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "american",
+  "written_for": "salads",
+  "dish": "chicken caesar salad",
+  "also_called": ["caesar salad with chicken"],
+  "techniques": ["pan fry", "slice", "make croutons", "whisk dressing", "toss"],
+  "ingredients": ["chicken breast", "cos lettuce", "parmesan", "bread", "garlic", "anchovy", "mayonnaise", "lemon"]
+}

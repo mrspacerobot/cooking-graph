@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/spaghetti-bolognese",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "italian",
+  "written_for": "pasta-sauces",
+  "dish": "spaghetti bolognese",
+  "also_called": ["spag bol"],
+  "techniques": ["brown mince", "soften onion", "simmer", "boil pasta", "reduce sauce"],
+  "ingredients": ["minced beef", "onion", "carrot", "garlic", "tinned tomato", "tomato puree", "spaghetti", "red wine"]
+}

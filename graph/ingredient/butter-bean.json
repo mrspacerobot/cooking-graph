@@ -32,6 +32,15 @@
       "ratio": null,
       "caveat": "They are larger and creamier and can fall apart if cooked hard.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/tinned-chickpeas",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/pasta-e-ceci"],
+      "ratio": null,
+      "caveat": "Dried butter beans need soaking and a long simmer. This soup only rinses and warms its beans, so it cannot take them dried.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

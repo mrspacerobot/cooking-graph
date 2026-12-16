@@ -32,6 +32,15 @@
       "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
       "caveat": "It is creamier and milder.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/tinned-chickpeas",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/pasta-e-ceci"],
+      "ratio": null,
+      "caveat": "Dried borlotti beans need soaking and a long, hard boil. This soup only rinses and warms its beans, so it cannot take them dried.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

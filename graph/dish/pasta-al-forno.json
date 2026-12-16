@@ -1,7 +1,7 @@
 {
   "id": "dish/pasta-al-forno",
   "tier": "drafted",
-  "names": {"en": "Pasta al forno", "it": "pasta al forno"},
+  "names": {"en": "Pasta bake", "it": "pasta al forno"},
   "aliases": {"en": ["baked pasta", "italian pasta bake", "baked rigatoni"]},
   "is": "Short pasta boiled short, mixed with a tomato and minced meat sauce and Parmesan, layered with mozzarella and baked until bubbling and golden. A southern Italian family dish for Sundays and leftovers alike.",
   "parts": [
@@ -37,5 +37,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

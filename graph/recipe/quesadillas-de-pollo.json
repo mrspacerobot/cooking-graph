@@ -1,8 +1,8 @@
 {
   "id": "recipe/quesadillas-de-pollo",
   "tier": "drafted",
-  "names": {"en": "Quesadillas de pollo"},
-  "aliases": {},
+  "names": {"en": "Chicken quesadillas"},
+  "aliases": {"en": ["Quesadillas de pollo"]},
   "makes": "dish/quesadillas-de-pollo",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

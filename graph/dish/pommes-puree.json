@@ -1,7 +1,7 @@
 {
   "id": "dish/pommes-puree",
   "tier": "drafted",
-  "names": {"en": "Pommes purée", "fr": "Pommes purée"},
+  "names": {"en": "Creamy mashed potatoes", "fr": "Pommes purée"},
   "aliases": {},
   "is": "The French side dish of potatoes boiled in salted water, dried over the heat, crushed hot and beaten smooth with butter and warm, nutmeg-scented milk. This dish gives the whole order of the work, which the bare preparation does not.",
   "parts": [
@@ -19,5 +19,6 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

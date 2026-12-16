@@ -1,8 +1,8 @@
 {
   "id": "dish/khao-pad",
   "tier": "drafted",
-  "names": {"en": "Khao pad", "th": "ข้าวผัด", "th-Latn": "Khao phat"},
-  "aliases": {"en": ["Khao phat", "Khao pad gai", "Thai fried rice", "khao pad kai"]},
+  "names": {"en": "Thai fried rice", "th": "ข้าวผัด", "th-Latn": "Khao phat"},
+  "aliases": {"en": ["Khao pad", "Khao phat", "Khao pad gai", "khao pad kai"]},
   "is": "Thai fried rice: cold cooked jasmine rice stir-fried with garlic, onion, chicken and egg, seasoned with fish sauce and a little soy sauce, and served with lime, cucumber and spring onion.",
   "parts": [
     {
@@ -58,5 +58,6 @@
   "belongs_to": [
     {"thing": "cuisine/thai", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

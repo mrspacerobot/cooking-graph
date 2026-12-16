@@ -22,5 +22,6 @@
     {"thing": "technique/blanch", "tier": "drafted"}
   ],
   "belongs_to": [],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

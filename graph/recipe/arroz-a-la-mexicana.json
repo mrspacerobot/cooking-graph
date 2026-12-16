@@ -1,8 +1,8 @@
 {
   "id": "recipe/arroz-a-la-mexicana",
   "tier": "drafted",
-  "names": {"en": "Arroz a la mexicana"},
-  "aliases": {},
+  "names": {"en": "Mexican rice"},
+  "aliases": {"en": ["Arroz a la mexicana"]},
   "makes": "dish/arroz-a-la-mexicana",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

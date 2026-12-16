@@ -1,8 +1,8 @@
 {
   "id": "dish/gratin-dauphinois",
   "tier": "drafted",
-  "names": {"en": "Gratin dauphinois", "fr": "Gratin dauphinois"},
-  "aliases": {"en": ["potato gratin", "dauphinoise potatoes"]},
+  "names": {"en": "Potato gratin", "fr": "Gratin dauphinois"},
+  "aliases": {"en": ["dauphinoise potatoes"]},
   "is": "Thinly sliced potatoes baked slowly in cream and milk scented with garlic, until they are tender all the way and the top is golden. The classic has no cheese, and many cooks add some.",
   "parts": [
     {"id": "potato", "role": "main", "options": ["ingredient/potato"], "optional": false, "tier": "drafted"},
@@ -22,6 +22,7 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q1647122", "tier": "sourced"}
   ]

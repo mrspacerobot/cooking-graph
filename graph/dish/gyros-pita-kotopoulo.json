@@ -1,10 +1,8 @@
 {
   "id": "dish/gyros-pita-kotopoulo",
   "tier": "drafted",
-  "names": {"en": "Gyros pita kotopoulo", "el": "Γύρος πίτα κοτόπουλο", "el-Latn": "Gyros pita kotopoulo"},
-  "aliases": {
-    "en": ["homemade chicken gyros", "chicken gyros pita", "greek chicken gyro wrap", "chicken gyros", "chicken gyro"]
-  },
+  "names": {"en": "Chicken gyros", "el": "Γύρος πίτα κοτόπουλο", "el-Latn": "Gyros pita kotopoulo"},
+  "aliases": {"en": ["homemade chicken gyros", "chicken gyros pita", "greek chicken gyro wrap", "chicken gyro"]},
   "is": "Chicken marinated in yogurt, garlic, paprika, oregano and lemon, cooked in a hot pan until charred at the edges and sliced, then wrapped in a warm pita with tomato, onion and chips. A home version of the street food cooked on a vertical spit.",
   "parts": [
     {
@@ -61,5 +59,6 @@
   "belongs_to": [
     {"thing": "cuisine/greek", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

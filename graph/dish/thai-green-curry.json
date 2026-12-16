@@ -86,5 +86,6 @@
   "belongs_to": [
     {"thing": "cuisine/thai", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

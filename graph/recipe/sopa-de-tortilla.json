@@ -1,8 +1,8 @@
 {
   "id": "recipe/sopa-de-tortilla",
   "tier": "drafted",
-  "names": {"en": "Sopa de tortilla"},
-  "aliases": {},
+  "names": {"en": "Tortilla soup"},
+  "aliases": {"en": ["Sopa de tortilla"]},
   "makes": "dish/sopa-de-tortilla",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

@@ -1,8 +1,8 @@
 {
   "id": "dish/cannelloni-ricotta-e-spinaci",
   "tier": "drafted",
-  "names": {"en": "Cannelloni ricotta e spinaci", "it": "cannelloni ricotta e spinaci"},
-  "aliases": {"en": ["spinach and ricotta cannelloni", "cannelloni", "ricotta and spinach cannelloni"]},
+  "names": {"en": "Spinach and ricotta cannelloni", "it": "cannelloni ricotta e spinaci"},
+  "aliases": {"en": ["cannelloni", "ricotta and spinach cannelloni"]},
   "is": "Pasta tubes filled with ricotta, spinach, Parmesan and nutmeg, laid on a simple tomato sauce, buried in béchamel and baked until golden.",
   "parts": [
     {"id": "pasta", "role": "main", "options": ["ingredient/cannelloni"], "optional": false, "tier": "drafted"},
@@ -26,5 +26,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

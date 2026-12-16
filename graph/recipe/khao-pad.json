@@ -1,8 +1,8 @@
 {
   "id": "recipe/khao-pad",
   "tier": "drafted",
-  "names": {"en": "Khao pad", "th": "ข้าวผัด", "th-Latn": "Khao phat"},
-  "aliases": {},
+  "names": {"en": "Thai fried rice", "th": "ข้าวผัด", "th-Latn": "Khao phat"},
+  "aliases": {"en": ["Khao pad"]},
   "makes": "dish/khao-pad",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

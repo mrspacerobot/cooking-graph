@@ -1,9 +1,9 @@
 {
   "id": "dish/murgh-curry",
   "tier": "drafted",
-  "names": {"en": "Murgh curry"},
+  "names": {"en": "Chicken curry"},
   "aliases": {
-    "en": ["simple chicken curry", "home-style chicken curry", "chicken curry", "murgh ka salan", "murg curry"]
+    "en": ["Murgh curry", "simple chicken curry", "home-style chicken curry", "murgh ka salan", "murg curry"]
   },
   "is": "Everyday home chicken curry: pieces of chicken cooked in a gravy of onion fried golden, ginger, garlic, ground spices and tomato cooked down until the oil separates, then simmered with a little water and finished with garam masala and fresh coriander.",
   "parts": [
@@ -73,5 +73,6 @@
   "belongs_to": [
     {"thing": "cuisine/indian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

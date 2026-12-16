@@ -1,7 +1,7 @@
 {
   "id": "recipe/torta-di-mele",
   "tier": "drafted",
-  "names": {"en": "Torta di mele", "it": "Torta di mele"},
+  "names": {"en": "Italian apple cake", "it": "Torta di mele"},
   "aliases": {},
   "makes": "dish/torta-di-mele",
   "yields": {"value": 8, "unit": "serving"},

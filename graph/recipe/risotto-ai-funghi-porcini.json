@@ -1,7 +1,7 @@
 {
   "id": "recipe/risotto-ai-funghi-porcini",
   "tier": "drafted",
-  "names": {"en": "Risotto ai funghi porcini", "fr": "Risotto aux cèpes"},
+  "names": {"en": "Porcini mushroom risotto", "fr": "Risotto aux cèpes", "it": "Risotto ai funghi porcini"},
   "aliases": {},
   "makes": "dish/risotto-ai-funghi-porcini",
   "yields": {"value": 4, "unit": "serving"},

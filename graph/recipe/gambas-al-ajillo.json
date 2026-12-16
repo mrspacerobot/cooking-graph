@@ -1,7 +1,7 @@
 {
   "id": "recipe/gambas-al-ajillo",
   "tier": "drafted",
-  "names": {"en": "Gambas al ajillo"},
+  "names": {"en": "Garlic prawns", "es": "Gambas al ajillo"},
   "aliases": {},
   "makes": "dish/gambas-al-ajillo",
   "yields": {"value": 4, "unit": "serving"},

@@ -1,8 +1,8 @@
 {
   "id": "recipe/saumon-a-l-unilaterale",
   "tier": "drafted",
-  "names": {"en": "Saumon à l'unilatérale"},
-  "aliases": {},
+  "names": {"en": "Pan-seared salmon"},
+  "aliases": {"en": ["Saumon à l'unilatérale"]},
   "makes": "dish/saumon-a-l-unilaterale",
   "yields": {"value": 2, "unit": "serving"},
   "ingredients": [

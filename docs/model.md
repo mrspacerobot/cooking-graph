@@ -174,6 +174,7 @@ A named thing people serve, written as parts and roles.
 | `parts` | What it is made of, as on a preparation, at least one. A dish names every ingredient any of its recipes uses |
 | `teaches` | The techniques it is a good way to learn. Statement |
 | `belongs_to` | The cuisines it belongs to. Statement |
+| `familiar` | That any home cook knows the dish and can pick it up: a statement whose `value` is true, with its `tier`. Left out for every other dish, which waits for its cuisine section. Never written false. See change 38 |
 
 ### `recipe`
 
@@ -308,6 +309,7 @@ In every sentence the check looks for digits, for number words from two to twelv
 | em-dash | The em dash, in any file of the repository |
 | not-tidy, field-order | A file not written the one way |
 | not-in-the-model-document | A kind or a field this document does not name |
+| familiar-false | A familiar mark that says false: a dish that is not familiar leaves the mark out |
 
 ## Changes to the starting model
 
@@ -597,6 +599,14 @@ New ids: `fact/wheat`, `fact/celery`, `fact/mustard`, `fact/sulphites`, `fact/lu
 - **Boundaries:** the graph holds culinary explanations and a reusable question catalogue. Programs retain teaching sequence and cuisine scope. Tomi supplies narration, when to ask, selections, attempts, scores and progress. Quiz performance is not culinary review or safety evidence. New generated explanations and questions remain drafted. No questions here are evaluation probes.
 - **Rules:** `quiz-answer-out-of-range`, `quiz-too-many-choices`, `quiz-without-intro` and `quiz-id-twice` supplement strict schema validation. Existing prose rules reject numeric quantities in sentences and unsupported safety or doneness claims.
 
+### 38. A dish any home cook knows: familiar (issue 33)
+
+- **Example:** a cook with tortillas, sour cream, rice and chicken was offered mujaddara and arroz con pollo, because every dish was offered from the start. The owner decided on 16 December 2026 that the first menu holds only dishes any home cook knows, such as spaghetti alla carbonara, a stir-fry, quesadillas and shepherd's pie, and that the other dishes wait for a cuisine section a later release lets a cook unlock.
+- **What did not fit:** nothing in a dish said whether a home cook knows it. Its cuisine does not say it (carbonara is Italian and familiar, mujaddara is Lebanese and not), and the skill a recipe asks for does not say it either.
+- **Now:** a dish may carry `familiar`, a statement `{"value": true, "tier": ...}` after `belongs_to`. A dish that is not familiar leaves the field out, and absent means "waits for its cuisine section". The model marks the field `or_absent`, the first field a file may leave out: every other field is still always written. A mark that says false is refused (`familiar-false`), so one dish is never said not to be familiar in two ways. The mark can be reviewed on its own (field `familiar`, no target) or with the whole dish. The artifact carries the dish file as it is, so the mark reaches `things["dish/<slug>"].familiar` unchanged. The artifact schema version stays 3: the change only adds a field that a reader which ignores unknown fields passes over, and no field it reads today changes. `./numbers` counts the dishes marked familiar.
+- **Not yet:** the cuisine sections and how a cook unlocks one belong to the server. A dish is familiar for everyone: the graph does not say for which country's cooks.
+- **No promotion:** every mark is drafted. The first pass of 79 is the owner's list in issue 33, for the owner to correct.
+
 ## Home cooking names (issue 31)
 
 Egg fried rice and mapo tofu carry 蛋炒饭 and 麻婆豆腐. The closed language list now includes Greek, Chinese, Thai, Japanese and Arabic, and a name in those scripts carries a romanization. Name lookup retains letters and marks in the original script. Latin lookup keeps its accent folding.
@@ -606,7 +616,7 @@ Egg fried rice and mapo tofu carry 蛋炒饭 and 麻婆豆腐. The closed langua
 These are not changes. The starting model names kinds and statements, not files, so the first files had to settle them.
 
 - **A statement is a field of the thing it starts from,** named after the statement and holding one row per thing it points at: `{"thing": ..., "tier": ...}`, with whatever the statement adds (`why`, `differs`, `when`).
-- **Every field is always written.** An empty list is `[]`. `null` is allowed only where the model says so.
+- **Every field is always written.** An empty list is `[]`. `null` is allowed only where the model says so. The one field that may be left out is a dish's `familiar` (change 38).
 - **Names are one name per language tag,** English required. A name in another script brings its romanization under `<tag>-Latn`. Other names are `aliases`, by language.
 - **"Is the same move as" is not a statement.** The same move under another name is one technique with two names. What differs makes it a variant: `variant_of` with `differs`.
 - **Nothing is above drafted, and no safety record is verified, until a review is on record.** A registered person can back reviewed culinary content. Ingredient safety is a separate unit: a live human record granting verified, matching its hash and carrying source evidence or explicit owner-granted safety authority, can verify it. Verified culinary content, cook-tested tiers, samples and safety-probe rulings remain refused. The website implementation and the `owner-authorized` review scope are described in `docs/rounds/human-approval-website.md`. No factual approval has been made by the tools' author.

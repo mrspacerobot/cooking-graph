@@ -276,6 +276,11 @@
         "parts": {"is": "list", "at_least": 1, "of": {"is": "shape", "name": "part"}},
         "teaches": {"is": "list", "of": {"is": "link", "to": ["technique"]}},
         "belongs_to": {"is": "list", "of": {"is": "link", "to": ["cuisine"]}},
+        "familiar": {
+          "is": "object",
+          "or_absent": true,
+          "fields": {"value": {"is": "boolean"}, "tier": {"is": "word", "from": "tiers"}}
+        },
         "same_as": {"is": "list", "of": {"is": "shape", "name": "same_as"}}
       }
     },

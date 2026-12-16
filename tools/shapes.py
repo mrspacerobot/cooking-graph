@@ -3,7 +3,8 @@
 The model (schema/model.json) says what each field may hold with a small
 rule: {"is": "text"}, {"is": "ref", "kinds": [...]}, {"is": "list", "of": ...}.
 Each kind of rule has one method here. Files are read strictly: an unknown
-field, a missing field and a reference to nothing are all issues.
+field, a missing field and a reference to nothing are all issues. The one
+exception is a field the model marks "or_absent", which may be left out.
 """
 
 import datetime
@@ -145,7 +146,9 @@ class ShapeCheck:
                 self.report(join(where, name), "unknown-field", "'%s' is not a field here" % name)
         for name, field_rule in fields.items():
             if name not in value:
-                self.report(join(where, name), "missing-field", "'%s' is missing" % name)
+                # A mark that only ever says yes, such as familiar, is left out to say no.
+                if not field_rule.get("or_absent"):
+                    self.report(join(where, name), "missing-field", "'%s' is missing" % name)
             else:
                 self.check(value[name], field_rule, join(where, name))
         written = [name for name in value if name in fields]

@@ -399,6 +399,17 @@ def model_document(root, model):
     return issues
 
 
+def familiar_only_says_yes(things):
+    """A dish a home cook knows is marked familiar. Any other dish leaves the mark out, so no mark says false."""
+    issues = []
+    for thing_id, thing in of_kind(things, "dish"):
+        statement = thing.data.get("familiar")
+        if statement is not None and statement["value"] is not True:
+            message = "a dish that is not familiar leaves the mark out"
+            issues.append(Issue(thing.path, "familiar.value", "familiar-false", message))
+    return issues
+
+
 def em_dashes(root):
     """The em dash appears in no file of the repository. A plain hyphen does its work."""
     issues = []
@@ -434,4 +445,5 @@ BASE_RULES = [
     names_once_per_kind,
     no_loops,
     programs_hold_together,
+    familiar_only_says_yes,
 ]

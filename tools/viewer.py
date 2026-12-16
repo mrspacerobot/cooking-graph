@@ -40,7 +40,8 @@ def references(value, rule, model, path=()):
             yield from references(item, rule["of"], model, path)
     else:
         for field, nested in object_fields(rule, model).items():
-            yield from references(value[field], nested, model, path + (field,))
+            if field in value:  # a field the model lets be left out may be absent
+                yield from references(value[field], nested, model, path + (field,))
 
 
 def edges_for(thing, model):

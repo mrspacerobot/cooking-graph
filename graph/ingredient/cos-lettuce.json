@@ -26,7 +26,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/lettuce",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Its leaves are crisper and sturdier, with a juicy rib, and wilt more slowly.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

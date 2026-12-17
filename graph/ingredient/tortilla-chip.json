@@ -33,7 +33,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/corn-tortilla",
+      "allows": true,
+      "when": ["technique/fry-tortilla-strips"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "They are already fried and salted, so skip the frying and salt the soup less.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [
     {"thing": "cuisine/mexican", "tier": "drafted"}
   ],

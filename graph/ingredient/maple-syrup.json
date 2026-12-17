@@ -21,7 +21,26 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/honey",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/fry-briouats"],
+      "ratio": null,
+      "caveat": "It is too thin to cling to the hot pastry, so it runs off or soaks in and leaves it soggy.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/sugar",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/burn-a-sugar-crust", "technique/make-a-caramel", "technique/whisk-to-the-ribbon"],
+      "ratio": null,
+      "caveat": "It is a liquid with no crystals, so it neither caramelises like dry sugar nor whips into a thick foam with eggs.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [
     {"thing": "cuisine/american", "tier": "drafted"}
   ],

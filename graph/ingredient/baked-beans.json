@@ -58,7 +58,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/white-beans",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/piyaz", "technique/soak", "technique/toss"],
+      "ratio": null,
+      "caveat": "They are already soft and sweet in tomato sauce, so they break up in a long simmer and sweeten the dish.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [
     {"thing": "cuisine/british", "tier": "drafted"}
   ],

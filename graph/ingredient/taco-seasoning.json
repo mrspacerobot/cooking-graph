@@ -35,7 +35,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/chili-powder",
+      "allows": true,
+      "when": ["technique/bloom-ground-spices"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It holds salt and often starch, so salt the dish only after tasting, and the sauce thickens a little more.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [
     {"thing": "cuisine/american", "tier": "drafted"}
   ],

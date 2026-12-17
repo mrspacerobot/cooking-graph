@@ -23,7 +23,29 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/jasmine-rice",
+      "allows": true,
+      "when": ["dish/khao-pad", "technique/toss"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It may lack the floral smell of jasmine rice; chilled overnight it fries into separate grains.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/rice",
+      "allows": false,
+      "when": [],
+      "not_when": [
+        "technique/cook-a-paella", "technique/cook-pilaf", "technique/cook-rice-with-lentils", "technique/cook-sutlac",
+        "technique/roll", "technique/soak-rice"
+      ],
+      "ratio": null,
+      "caveat": "It is already cooked, so it turns to mush instead of taking up the liquid and its flavour.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

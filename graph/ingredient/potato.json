@@ -32,6 +32,15 @@
       "ratio": null,
       "caveat": "It makes a smoother, milder thickener.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/baking-potato",
+      "allows": true,
+      "when": ["technique/bake"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Choose large, floury ones; a waxy kind bakes dense and moist inside, and small ones cook sooner.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

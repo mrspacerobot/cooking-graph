@@ -33,7 +33,26 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/corn-tortilla",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/fry-tortilla-strips", "technique/roll"],
+      "ratio": null,
+      "caveat": "It is already crisp and bent into shape, so it cracks instead of rolling around a filling.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/tortilla-chip",
+      "allows": true,
+      "when": ["technique/layer"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Break it into large pieces; they are thicker and curved, so the cheese sits less evenly.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

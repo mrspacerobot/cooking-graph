@@ -25,7 +25,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/potato",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/pulpo-a-la-gallega", "dish/salade-piemontaise", "dish/tartiflette"],
+      "ratio": null,
+      "caveat": "Its floury flesh crumbles when it is boiled and cut, so the pieces do not hold their shape.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

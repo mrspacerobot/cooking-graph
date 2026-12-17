@@ -29,7 +29,17 @@
     ],
     "note": "Whether a trace of alcohol in vinegar counts is for a person to decide."
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/jalapeno",
+      "allows": true,
+      "when": ["technique/garnish", "technique/plate"],
+      "not_when": ["technique/stuff"],
+      "ratio": null,
+      "caveat": "It is softer, sour and salty, so it cuts through rich toppings but loses the fresh crunch.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

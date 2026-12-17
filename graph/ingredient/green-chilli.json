@@ -41,6 +41,15 @@
       "ratio": null,
       "caveat": "Use a small, hot green chilli and pound it with the garlic. Larger mild chillies give a grassier paste and less heat.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/jalapeno",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is thinner-walled and often hotter, with less crunch.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

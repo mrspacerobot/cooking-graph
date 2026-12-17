@@ -32,6 +32,15 @@
       "ratio": null,
       "caveat": "The paste is hotter and duller in colour, so use much less.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/taco-seasoning",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/bloom-ground-spices"],
+      "ratio": null,
+      "caveat": "It is pure ground chilli, far hotter and without the cumin, garlic and salt of the blend.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

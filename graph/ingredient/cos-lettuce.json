@@ -1,0 +1,32 @@
+{
+  "id": "ingredient/cos-lettuce",
+  "tier": "drafted",
+  "names": {"en": "Romaine lettuce", "fr": "Laitue romaine", "es": "Lechuga romana", "it": "Lattuga romana"},
+  "aliases": {"en": ["cos lettuce", "romaine", "romaine hearts", "cos lettuce hearts"]},
+  "plurals": {"en": "Romaine lettuces", "fr": "Laitues romaines", "es": "Lechugas romanas", "it": "Lattughe romane"},
+  "uncountable": false,
+  "is_a": [
+    {"thing": "ingredient/lettuce", "tier": "drafted"}
+  ],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/leafy-greens", "tier": "drafted"},
+    {"thing": "group/salad-leaves", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A long head of crisp, upright leaves with a juicy rib down each. It stays crunchy under a thick, creamy dressing where softer leaves go limp. The pale inner leaves are the sweetest.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [],
+  "same_as": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ingredient/tortilla-chip",
+  "tier": "drafted",
+  "names": {"en": "Tortilla chip", "es": "Totopo"},
+  "aliases": {"en": ["tortilla chips", "nacho chips"]},
+  "plurals": {"en": "Tortilla chips", "es": "Totopos"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/breads", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "Wedges of corn tortilla fried or baked crisp and salted. Under melting cheese they stay crisp at the top and soften where sauce or a wet topping sits on them, and their thin edges brown fast under a grill.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {
+        "fact": "fact/wheat",
+        "basis": "Recorded strictly: some brands are made with part wheat flour or fried alongside wheat.",
+        "certain": false
+      },
+      {
+        "fact": "fact/gluten",
+        "basis": "Recorded strictly: some brands are made with part wheat flour or fried alongside wheat.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "same_as": []
+}

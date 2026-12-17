@@ -1,0 +1,99 @@
+{
+  "id": "recipe/chicken-wraps",
+  "tier": "drafted",
+  "names": {"en": "Chicken wraps"},
+  "aliases": {},
+  "makes": "dish/chicken-wraps",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/chicken-breast", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "chicken"},
+    {"thing": "ingredient/oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/smoked-paprika", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "spice"},
+    {"thing": "ingredient/salt", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {"thing": "ingredient/flour-tortilla", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "tortillas"},
+    {
+      "thing": "ingredient/lettuce",
+      "amount": {"value": 0.5, "unit": "piece"},
+      "forms": ["form/shredded"],
+      "part": "lettuce"
+    },
+    {"thing": "ingredient/tomato", "amount": {"value": 2, "unit": "piece"}, "forms": ["form/sliced"], "part": "tomato"},
+    {
+      "thing": "ingredient/cucumber",
+      "amount": {"value": 0.25, "unit": "piece"},
+      "forms": ["form/sliced"],
+      "part": "cucumber"
+    },
+    {
+      "thing": "ingredient/cheddar",
+      "amount": {"value": 60, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    },
+    {"thing": "preparation/mayonnaise", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "sauce"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/chefs-knife", "equipment/cutting-board", "equipment/tongs"
+  ],
+  "steps": [
+    {
+      "technique": "technique/season",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": ["ingredient/oil", "ingredient/smoked-paprika", "ingredient/salt", "ingredient/black-pepper"],
+      "text": "Slice each {chicken} in half through its thickness, so that you have thin, even fillets. Rub them with the {oil}, the {spice}, the {salt} and the {black-pepper}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sear",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": [],
+      "text": "Heat a frying pan over a medium-high heat. Lay in the {chicken:plural} and cook without moving them until golden underneath, then turn them and cook the other side. Check the thickest piece against a trusted guide to doneness.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/rest",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": [],
+      "text": "Move the {chicken:plural} to a board and let them rest, then slice them into strips.",
+      "time": {"from": 3, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/griddle",
+      "works_on": ["ingredient/flour-tortilla"],
+      "with": [],
+      "text": "Wipe out the pan and warm the {tortillas:plural} one at a time over a medium heat until soft and pliable. Keep them wrapped in a clean cloth.",
+      "time": {"from": 30, "to": 60, "unit": "second"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/roll",
+      "works_on": ["ingredient/flour-tortilla"],
+      "with": [
+        "ingredient/chicken-breast", "ingredient/lettuce", "ingredient/tomato", "ingredient/cucumber",
+        "ingredient/cheddar", "preparation/mayonnaise"
+      ],
+      "text": "Spread each warm {tortillas} with a spoonful of the {sauce}. Lay the {lettuce}, the {tomato:plural}[cucumber: , the {cucumber}] and the strips of {chicken} in a line just below the middle[cheese: and scatter over the {cheese}]. Fold the bottom edge over the filling, fold in the sides and roll up firmly. Cut each wrap in half on the slant and serve.",
+      "time": null,
+      "temperature": null,
+      "safety_points": ["raw-or-lightly-cooked-egg"],
+      "makes": []
+    }
+  ]
+}

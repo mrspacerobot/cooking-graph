@@ -1,0 +1,39 @@
+{
+  "id": "dish/french-toast",
+  "tier": "drafted",
+  "names": {"en": "French toast", "fr": "Pain perdu"},
+  "aliases": {"en": ["pain perdu", "lost bread", "eggy bread"], "fr": ["pain doré"]},
+  "is": "Slices of day-old bread soaked in sweetened egg and milk, then fried in butter until golden outside and soft as custard within. The French name means lost bread, for the stale loaf it saves. Served warm with syrup, honey or a dusting of sugar.",
+  "parts": [
+    {
+      "id": "bread",
+      "role": "main",
+      "options": ["ingredient/stale-bread", "ingredient/bread", "ingredient/sandwich-bread"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "egg", "role": "base", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
+    {"id": "milk", "role": "liquid", "options": ["ingredient/milk"], "optional": false, "tier": "drafted"},
+    {"id": "sugar", "role": "sweetener", "options": ["ingredient/sugar"], "optional": false, "tier": "drafted"},
+    {"id": "cinnamon", "role": "seasoning", "options": ["ingredient/cinnamon"], "optional": true, "tier": "drafted"},
+    {"id": "vanilla", "role": "seasoning", "options": ["ingredient/vanilla"], "optional": true, "tier": "drafted"},
+    {"id": "butter", "role": "fat", "options": ["ingredient/butter"], "optional": false, "tier": "drafted"},
+    {
+      "id": "topping",
+      "role": "topping",
+      "options": ["ingredient/maple-syrup", "ingredient/honey"],
+      "optional": true,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/whisk", "tier": "drafted"},
+    {"thing": "technique/soak", "tier": "drafted"},
+    {"thing": "technique/pan-fry", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/french", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dish/chicken-wraps",
+  "tier": "drafted",
+  "names": {"en": "Chicken wraps"},
+  "aliases": {"en": ["chicken salad wrap", "chicken tortilla wrap", "chicken wrap"]},
+  "is": "Strips of chicken breast seasoned with paprika and pan-fried, rolled in warm flour tortillas with shredded lettuce, sliced tomato and cucumber, cheese and a creamy sauce.",
+  "parts": [
+    {"id": "tortillas", "role": "base", "options": ["ingredient/flour-tortilla"], "optional": false, "tier": "drafted"},
+    {"id": "chicken", "role": "main", "options": ["ingredient/chicken-breast"], "optional": false, "tier": "drafted"},
+    {
+      "id": "oil",
+      "role": "fat",
+      "options": ["ingredient/oil", "ingredient/olive-oil"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "spice",
+      "role": "seasoning",
+      "options": ["ingredient/smoked-paprika", "ingredient/paprika"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "lettuce",
+      "role": "filling",
+      "options": ["ingredient/lettuce", "ingredient/cos-lettuce"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "tomato", "role": "filling", "options": ["ingredient/tomato"], "optional": false, "tier": "drafted"},
+    {"id": "cucumber", "role": "filling", "options": ["ingredient/cucumber"], "optional": true, "tier": "drafted"},
+    {"id": "cheese", "role": "filling", "options": ["ingredient/cheddar"], "optional": true, "tier": "drafted"},
+    {
+      "id": "sauce",
+      "role": "sauce",
+      "options": ["preparation/mayonnaise", "ingredient/sour-cream"],
+      "optional": false,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/sear", "tier": "drafted"},
+    {"thing": "technique/rest", "tier": "drafted"},
+    {"thing": "technique/griddle", "tier": "drafted"},
+    {"thing": "technique/roll", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

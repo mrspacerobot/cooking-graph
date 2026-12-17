@@ -1,0 +1,113 @@
+{
+  "id": "recipe/sweet-and-sour-chicken",
+  "tier": "drafted",
+  "names": {"en": "Sweet and sour chicken"},
+  "aliases": {},
+  "makes": "dish/sweet-and-sour-chicken",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/chicken-thigh", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "chicken"},
+    {"thing": "ingredient/egg", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "egg"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 60, "unit": "gram"}, "forms": [], "part": "coating"},
+    {"thing": "ingredient/oil", "amount": {"value": 500, "unit": "millilitre"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/onion", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "onion"},
+    {"thing": "ingredient/bell-pepper", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "pepper"},
+    {"thing": "ingredient/pineapple", "amount": {"value": 430, "unit": "gram"}, "forms": [], "part": "pineapple"},
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": [], "part": "garlic"},
+    {"thing": "ingredient/ketchup", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "ketchup"},
+    {"thing": "ingredient/rice-vinegar", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "vinegar"},
+    {"thing": "ingredient/sugar", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "sugar"},
+    {"thing": "ingredient/soy-sauce", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "soy"},
+    {"thing": "ingredient/water", "amount": {"value": 100, "unit": "millilitre"}, "forms": [], "part": "water"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 8, "unit": "gram"}, "forms": [], "part": "thickener"}
+  ],
+  "equipment": [
+    "equipment/wok", "equipment/spatula", "equipment/mixing-bowl", "equipment/slotted-spoon", "equipment/thermometer",
+    "equipment/chefs-knife", "equipment/cutting-board", "equipment/stovetop"
+  ],
+  "steps": [
+    {
+      "technique": "technique/cut-into-small-pieces",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": [],
+      "text": "Cut the boneless {chicken:plural} into bite-sized pieces.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/dip-in-egg",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": ["ingredient/egg"],
+      "text": "Beat the {egg} in a bowl and turn the pieces in it until they are coated all over.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/coat-in-starch",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": ["ingredient/cornstarch"],
+      "text": "Lift the pieces out, let the extra {egg} drip off, and toss them in the {coating} until each one is well coated. Coat them just before frying.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/dice",
+      "works_on": ["ingredient/onion", "ingredient/bell-pepper"],
+      "with": ["ingredient/pineapple"],
+      "text": "Cut the {onion} and the seeded {pepper:plural} into bite-sized squares. Drain the {pineapple}, keeping any juice, and cut it into chunks if it is whole. [garlic: Finely chop the {garlic}.]",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/deep-fry",
+      "works_on": [],
+      "with": ["ingredient/oil", "ingredient/chicken-thigh"],
+      "text": "Heat the {oil} in a wok. Fry the pieces in small batches, turning them, until the coating is crisp and golden. Lift them out onto kitchen paper. Cut into the thickest piece and check it against a trusted guide to doneness.",
+      "time": {"from": 5, "to": 6, "unit": "minute"},
+      "temperature": {"value": 180, "unit": "celsius"},
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": ["ingredient/bell-pepper"],
+      "with": ["ingredient/oil", "ingredient/onion", "ingredient/garlic", "ingredient/pineapple"],
+      "text": "Pour off all but a spoonful of the {oil}. Stir-fry the {onion} and the {pepper:plural} [garlic: with the {garlic}] over high heat until they are just tender but still crisp, then add the {pineapple}.",
+      "time": {"from": 2, "to": 3, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/thicken",
+      "works_on": [],
+      "with": [
+        "ingredient/ketchup", "ingredient/rice-vinegar", "ingredient/sugar", "ingredient/soy-sauce", "ingredient/water",
+        "ingredient/cornstarch"
+      ],
+      "text": "Mix the {ketchup}, the {vinegar}, the {sugar}, the {soy}, the {water}, any juice from the {pineapple} and the {thickener} until smooth. Pour it into the wok and stir as it comes to a boil, until the sauce turns glossy and thick.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/chicken-thigh", "ingredient/bell-pepper"],
+      "with": [],
+      "text": "Return the fried pieces and toss until each one is coated in the sauce. Serve at once, with rice.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

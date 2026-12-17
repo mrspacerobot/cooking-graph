@@ -1,0 +1,48 @@
+{
+  "id": "dish/fish-and-chips",
+  "tier": "drafted",
+  "names": {"en": "Fish and chips"},
+  "aliases": {"en": ["battered fish and chips", "chippy tea", "fish n chips", "beer-battered fish and chips"]},
+  "is": "Thick fillets of white fish dipped in a light batter and deep-fried until crisp and golden, served with thick potato chips fried twice, salt, and vinegar or lemon.",
+  "parts": [
+    {
+      "id": "fish",
+      "role": "main",
+      "options": ["ingredient/cod", "ingredient/hake", "ingredient/white-fish"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "potato", "role": "side", "options": ["ingredient/potato"], "optional": false, "tier": "drafted"},
+    {"id": "flour", "role": "coating", "options": ["ingredient/flour"], "optional": false, "tier": "drafted"},
+    {
+      "id": "liquid",
+      "role": "liquid",
+      "options": ["ingredient/beer", "ingredient/sparkling-water"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "lift", "role": "coating", "options": ["ingredient/baking-powder"], "optional": false, "tier": "drafted"},
+    {
+      "id": "oil",
+      "role": "fat",
+      "options": ["ingredient/sunflower-oil", "ingredient/oil"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {"id": "vinegar", "role": "acid", "options": ["ingredient/vinegar"], "optional": true, "tier": "drafted"},
+    {"id": "lemon", "role": "acid", "options": ["ingredient/lemon"], "optional": true, "tier": "drafted"},
+    {"id": "tartar", "role": "sauce", "options": ["preparation/tartar-sauce"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/batter", "tier": "drafted"},
+    {"thing": "technique/deep-fry", "tier": "drafted"},
+    {"thing": "technique/double-fry", "tier": "drafted"},
+    {"thing": "technique/cut-into-batons", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

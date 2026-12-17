@@ -1,0 +1,57 @@
+{
+  "id": "dish/chicken-caesar-salad",
+  "tier": "drafted",
+  "names": {"en": "Chicken Caesar salad"},
+  "aliases": {"en": ["caesar salad with chicken", "chicken caesar", "grilled chicken caesar salad"]},
+  "is": "Crisp romaine leaves tossed in a creamy garlic, lemon and Parmesan dressing, with crunchy oven-baked croutons, slices of pan-fried chicken breast and shavings of Parmesan.",
+  "parts": [
+    {"id": "lettuce", "role": "base", "options": ["ingredient/cos-lettuce"], "optional": false, "tier": "drafted"},
+    {"id": "chicken", "role": "main", "options": ["ingredient/chicken-breast"], "optional": false, "tier": "drafted"},
+    {
+      "id": "chicken-oil",
+      "role": "fat",
+      "options": ["ingredient/olive-oil", "ingredient/oil"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "bread",
+      "role": "topping",
+      "options": ["ingredient/stale-bread", "ingredient/baguette", "ingredient/sandwich-bread"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "crouton-oil", "role": "fat", "options": ["ingredient/olive-oil"], "optional": false, "tier": "drafted"},
+    {"id": "mayonnaise", "role": "base", "options": ["preparation/mayonnaise"], "optional": false, "tier": "drafted"},
+    {"id": "lemon-juice", "role": "acid", "options": ["ingredient/lemon-juice"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {
+      "id": "worcestershire",
+      "role": "seasoning",
+      "options": ["ingredient/worcestershire-sauce"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "anchovy", "role": "seasoning", "options": ["ingredient/anchovy"], "optional": true, "tier": "drafted"},
+    {"id": "parmesan", "role": "topping", "options": ["ingredient/parmesan"], "optional": false, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/toast", "tier": "drafted"},
+    {"thing": "technique/whisk", "tier": "drafted"},
+    {"thing": "technique/sear", "tier": "drafted"},
+    {"thing": "technique/toss", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

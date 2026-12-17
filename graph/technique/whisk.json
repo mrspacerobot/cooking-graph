@@ -2,7 +2,9 @@
   "id": "technique/whisk",
   "tier": "drafted",
   "names": {"en": "Whisk", "fr": "Fouetter"},
-  "aliases": {"en": ["beat", "beat eggs", "whisk together", "whisk in", "whisk eggs"]},
+  "aliases": {
+    "en": ["beat", "beat eggs", "whisk together", "whisk in", "whisk eggs", "whisk dressing", "whisk a dressing"]
+  },
   "does": "Beats a liquid with a whisk until it is blended and smooth.",
   "intro": {
     "what": "Whisking blends a liquid until its colour and texture are even.",

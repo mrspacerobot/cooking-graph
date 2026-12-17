@@ -1,0 +1,60 @@
+{
+  "id": "dish/spaghetti-bolognese",
+  "tier": "drafted",
+  "names": {"en": "Spaghetti bolognese", "it": "spaghetti alla bolognese"},
+  "aliases": {
+    "en": ["spag bol", "spaghetti bolognaise", "spaghetti with meat sauce", "spaghetti with bolognese sauce"]
+  },
+  "is": "Spaghetti tossed in a quick meat sauce of minced beef browned over a soffritto of onion, carrot and celery, then simmered with tomatoes until thick. The weeknight version cooked in British and American homes, shorter and more tomatoey than the slow ragu of Bologna.",
+  "parts": [
+    {"id": "pasta", "role": "main", "options": ["ingredient/spaghetti"], "optional": false, "tier": "drafted"},
+    {"id": "beef", "role": "main", "options": ["ingredient/minced-beef"], "optional": false, "tier": "drafted"},
+    {"id": "soffritto", "role": "aromatic", "options": ["preparation/soffritto"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "wine", "role": "liquid", "options": ["ingredient/red-wine"], "optional": true, "tier": "drafted"},
+    {
+      "id": "tomato-paste",
+      "role": "seasoning",
+      "options": ["ingredient/tomato-paste"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "tomatoes",
+      "role": "sauce",
+      "options": ["ingredient/tinned-tomatoes"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "stock",
+      "role": "liquid",
+      "options": ["ingredient/beef-stock", "ingredient/stock"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {"id": "herb", "role": "seasoning", "options": ["ingredient/oregano"], "optional": true, "tier": "drafted"},
+    {"id": "water", "role": "liquid", "options": ["ingredient/water"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "cheese", "role": "topping", "options": ["ingredient/parmesan"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/make-a-soffritto", "tier": "drafted"},
+    {"thing": "technique/brown-mince", "tier": "drafted"},
+    {"thing": "technique/simmer", "tier": "drafted"},
+    {"thing": "technique/boil-pasta", "tier": "drafted"},
+    {"thing": "technique/toss-pasta-with-sauce", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/italian", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

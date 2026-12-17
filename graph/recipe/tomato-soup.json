@@ -1,0 +1,113 @@
+{
+  "id": "recipe/tomato-soup",
+  "tier": "drafted",
+  "names": {"en": "Tomato soup"},
+  "aliases": {},
+  "makes": "dish/tomato-soup",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/butter", "amount": {"value": 30, "unit": "gram"}, "forms": [], "part": "fat"},
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/chopped"],
+      "part": "onion"
+    },
+    {
+      "thing": "ingredient/carrot",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/chopped"],
+      "part": "carrot"
+    },
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": ["form/sliced"], "part": "garlic"},
+    {
+      "thing": "ingredient/tomato-paste",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": [],
+      "part": "tomato-paste"
+    },
+    {"thing": "ingredient/tinned-tomatoes", "amount": {"value": 800, "unit": "gram"}, "forms": [], "part": "tomatoes"},
+    {
+      "thing": "ingredient/vegetable-stock",
+      "amount": {"value": 500, "unit": "millilitre"},
+      "forms": [],
+      "part": "stock"
+    },
+    {"thing": "ingredient/sugar", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "sugar"},
+    {"thing": "ingredient/cream", "amount": {"value": 100, "unit": "millilitre"}, "forms": [], "part": "cream"},
+    {"thing": "ingredient/basil", "amount": {"value": 8, "unit": "leaf"}, "forms": [], "part": "basil"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/saucepan", "equipment/wooden-spoon", "equipment/blender", "equipment/ladle",
+    "equipment/chefs-knife", "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/sweat",
+      "works_on": ["ingredient/onion", "ingredient/carrot", "ingredient/garlic"],
+      "with": ["ingredient/butter", "ingredient/salt"],
+      "text": "Heat the {fat} in a large saucepan over a low heat. Add the {onion} and the {carrot} with a little of the {salt}, cover and cook gently, stirring now and then, until soft and sweet but not browned. Stir in the {garlic} for the last few moments.",
+      "time": {"from": 10, "to": 12, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-tomato-paste",
+      "works_on": ["ingredient/tomato-paste"],
+      "with": [],
+      "text": "Stir in the {tomato-paste} and cook, stirring, until it darkens a shade and smells rich.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/carrot", "ingredient/onion"],
+      "with": ["ingredient/vegetable-stock", "ingredient/sugar", "ingredient/salt", "ingredient/black-pepper"],
+      "text": "Add the {tomatoes:plural} and the {stock}[sugar: with the {sugar}], then season with the rest of the {salt} and the {black-pepper}. Bring to a boil, turn the heat down and simmer with the lid ajar until the {carrot} is very soft and the soup tastes deep and mellow.",
+      "time": {"from": 20, "to": 25, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/puree",
+      "works_on": ["ingredient/carrot", "ingredient/onion"],
+      "with": ["ingredient/tinned-tomatoes"],
+      "text": "Take the pan off the heat and blend until completely smooth, in batches in a blender with the lid held down under a cloth. Pour it back into the pan.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-in-cream",
+      "works_on": ["ingredient/cream"],
+      "with": [],
+      "text": "[cream: Set the pan over a low heat and stir in the {cream}. Let it warm through at a bare bubble without boiling hard.]",
+      "time": {"from": 2, "to": 3, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": [],
+      "with": ["ingredient/basil"],
+      "text": "Taste, adjust the seasoning and ladle into warm bowls[basil: , with the {basil} torn over the top].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

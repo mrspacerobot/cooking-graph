@@ -2,7 +2,7 @@
   "id": "ingredient/sandwich-bread",
   "tier": "drafted",
   "names": {"en": "Sandwich bread", "fr": "Pain de mie", "es": "pan de molde"},
-  "aliases": {"en": ["white sandwich loaf"]},
+  "aliases": {"en": ["white sandwich loaf", "white bread", "sliced white bread"]},
   "plurals": {},
   "uncountable": true,
   "is_a": [

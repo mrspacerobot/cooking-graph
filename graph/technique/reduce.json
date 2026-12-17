@@ -2,7 +2,7 @@
   "id": "technique/reduce",
   "tier": "drafted",
   "names": {"en": "Reduce", "fr": "Réduire"},
-  "aliases": {"en": ["boil down", "reduce by half", "reduce to a glaze"]},
+  "aliases": {"en": ["boil down", "reduce by half", "reduce to a glaze", "reduce sauce", "reduce the sauce"]},
   "does": "Boils a liquid down, so that its water leaves as steam and what remains is thicker and stronger.",
   "intro": {
     "what": "Reducing boils liquid uncovered so that water leaves as steam and the liquid grows thicker and stronger.",

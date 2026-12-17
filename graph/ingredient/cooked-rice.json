@@ -1,0 +1,29 @@
+{
+  "id": "ingredient/cooked-rice",
+  "tier": "drafted",
+  "names": {"en": "Cooked rice"},
+  "aliases": {"en": ["leftover rice", "day-old rice", "cold cooked rice", "leftover cooked rice"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/starches", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "Rice that is already boiled or steamed, from an earlier meal or a ready-cooked pouch. Chilled overnight, its grains firm up and dry at the surface, so they fry separate; freshly cooked rice is soft and moist and turns sticky in a wok. It spoils fast when it is left warm.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [],
+  "same_as": []
+}

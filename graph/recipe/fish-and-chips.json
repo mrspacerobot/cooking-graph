@@ -1,0 +1,97 @@
+{
+  "id": "recipe/fish-and-chips",
+  "tier": "drafted",
+  "names": {"en": "Fish and chips"},
+  "aliases": {},
+  "makes": "dish/fish-and-chips",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/cod", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "fish"},
+    {
+      "thing": "ingredient/potato",
+      "amount": {"value": 1, "unit": "kilogram"},
+      "forms": ["form/peeled"],
+      "part": "potato"
+    },
+    {"thing": "ingredient/flour", "amount": {"value": 225, "unit": "gram"}, "forms": [], "part": "flour"},
+    {
+      "thing": "ingredient/beer",
+      "amount": {"value": 300, "unit": "millilitre"},
+      "forms": ["form/cold"],
+      "part": "liquid"
+    },
+    {"thing": "ingredient/baking-powder", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "lift"},
+    {"thing": "ingredient/sunflower-oil", "amount": {"value": 2, "unit": "litre"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/salt", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {"thing": "ingredient/vinegar", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "vinegar"},
+    {"thing": "ingredient/lemon", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "lemon"},
+    {"thing": "preparation/tartar-sauce", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "tartar"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/oven", "equipment/dutch-oven", "equipment/thermometer", "equipment/slotted-spoon",
+    "equipment/wire-rack", "equipment/baking-sheet", "equipment/mixing-bowl", "equipment/whisk",
+    "equipment/chefs-knife", "equipment/cutting-board", "equipment/vegetable-peeler"
+  ],
+  "steps": [
+    {
+      "technique": "technique/cut-into-batons",
+      "works_on": ["ingredient/potato"],
+      "with": [],
+      "text": "Cut the {potato:plural} into thick chips of the same size. Rinse them in cold water to wash off the loose starch, then dry them well in a clean cloth.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/double-fry",
+      "works_on": ["ingredient/potato"],
+      "with": ["ingredient/sunflower-oil"],
+      "text": "Heat the {oil} in a deep, heavy pan filled no more than a third of the way up. Fry the chips in batches until a knife slips in easily but they are still pale. Lift them onto a rack and leave them while you make the fish.",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": {"value": 140, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/batter",
+      "works_on": ["ingredient/cod"],
+      "with": ["ingredient/flour", "ingredient/beer", "ingredient/baking-powder", "ingredient/salt"],
+      "text": "Put a little of the {flour} on a plate. Mix the rest with the {lift} and a little of the {salt} in a bowl, then whisk in the cold {liquid} until the batter is just smooth and coats a spoon. Pat the {fish} dry, season it with a little {salt} and turn each piece in the {flour} on the plate, shaking off what does not cling.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/deep-fry",
+      "works_on": ["ingredient/cod"],
+      "with": ["ingredient/sunflower-oil"],
+      "text": "Heat the {oil} hotter. Dip a piece of fish in the batter, let the extra run off and lower it gently into the {oil}, away from you. Fry a couple of pieces at a time, turning them once, until the batter is crisp and deep golden. Drain them on the rack and keep them in a low oven while you fry the rest. Check the thickest piece against a trusted guide to doneness.",
+      "time": {"from": 5, "to": 7, "unit": "minute"},
+      "temperature": {"value": 180, "unit": "celsius"},
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/double-fry",
+      "works_on": ["ingredient/potato"],
+      "with": ["ingredient/sunflower-oil"],
+      "text": "Heat the {oil} hotter still and fry the chips again, in batches, until crisp and golden. Drain them on the rack.",
+      "time": {"from": 3, "to": 5, "unit": "minute"},
+      "temperature": {"value": 190, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/potato", "ingredient/cod"],
+      "with": ["ingredient/salt", "ingredient/vinegar", "ingredient/lemon", "preparation/tartar-sauce"],
+      "text": "Season the hot chips with the rest of the {salt}[vinegar: and sprinkle them with the {vinegar}]. Serve them at once with the fish[lemon: , with wedges of {lemon}][tartar: and the {tartar} on the side].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

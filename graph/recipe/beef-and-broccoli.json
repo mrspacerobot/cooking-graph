@@ -1,0 +1,104 @@
+{
+  "id": "recipe/beef-and-broccoli",
+  "tier": "drafted",
+  "names": {"en": "Beef and broccoli"},
+  "aliases": {},
+  "makes": "dish/beef-and-broccoli",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/flank-steak", "amount": {"value": 450, "unit": "gram"}, "forms": [], "part": "beef"},
+    {"thing": "ingredient/soy-sauce", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "soy"},
+    {"thing": "ingredient/shaoxing-wine", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "wine"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 12, "unit": "gram"}, "forms": [], "part": "cornflour"},
+    {"thing": "ingredient/oil", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/broccoli", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "broccoli"},
+    {"thing": "ingredient/water", "amount": {"value": 1.5, "unit": "litre"}, "forms": [], "part": "water"},
+    {"thing": "ingredient/garlic", "amount": {"value": 3, "unit": "clove"}, "forms": [], "part": "garlic"},
+    {"thing": "ingredient/ginger", "amount": {"value": 10, "unit": "gram"}, "forms": [], "part": "ginger"},
+    {
+      "thing": "ingredient/oyster-sauce",
+      "amount": {"value": 3, "unit": "tablespoon"},
+      "forms": [],
+      "part": "oyster-sauce"
+    },
+    {"thing": "ingredient/sugar", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "sugar"},
+    {"thing": "ingredient/chicken-stock", "amount": {"value": 150, "unit": "millilitre"}, "forms": [], "part": "stock"},
+    {"thing": "ingredient/sesame-oil", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "sesame-oil"}
+  ],
+  "equipment": [
+    "equipment/wok", "equipment/spatula", "equipment/mixing-bowl", "equipment/saucepan", "equipment/colander",
+    "equipment/chefs-knife", "equipment/cutting-board", "equipment/stovetop"
+  ],
+  "steps": [
+    {
+      "technique": "technique/velvet",
+      "works_on": ["ingredient/flank-steak"],
+      "with": ["ingredient/soy-sauce", "ingredient/shaoxing-wine", "ingredient/cornstarch", "ingredient/oil"],
+      "text": "Cut the {beef} across the grain into thin slices. Mix the slices with a little of the {soy} [wine: and the {wine}] and a third of the {cornflour}, then stir in a little of the {oil} to keep them apart. Leave them while you prepare the rest.",
+      "time": {"from": 10, "to": 15, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/blanch",
+      "works_on": ["ingredient/broccoli"],
+      "with": ["ingredient/water"],
+      "text": "Cut the {broccoli} into small florets and peel and slice the stalk. Bring the {water} to a boil in a saucepan, drop in the {broccoli} and cook it until it is bright green and barely tender. Drain it well.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/mince",
+      "works_on": ["ingredient/garlic", "ingredient/ginger"],
+      "with": [],
+      "text": "Finely chop the {garlic} [ginger: and the {ginger}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sear",
+      "works_on": ["ingredient/flank-steak"],
+      "with": ["ingredient/oil"],
+      "text": "Heat most of the {oil} in a wok over high heat until it smokes. Add the {beef} in a single layer, leave it for a moment to brown, then stir-fry it briefly until browned at the edges. Tip it onto a plate. Cook it in batches if the wok is crowded.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": ["ingredient/broccoli"],
+      "with": ["ingredient/oil", "ingredient/garlic", "ingredient/ginger"],
+      "text": "Add the rest of the {oil} and the {garlic} [ginger: with the {ginger}], fry for a moment until fragrant, then add the {broccoli} and stir-fry until it is hot.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/thicken",
+      "works_on": ["ingredient/chicken-stock"],
+      "with": ["ingredient/cornstarch", "ingredient/oyster-sauce", "ingredient/soy-sauce", "ingredient/sugar"],
+      "text": "Stir the rest of the {cornflour} into the cold {stock} with the {oyster-sauce}, the rest of the {soy} and the {sugar}. Pour it into the wok and stir as it comes to a boil, until the sauce turns glossy and clings to the {broccoli}.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/flank-steak", "ingredient/broccoli"],
+      "with": ["ingredient/sesame-oil"],
+      "text": "Return the {beef} with its juices and toss until every piece is coated and hot. Check a slice against a trusted guide to doneness. [sesame-oil: Finish with a few drops of {sesame-oil}.] Serve at once, with rice.",
+      "time": null,
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    }
+  ]
+}

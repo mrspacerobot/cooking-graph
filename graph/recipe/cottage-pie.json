@@ -1,0 +1,141 @@
+{
+  "id": "recipe/cottage-pie",
+  "tier": "drafted",
+  "names": {"en": "Cottage pie"},
+  "aliases": {},
+  "makes": "dish/cottage-pie",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/minced-beef", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "beef"},
+    {"thing": "ingredient/oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "onion"
+    },
+    {
+      "thing": "ingredient/carrot",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "carrot"
+    },
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": ["form/minced"], "part": "garlic"},
+    {
+      "thing": "ingredient/tomato-paste",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": [],
+      "part": "tomato-paste"
+    },
+    {"thing": "ingredient/flour", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "flour"},
+    {
+      "thing": "ingredient/worcestershire-sauce",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": [],
+      "part": "worcestershire"
+    },
+    {"thing": "ingredient/beef-stock", "amount": {"value": 400, "unit": "millilitre"}, "forms": [], "part": "stock"},
+    {"thing": "ingredient/thyme", "amount": {"value": 3, "unit": "sprig"}, "forms": [], "part": "herbs"},
+    {"thing": "ingredient/peas", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "peas"},
+    {
+      "thing": "ingredient/potato",
+      "amount": {"value": 1, "unit": "kilogram"},
+      "forms": ["form/peeled", "form/large-pieces"],
+      "part": "mash"
+    },
+    {"thing": "ingredient/butter", "amount": {"value": 50, "unit": "gram"}, "forms": [], "part": "mash"},
+    {"thing": "ingredient/milk", "amount": {"value": 100, "unit": "millilitre"}, "forms": [], "part": "mash"},
+    {
+      "thing": "ingredient/cheddar",
+      "amount": {"value": 50, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    },
+    {"thing": "ingredient/salt", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/oven", "equipment/saucepan", "equipment/saute-pan", "equipment/colander",
+    "equipment/potato-masher", "equipment/wooden-spoon", "equipment/baking-dish"
+  ],
+  "steps": [
+    {
+      "technique": "technique/boil",
+      "works_on": ["ingredient/potato"],
+      "with": ["ingredient/salt"],
+      "text": "Cover the {mash.potato:plural} with cold water in a large pan, add a little of the {salt} and bring to the boil. Simmer until a knife slides into the largest piece without resistance, then drain them in a colander and let them steam dry.",
+      "time": {"from": 15, "to": 20, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/brown-mince",
+      "works_on": ["ingredient/minced-beef"],
+      "with": ["ingredient/oil"],
+      "text": "Meanwhile, heat the {oil} in a wide pan over a high heat. Add the {beef} and break it up with a wooden spoon. Fry it, stirring only now and then, until the juices have cooked away and the meat is well browned. Spoon off most of the fat.",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sweat",
+      "works_on": ["ingredient/onion", "ingredient/carrot", "ingredient/garlic"],
+      "with": [],
+      "text": "Turn the heat down, add the {onion} and the {carrot:plural} and cook gently, stirring, until they soften[garlic: , adding the {garlic} for the last moment].",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/minced-beef", "ingredient/peas"],
+      "with": [
+        "ingredient/tomato-paste", "ingredient/flour", "ingredient/worcestershire-sauce", "ingredient/beef-stock",
+        "ingredient/thyme", "ingredient/salt", "ingredient/black-pepper"
+      ],
+      "text": "Stir in the {tomato-paste} [flour: and the {flour}] and cook for a moment. Pour in the {worcestershire} and the {stock} [herbs: and add the {herbs}], bring to a simmer and cook gently, partly covered, until the gravy is thick. [peas: Stir in the {peas:plural} near the end.] Season with {salt} and {black-pepper}. Check against a trusted guide to doneness.",
+      "time": {"from": 25, "to": 30, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/mash",
+      "works_on": ["ingredient/potato"],
+      "with": ["ingredient/butter", "ingredient/milk", "ingredient/salt"],
+      "text": "Heat the {mash.milk} and the {mash.butter} together until the {mash.butter} melts. Mash the hot {mash.potato:plural} until smooth, then beat in the warm {mash.milk} until soft and creamy. Season with {salt}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": ["preparation/mashed-potato"]
+    },
+    {
+      "technique": "technique/layer",
+      "works_on": ["ingredient/minced-beef", "preparation/mashed-potato"],
+      "with": ["ingredient/cheddar"],
+      "text": "Tip the meat into a baking dish and let it cool for a little while, so that the mash sits on top. Spoon the mash over in an even layer, starting at the edges, and drag a fork across it to make ridges[cheese: , then scatter over the {cheese}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/gratinate",
+      "works_on": ["preparation/mashed-potato"],
+      "with": [],
+      "text": "Bake in a hot oven until the ridges are golden and the gravy bubbles up at the edges.",
+      "time": {"from": 25, "to": 30, "unit": "minute"},
+      "temperature": {"value": 200, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

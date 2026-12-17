@@ -1,0 +1,74 @@
+{
+  "id": "dish/beef-and-broccoli",
+  "tier": "drafted",
+  "names": {"en": "Beef and broccoli"},
+  "aliases": {"en": ["beef and broccoli stir-fry", "broccoli beef", "beef with broccoli"]},
+  "is": "A Chinese-American takeaway favourite made at home: thin slices of beef, coated in soy and cornflour, seared fast in a hot wok and tossed with blanched broccoli in a glossy oyster sauce thickened with cornflour.",
+  "parts": [
+    {
+      "id": "beef",
+      "role": "main",
+      "options": ["ingredient/flank-steak", "ingredient/beef-steak"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "soy", "role": "seasoning", "options": ["ingredient/soy-sauce"], "optional": false, "tier": "drafted"},
+    {
+      "id": "wine",
+      "role": "seasoning",
+      "options": ["ingredient/shaoxing-wine", "ingredient/dry-sherry"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "cornflour",
+      "role": "thickener",
+      "options": ["ingredient/cornstarch"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "broccoli", "role": "main", "options": ["ingredient/broccoli"], "optional": false, "tier": "drafted"},
+    {"id": "water", "role": "liquid", "options": ["ingredient/water"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "ginger", "role": "aromatic", "options": ["ingredient/ginger"], "optional": true, "tier": "drafted"},
+    {
+      "id": "oyster-sauce",
+      "role": "sauce",
+      "options": ["ingredient/oyster-sauce"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "sugar",
+      "role": "sweetener",
+      "options": ["ingredient/sugar", "ingredient/brown-sugar"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "stock",
+      "role": "liquid",
+      "options": ["ingredient/chicken-stock", "ingredient/beef-stock"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "sesame-oil",
+      "role": "seasoning",
+      "options": ["ingredient/sesame-oil"],
+      "optional": true,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/velvet", "tier": "drafted"},
+    {"thing": "technique/stir-fry", "tier": "drafted"},
+    {"thing": "technique/thicken", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

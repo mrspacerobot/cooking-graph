@@ -1,0 +1,70 @@
+{
+  "id": "dish/shakshuka",
+  "tier": "drafted",
+  "names": {"en": "Shakshuka", "fr": "Chakchouka", "ar": "شكشوكة", "ar-Latn": "Shakshuka"},
+  "aliases": {"en": ["shakshouka", "chakchouka", "eggs poached in tomato sauce", "shakshuka eggs"]},
+  "is": "Eggs cooked gently in a thick sauce of tomatoes and sweet red peppers spiced with cumin and paprika, made and served in one pan and eaten with bread. It is cooked across North Africa and the Middle East.",
+  "parts": [
+    {"id": "oil", "role": "fat", "options": ["ingredient/olive-oil"], "optional": false, "tier": "drafted"},
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {
+      "id": "pepper",
+      "role": "main",
+      "options": ["ingredient/red-pepper", "ingredient/bell-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "cumin", "role": "seasoning", "options": ["ingredient/cumin"], "optional": false, "tier": "drafted"},
+    {
+      "id": "paprika",
+      "role": "seasoning",
+      "options": ["ingredient/paprika", "ingredient/smoked-paprika"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "chilli", "role": "seasoning", "options": ["ingredient/chili-flakes"], "optional": true, "tier": "drafted"},
+    {
+      "id": "tomatoes",
+      "role": "sauce",
+      "options": ["ingredient/tinned-tomatoes", "ingredient/tomato"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "egg", "role": "main", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "cheese", "role": "topping", "options": ["ingredient/feta"], "optional": true, "tier": "drafted"},
+    {
+      "id": "herb",
+      "role": "garnish",
+      "options": ["ingredient/coriander-leaf", "ingredient/parsley"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "bread",
+      "role": "side",
+      "options": ["ingredient/bread", "ingredient/pita-bread"],
+      "optional": true,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/sweat", "tier": "drafted"},
+    {"thing": "technique/bloom-ground-spices", "tier": "drafted"},
+    {"thing": "technique/simmer", "tier": "drafted"},
+    {"thing": "technique/poach-in-sauce", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/moroccan", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

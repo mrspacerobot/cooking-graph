@@ -1,0 +1,43 @@
+{
+  "id": "dish/nachos",
+  "tier": "drafted",
+  "names": {"en": "Nachos", "es": "Nachos"},
+  "aliases": {"en": ["loaded nachos", "cheesy nachos", "tortilla chips with cheese"]},
+  "is": "Tortilla chips spread on a tray, covered with grated cheese and sliced jalapeños and grilled until the cheese melts, then topped with salsa, soured cream and spring onion and eaten straight from the tray.",
+  "parts": [
+    {"id": "chips", "role": "base", "options": ["ingredient/tortilla-chip"], "optional": false, "tier": "drafted"},
+    {
+      "id": "cheese",
+      "role": "topping",
+      "options": ["ingredient/cheddar", "ingredient/monterey-jack"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "jalapenos",
+      "role": "topping",
+      "options": ["ingredient/pickled-jalapeno", "ingredient/jalapeno"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {"id": "salsa", "role": "sauce", "options": ["ingredient/tomato-salsa"], "optional": false, "tier": "drafted"},
+    {"id": "sour-cream", "role": "garnish", "options": ["ingredient/sour-cream"], "optional": true, "tier": "drafted"},
+    {
+      "id": "spring-onion",
+      "role": "garnish",
+      "options": ["ingredient/spring-onion"],
+      "optional": true,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/grate", "tier": "drafted"},
+    {"thing": "technique/layer", "tier": "drafted"},
+    {"thing": "technique/gratinate", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dish/jacket-potatoes",
+  "tier": "drafted",
+  "names": {"en": "Jacket potatoes"},
+  "aliases": {
+    "en": [
+      "jacket potato",
+      "baked potatoes",
+      "baked potato",
+      "oven baked potato",
+      "oven baked potatoes",
+      "jacket potato with beans and cheese"
+    ]
+  },
+  "is": "Large floury potatoes baked whole in their skins until the skin is crisp and the inside fluffy, then split open and filled with butter, and often with baked beans and grated cheese.",
+  "parts": [
+    {"id": "potato", "role": "main", "options": ["ingredient/baking-potato"], "optional": false, "tier": "drafted"},
+    {
+      "id": "oil",
+      "role": "fat",
+      "options": ["ingredient/oil", "ingredient/sunflower-oil", "ingredient/olive-oil"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {"id": "butter", "role": "fat", "options": ["ingredient/butter"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "beans", "role": "topping", "options": ["ingredient/baked-beans"], "optional": true, "tier": "drafted"},
+    {"id": "cheese", "role": "topping", "options": ["ingredient/cheddar"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/bake", "tier": "drafted"},
+    {"thing": "technique/split-open", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

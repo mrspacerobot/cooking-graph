@@ -1,0 +1,43 @@
+{
+  "id": "recipe/pancakes",
+  "tier": "drafted",
+  "names": {"en": "Pancakes"},
+  "aliases": {},
+  "makes": "dish/pancakes",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/flour", "amount": {"value": 100, "unit": "gram"}, "forms": [], "part": "pancake"},
+    {"thing": "ingredient/egg", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "pancake"},
+    {"thing": "ingredient/milk", "amount": {"value": 300, "unit": "millilitre"}, "forms": [], "part": "pancake"},
+    {"thing": "ingredient/butter", "amount": {"value": 30, "unit": "gram"}, "forms": [], "part": "pancake"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "pinch"}, "forms": [], "part": "pancake"},
+    {"thing": "ingredient/sugar", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "sugar"},
+    {"thing": "ingredient/lemon", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "lemon"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/mixing-bowl", "equipment/whisk", "equipment/ladle", "equipment/spatula",
+    "equipment/frying-pan"
+  ],
+  "steps": [
+    {
+      "technique": "technique/whisk-a-batter",
+      "works_on": ["ingredient/flour"],
+      "with": ["ingredient/egg", "ingredient/milk", "ingredient/butter", "ingredient/salt"],
+      "text": "Melt the {pancake.butter}. Put the {pancake.flour} and the {pancake.salt} in a bowl, make a well in the middle and break in the {pancake.egg:plural}. Whisk, drawing in the {pancake.flour} bit by bit and adding the {pancake.milk} a little at a time, until the batter is smooth and as thin as single cream. Whisk in a spoonful of the melted {pancake.butter} and let the batter stand.",
+      "time": {"from": 20, "to": 30, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/make-crepes",
+      "works_on": ["ingredient/flour"],
+      "with": ["ingredient/butter", "ingredient/sugar", "ingredient/lemon"],
+      "text": "Heat a frying pan over a medium-high heat and wipe it with a little of the melted {pancake.butter}. Pour in a small ladle of batter and tilt the pan at once so that it runs thin to the edges. Cook until the underside is golden and the edge lifts, then turn it with a spatula and cook the second side briefly. Sprinkle each pancake with {sugar} and a squeeze of {lemon}, then roll or fold it and serve while you cook the next.",
+      "time": {"from": 15, "to": 20, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": ["preparation/crepe"]
+    }
+  ]
+}

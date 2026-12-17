@@ -1,0 +1,35 @@
+{
+  "id": "ingredient/pickled-jalapeno",
+  "tier": "drafted",
+  "names": {"en": "Pickled jalapeño", "es": "Jalapeño en escabeche"},
+  "aliases": {"en": ["jarred jalapeños", "jalapeño slices", "sliced pickled jalapeños"]},
+  "plurals": {"en": "Pickled jalapeños", "es": "Jalapeños en escabeche"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/pickles", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "Rings of jalapeño kept in a vinegar brine, sold in jars. Sharp, salty and hot, they cut through melted cheese and go on near the end.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/alcohol", "basis": "Vinegar keeps a trace of the alcohol it is made from.", "certain": false},
+      {
+        "fact": "fact/sulphites",
+        "basis": "Recorded strictly: jarred chillies are sometimes kept with sulphites.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": "Whether a trace of alcohol in vinegar counts is for a person to decide."
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [],
+  "same_as": []
+}

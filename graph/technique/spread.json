@@ -2,7 +2,7 @@
   "id": "technique/spread",
   "tier": "drafted",
   "names": {"en": "Spread", "fr": "Tartiner"},
-  "aliases": {"en": ["spread on", "spread over"], "fr": ["étaler sur"]},
+  "aliases": {"en": ["spread on", "spread over", "butter bread", "butter the bread"], "fr": ["étaler sur"]},
   "does": "Smooths a soft paste, mash or butter over a surface in an even layer with the back of a spoon or a knife, so that every bite carries some and the edges stay clear.",
   "intro": {
     "what": "Spreading smooths a soft paste across a surface in an even layer.",
@@ -82,8 +82,7 @@
   ],
   "works_on": [
     {"thing": "preparation/bread-dough", "tier": "drafted"},
-    {"thing": "ingredient/pita-bread", "tier": "drafted"},
-    {"thing": "ingredient/bread", "tier": "drafted"}
+    {"thing": "group/breads", "tier": "drafted"}
   ],
   "makes": [],
   "needs": [

@@ -1,0 +1,126 @@
+{
+  "id": "recipe/beef-tacos",
+  "tier": "drafted",
+  "names": {"en": "Beef tacos"},
+  "aliases": {},
+  "makes": "dish/beef-tacos",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/minced-beef", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "beef"},
+    {"thing": "ingredient/oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "onion"
+    },
+    {"thing": "ingredient/taco-seasoning", "amount": {"value": 30, "unit": "gram"}, "forms": [], "part": "seasoning"},
+    {"thing": "ingredient/water", "amount": {"value": 150, "unit": "millilitre"}, "forms": [], "part": "water"},
+    {"thing": "ingredient/taco-shell", "amount": {"value": 12, "unit": "piece"}, "forms": [], "part": "shells"},
+    {"thing": "ingredient/lettuce", "amount": {"value": 0.5, "unit": "piece"}, "forms": [], "part": "lettuce"},
+    {"thing": "ingredient/tomato", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "tomato"},
+    {
+      "thing": "ingredient/red-onion",
+      "amount": {"value": 0.5, "unit": "piece"},
+      "forms": ["form/peeled"],
+      "part": "raw-onion"
+    },
+    {
+      "thing": "ingredient/cheddar",
+      "amount": {"value": 100, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    },
+    {"thing": "ingredient/sour-cream", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "sour-cream"},
+    {"thing": "ingredient/tomato-salsa", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "salsa"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/wooden-spoon", "equipment/oven", "equipment/baking-sheet",
+    "equipment/chefs-knife", "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/brown-mince",
+      "works_on": ["ingredient/minced-beef"],
+      "with": ["ingredient/oil"],
+      "text": "Heat the {oil} in a large frying pan over a high heat. Add the {beef}, break it up with a wooden spoon and fry, stirring only now and then, until the liquid has cooked off and the meat is well browned. Spoon off most of the fat.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sweat",
+      "works_on": ["ingredient/onion"],
+      "with": [],
+      "text": "Lower the heat to medium, add the {onion} and cook, stirring, until soft.",
+      "time": {"from": 4, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/bloom-ground-spices",
+      "works_on": ["ingredient/taco-seasoning"],
+      "with": [],
+      "text": "Sprinkle over the {seasoning} and stir it through the meat for a moment, until it smells toasty.",
+      "time": {"value": 1, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/minced-beef"],
+      "with": ["ingredient/water"],
+      "text": "Pour in the {water}, bring to a bubble and simmer, stirring now and then, until the sauce has thickened and clings to the meat. Check against a trusted guide to doneness. Keep it warm over the lowest heat.",
+      "time": {"from": 5, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/toast",
+      "works_on": ["ingredient/taco-shell"],
+      "with": [],
+      "text": "Stand the {shells:plural} upside down on a baking tray and warm them in the oven until hot and crisp.",
+      "time": {"from": 3, "to": 5, "unit": "minute"},
+      "temperature": {"value": 180, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/chop",
+      "works_on": ["ingredient/lettuce"],
+      "with": [],
+      "text": "Shred the {lettuce} finely with a large knife.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/dice",
+      "works_on": ["ingredient/tomato", "ingredient/red-onion"],
+      "with": [],
+      "text": "Dice the {tomato:plural}[raw-onion: and finely dice the {raw-onion}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/minced-beef"],
+      "with": [
+        "ingredient/taco-shell", "ingredient/lettuce", "ingredient/tomato", "ingredient/cheddar",
+        "ingredient/red-onion", "ingredient/sour-cream", "ingredient/tomato-salsa"
+      ],
+      "text": "Spoon the {beef} into the warm {shells:plural} and top with the {lettuce}, the {tomato:plural}[raw-onion: , the {raw-onion}] and the {cheese}. [sour-cream: Add a spoonful of {sour-cream} to each.] [salsa: Spoon over a little {salsa}.] Serve at once, before the {shells:plural} soften.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

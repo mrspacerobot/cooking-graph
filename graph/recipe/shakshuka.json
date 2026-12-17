@@ -1,0 +1,100 @@
+{
+  "id": "recipe/shakshuka",
+  "tier": "drafted",
+  "names": {"en": "Shakshuka"},
+  "aliases": {},
+  "makes": "dish/shakshuka",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/olive-oil", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/sliced"],
+      "part": "onion"
+    },
+    {
+      "thing": "ingredient/red-pepper",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/sliced"],
+      "part": "pepper"
+    },
+    {"thing": "ingredient/garlic", "amount": {"value": 3, "unit": "clove"}, "forms": ["form/minced"], "part": "garlic"},
+    {"thing": "ingredient/cumin", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "cumin"},
+    {"thing": "ingredient/paprika", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "paprika"},
+    {"thing": "ingredient/chili-flakes", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "chilli"},
+    {"thing": "ingredient/tinned-tomatoes", "amount": {"value": 800, "unit": "gram"}, "forms": [], "part": "tomatoes"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {"thing": "ingredient/egg", "amount": {"value": 6, "unit": "piece"}, "forms": [], "part": "egg"},
+    {"thing": "ingredient/feta", "amount": {"value": 80, "unit": "gram"}, "forms": [], "part": "cheese"},
+    {
+      "thing": "ingredient/coriander-leaf",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": ["form/chopped"],
+      "part": "herb"
+    },
+    {"thing": "ingredient/bread", "amount": {"value": 4, "unit": "slice"}, "forms": [], "part": "bread"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/saute-pan", "equipment/wooden-spoon", "equipment/spoon", "equipment/chefs-knife",
+    "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/sweat",
+      "works_on": ["ingredient/onion", "ingredient/red-pepper"],
+      "with": ["ingredient/olive-oil", "ingredient/salt"],
+      "text": "Warm the {oil} in a wide skillet that has a lid, over a medium-low heat. Add the {onion} and the {pepper:plural} with a little of the {salt} and cook, stirring now and then, until they are soft and sweet.",
+      "time": {"from": 10, "to": 12, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/bloom-ground-spices",
+      "works_on": ["ingredient/cumin", "ingredient/paprika"],
+      "with": ["ingredient/garlic", "ingredient/chili-flakes"],
+      "text": "Add the {garlic}, the ground {cumin} and the {paprika}[chilli: with the {chilli}] and fry, stirring, until the spices smell warm and toasty. Do not let them scorch.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/red-pepper", "ingredient/onion"],
+      "with": ["ingredient/tinned-tomatoes", "ingredient/salt", "ingredient/black-pepper"],
+      "text": "Tip in the {tomatoes:plural}, crush them with the spoon and season with the rest of the {salt} and the {black-pepper}. Simmer uncovered, stirring now and then, until the sauce is thick enough to hold a hollow made with a spoon.",
+      "time": {"from": 10, "to": 15, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/poach-in-sauce",
+      "works_on": ["ingredient/egg"],
+      "with": [],
+      "text": "Press small wells into the sauce with the back of a spoon and break an {egg} into each. Put the lid on and cook over a low heat until the whites have set and the yolks are as runny or firm as you like.",
+      "time": {"from": 6, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["raw-or-lightly-cooked-egg"],
+      "makes": []
+    },
+    {
+      "technique": "technique/garnish",
+      "works_on": ["ingredient/egg"],
+      "with": ["ingredient/feta", "ingredient/coriander-leaf", "ingredient/bread"],
+      "text": "[cheese: Crumble the {cheese} over the top.] [herb: Scatter over the {herb:plural}.] Bring the skillet to the table[bread: with the {bread} for scooping].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

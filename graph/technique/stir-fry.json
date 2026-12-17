@@ -89,7 +89,8 @@
     {"thing": "group/leafy-heads", "tier": "drafted"},
     {"thing": "group/green-vegetables", "tier": "drafted"},
     {"thing": "ingredient/pork-belly", "tier": "drafted"},
-    {"thing": "ingredient/rice", "tier": "drafted"}
+    {"thing": "ingredient/rice", "tier": "drafted"},
+    {"thing": "ingredient/cooked-rice", "tier": "drafted"}
   ],
   "makes": [],
   "needs": [

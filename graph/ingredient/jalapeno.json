@@ -1,0 +1,29 @@
+{
+  "id": "ingredient/jalapeno",
+  "tier": "drafted",
+  "names": {"en": "Jalapeño", "es": "Jalapeño"},
+  "aliases": {"en": ["jalapeño pepper", "jalapeño chilli", "jalapeno chile"]},
+  "plurals": {"en": "Jalapeños", "es": "Jalapeños"},
+  "uncountable": false,
+  "is_a": [
+    {"thing": "ingredient/chilli", "tier": "drafted"}
+  ],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A plump, thick-walled green chilli with a fresh, grassy bite and a moderate heat that sits mostly in the seeds and pale ribs. Raw it stays crunchy; cooked it softens and sweetens.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [],
+  "same_as": []
+}

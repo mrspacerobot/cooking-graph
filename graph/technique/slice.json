@@ -2,7 +2,7 @@
   "id": "technique/slice",
   "tier": "drafted",
   "names": {"en": "Slice", "fr": "Émincer"},
-  "aliases": {"en": ["cut into slices", "slice thinly"]},
+  "aliases": {"en": ["cut into slices", "slice thinly", "slice cheese"]},
   "does": "Cuts food into flat pieces of one thickness.",
   "intro": {
     "what": "Slicing cuts food into flat pieces of consistent thickness with a forward-and-down stroke.",
@@ -85,7 +85,8 @@
     {"thing": "group/alliums", "tier": "drafted"},
     {"thing": "group/watery-vegetables", "tier": "drafted"},
     {"thing": "group/mushrooms", "tier": "drafted"},
-    {"thing": "group/leafy-heads", "tier": "drafted"}
+    {"thing": "group/leafy-heads", "tier": "drafted"},
+    {"thing": "group/grating-cheeses", "tier": "drafted"}
   ],
   "makes": [
     {"thing": "form/sliced", "tier": "drafted"}

@@ -79,7 +79,8 @@
   "works_on": [
     {"thing": "ingredient/vine-leaf", "tier": "drafted"},
     {"thing": "group/leafy-heads", "tier": "drafted"},
-    {"thing": "group/pastry", "tier": "drafted"}
+    {"thing": "group/pastry", "tier": "drafted"},
+    {"thing": "ingredient/flour-tortilla", "tier": "drafted"}
   ],
   "makes": [],
   "needs": [],

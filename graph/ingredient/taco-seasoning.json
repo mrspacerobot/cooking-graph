@@ -1,0 +1,43 @@
+{
+  "id": "ingredient/taco-seasoning",
+  "tier": "drafted",
+  "names": {"en": "Taco seasoning"},
+  "aliases": {"en": ["taco seasoning mix", "taco spice mix", "taco spice blend"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/ground-spices", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A shop-bought blend of ground chilli, cumin, paprika, garlic, onion and oregano with salt, often with a little flour or starch. Fried briefly with the meat it smells toasty, and with a splash of liquid it turns into a thin sauce that clings. It is salty, so taste before adding more salt.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {
+        "fact": "fact/wheat",
+        "basis": "Recorded strictly: many blends are thickened with wheat flour.",
+        "certain": false
+      },
+      {
+        "fact": "fact/gluten",
+        "basis": "Recorded strictly: many blends are thickened with wheat flour.",
+        "certain": false
+      },
+      {"fact": "fact/celery", "basis": "Recorded strictly: some spice blends hold celery seed.", "certain": false},
+      {"fact": "fact/mustard", "basis": "Recorded strictly: some spice blends hold mustard.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/peanuts", "fact/pork", "fact/sesame",
+      "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "same_as": []
+}

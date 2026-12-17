@@ -3,7 +3,14 @@
   "tier": "drafted",
   "names": {"en": "Bloom ground spices"},
   "aliases": {
-    "en": ["fry the spices", "bloom the spices", "fry ground spices", "toast spices in the fat", "cook out the spices"]
+    "en": [
+      "fry the spices",
+      "bloom the spices",
+      "fry ground spices",
+      "toast spices in the fat",
+      "cook out the spices",
+      "fry spices"
+    ]
   },
   "does": "Stirs ground spices into the hot fat already in the pan, with the meat or onions, for a short moment before the liquid goes in, which deepens their flavour and takes away their raw, dusty taste.",
   "intro": null,

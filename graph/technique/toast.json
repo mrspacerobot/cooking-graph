@@ -3,7 +3,16 @@
   "tier": "drafted",
   "names": {"en": "Toast", "fr": "Toaster"},
   "aliases": {
-    "en": ["toast the bread", "dry-roast", "toast nuts", "toast sesame", "toast buns", "toast the buns"],
+    "en": [
+      "toast the bread",
+      "dry-roast",
+      "toast nuts",
+      "toast sesame",
+      "toast buns",
+      "toast the buns",
+      "make croutons",
+      "toast croutons"
+    ],
     "fr": ["torréfier"]
   },
   "does": "Dries and browns bread, nuts or spices in dry heat, which makes them crisp and wakes their scent.",

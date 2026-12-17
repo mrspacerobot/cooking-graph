@@ -3,11 +3,11 @@
 Written by `./safety strict`. An ingredient holds a fact for certain, or the fact is recorded strictly because a common form of the ingredient may hold it.
 The rows below are the strict ones. How strict to be is for the owner to rule, reason by reason. Every safety record is unverified either way.
 
-467 of the 809 facts that ingredients hold are strict.
+476 of the 818 facts that ingredients hold are strict.
 
 | Fact | Basis | Ingredients |
 |---|---|---|
-| `fact/alcohol` | It holds vinegar, which keeps a trace of alcohol. | ketchup, worcestershire-sauce, yellow-mustard |
+| `fact/alcohol` | It holds vinegar, which keeps a trace of alcohol. | hot-sauce, ketchup, sriracha, worcestershire-sauce, yellow-mustard |
 | `fact/alcohol` | It is often kept in vinegar, which keeps a trace of the alcohol it is made from. | pork-brawn |
 | `fact/alcohol` | Often made with white wine or wine vinegar. | dijon-mustard |
 | `fact/alcohol` | Prepared foie gras is often seasoned with wine or spirits. | foie-gras |
@@ -150,6 +150,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/mustard` | Recorded strictly: a bought roast chicken may be seasoned with a mix that holds mustard. | cooked-chicken |
 | `fact/mustard` | Recorded strictly: some are spiced with mustard. | okonomiyaki-sauce, tonkatsu-sauce, yakisoba-sauce |
 | `fact/mustard` | Recorded strictly: some brands are spiced with mustard. | worcestershire-sauce |
+| `fact/mustard` | Recorded strictly: some hot sauces are made with mustard. | hot-sauce |
 | `fact/mustard` | Recorded strictly: some ketchups are spiced with mustard. | ketchup |
 | `fact/mustard` | Recorded strictly: some spice blends hold mustard. | chili-powder, taco-seasoning |
 | `fact/mustard` | Recorded strictly: tube wasabi is often made with horseradish and mustard. | wasabi |
@@ -157,6 +158,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/mustard` | Some pickles are spiced with mustard seed. | pickled-cucumber |
 | `fact/mustard` | Spice mixes for sausages often hold mustard. | andouillette |
 | `fact/peanuts` | Oil sold only as vegetable oil may be pressed from peanuts. | oil |
+| `fact/peanuts` | Recorded strictly: some chili oils hold peanuts or are made with peanut oil. | chili-oil |
 | `fact/pork` | It may come from a pig or from a lamb, so the stricter answer is recorded. | caul-fat |
 | `fact/pork` | Most cervelas hold pork, though some are made of beef alone. | cervelas |
 | `fact/pork` | Most gelatin is made from pig skin. | gelatin |
@@ -168,6 +170,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/pork` | Traditional sucuk holds no pork, but some bought kinds may blend it in. | sucuk |
 | `fact/sesame` | Many loaves carry sesame seeds. | bread, stale-bread |
 | `fact/sesame` | Recorded strictly: many buns are topped with sesame seeds. | burger-bun |
+| `fact/sesame` | Recorded strictly: many chili oils hold sesame seeds or sesame oil. | chili-oil |
 | `fact/sesame` | Recorded strictly: the blend usually holds sesame seeds. | shichimi |
 | `fact/sesame` | Some brands hold sesame. | japanese-curry-roux |
 | `fact/sesame` | Some pita is brushed with oil or topped with sesame seeds. | pita-bread |
@@ -214,6 +217,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/soy` | Recorded strictly: some brands hold soy sauce. | oyster-sauce, worcestershire-sauce |
 | `fact/soy` | Recorded strictly: some brands hold soybeans. | doubanjiang |
 | `fact/soy` | Recorded strictly: some bread is made with soy flour. | panko |
+| `fact/soy` | Recorded strictly: some chili oils hold fried soybeans or soy sauce. | chili-oil |
 | `fact/soy` | Recorded strictly: some is packed in soybean oil or in a broth that holds soy. | canned-tuna |
 | `fact/soy` | Recorded strictly: some sausages hold soy protein. | italian-sausage |
 | `fact/soy` | Recorded strictly: some sprouts sold under this name are grown from soybeans. | bean-sprout |
@@ -252,8 +256,10 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/sulphites` | Recorded strictly: most wines hold sulphites. | shaoxing-wine |
 | `fact/sulphites` | Recorded strictly: pickled foods are often kept with sulphites. | pickled-ginger, umeboshi |
 | `fact/sulphites` | Recorded strictly: some American-style beans are sweetened with molasses, which may hold sulphites. | baked-beans |
+| `fact/sulphites` | Recorded strictly: some bottles are kept with sulphites. | hot-sauce, sriracha |
 | `fact/sulphites` | Recorded strictly: some brands are kept with sulphites. | worcestershire-sauce, yellow-mustard |
 | `fact/sulphites` | Recorded strictly: some fresh sausages are kept with sulphites. | italian-sausage |
+| `fact/sulphites` | Recorded strictly: some jams are made with fruit or syrup kept with sulphites. | jam |
 | `fact/sulphites` | Recorded strictly: some jars are kept with sulphites. | tamarind-paste |
 | `fact/sulphites` | Recorded strictly: some ketchups are kept with sulphites. | ketchup |
 | `fact/sulphites` | Recorded strictly: some sold coconut milk is kept with sulphites. | coconut-milk |

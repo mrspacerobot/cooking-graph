@@ -1,0 +1,43 @@
+{
+  "id": "ingredient/hot-sauce",
+  "tier": "drafted",
+  "names": {"en": "Hot sauce"},
+  "aliases": {"en": ["hot pepper sauce", "pepper sauce", "Louisiana-style hot sauce"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A thin, sharp sauce of chillies, vinegar and salt, shaken on at the table or into a pot near the end. Its heat and sourness come through strongly, so a few drops season a whole dish.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/alcohol", "basis": "It holds vinegar, which keeps a trace of alcohol.", "certain": false},
+      {"fact": "fact/mustard", "basis": "Recorded strictly: some hot sauces are made with mustard.", "certain": false},
+      {"fact": "fact/sulphites", "basis": "Recorded strictly: some bottles are kept with sulphites.", "certain": false}
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/sriracha",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is thinner and more sour, with no garlic or sweetness, so a few drops go further.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/american", "tier": "drafted"},
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "same_as": []
+}

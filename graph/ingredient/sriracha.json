@@ -1,0 +1,50 @@
+{
+  "id": "ingredient/sriracha",
+  "tier": "drafted",
+  "names": {"en": "Sriracha"},
+  "aliases": {"en": ["sriracha sauce", "sriracha chilli sauce", "sriracha chili sauce"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A smooth, bright red sauce of chilli, garlic, sugar and vinegar, hot and a little sweet. It is mostly added at the table or stirred into mayonnaise and dressings; long cooking dulls its garlic and its colour.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/alcohol", "basis": "It holds vinegar, which keeps a trace of alcohol.", "certain": false},
+      {"fact": "fact/sulphites", "basis": "Recorded strictly: some bottles are kept with sulphites.", "certain": false}
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/doubanjiang",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/fry-the-paste"],
+      "ratio": null,
+      "caveat": "It has none of the salty, fermented depth of the bean paste, and its sugar catches when it is fried in oil.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/hot-sauce",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is thicker, a little sweet and tastes of garlic, and it is less sour.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/thai", "tier": "drafted"}
+  ],
+  "same_as": []
+}

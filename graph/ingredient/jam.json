@@ -1,0 +1,44 @@
+{
+  "id": "ingredient/jam",
+  "tier": "drafted",
+  "names": {"en": "Jam"},
+  "aliases": {"en": ["fruit jam", "preserves", "fruit preserves", "strawberry jam", "raspberry jam", "apricot jam"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Fruit cooked with sugar until it sets to a soft, spreadable gel. Spread on bread or spooned into cakes and tarts, it melts when warmed and catches and burns in a hot oven if left uncovered.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {
+        "fact": "fact/sulphites",
+        "basis": "Recorded strictly: some jams are made with fruit or syrup kept with sulphites.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/maple-syrup",
+      "allows": true,
+      "when": ["technique/plate"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is thick and fruity, so spoon it on, or warm it first to loosen it.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "same_as": []
+}

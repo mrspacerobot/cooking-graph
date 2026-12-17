@@ -1,0 +1,63 @@
+{
+  "id": "ingredient/chili-oil",
+  "tier": "drafted",
+  "names": {"en": "Chili oil"},
+  "aliases": {"en": ["chilli oil", "chili crisp", "chilli crisp", "hot chilli oil", "la you"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Oil steeped with dried chilli flakes and spices, red and fragrant, with the flakes settled at the bottom. It is spooned over noodles, dumplings and eggs at the end; heated hard, the flakes burn bitter.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {
+        "fact": "fact/peanuts",
+        "basis": "Recorded strictly: some chili oils hold peanuts or are made with peanut oil.",
+        "certain": false
+      },
+      {
+        "fact": "fact/sesame",
+        "basis": "Recorded strictly: many chili oils hold sesame seeds or sesame oil.",
+        "certain": false
+      },
+      {
+        "fact": "fact/soy",
+        "basis": "Recorded strictly: some chili oils hold fried soybeans or soy sauce.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/pork",
+      "fact/slaughter-product", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/chili-flakes",
+      "allows": true,
+      "when": ["technique/plate", "technique/garnish"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It adds oil as well as heat, with a rounder, toasted taste.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/oil",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/deep-fry", "technique/double-fry", "technique/sear", "technique/stir-fry"],
+      "ratio": null,
+      "caveat": "Its chilli flakes burn bitter over high heat, and it makes the whole dish hot.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "same_as": []
+}

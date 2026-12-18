@@ -2,7 +2,7 @@
   "id": "preparation/puff-pastry",
   "tier": "drafted",
   "names": {"en": "Puff pastry", "fr": "Pâte feuilletée", "es": "hojaldre", "it": "pasta sfoglia", "tr": "milföy"},
-  "aliases": {},
+  "aliases": {"en": ["ready-rolled puff pastry", "frozen puff pastry"]},
   "plurals": {},
   "uncountable": true,
   "is": "A pastry of thin layers of dough and butter, folded many times, which rise apart into crisp leaves in the oven.",
@@ -20,6 +20,7 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q29221", "tier": "sourced"}
   ]

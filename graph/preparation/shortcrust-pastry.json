@@ -8,7 +8,7 @@
     "it": "pasta brisé",
     "tr": "Tart hamuru"
   },
-  "aliases": {"en": ["shortcrust", "pie pastry"]},
+  "aliases": {"en": ["shortcrust", "pie pastry", "ready-rolled shortcrust pastry"]},
   "plurals": {},
   "uncountable": true,
   "is": "A crisp, crumbly pastry of flour rubbed with cold butter and bound with a little water or egg.",
@@ -32,6 +32,7 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q1959325", "tier": "sourced"}
   ]

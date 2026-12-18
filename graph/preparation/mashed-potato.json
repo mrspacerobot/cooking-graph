@@ -8,7 +8,7 @@
     "it": "purè di patate",
     "tr": "Patates püresi"
   },
-  "aliases": {"en": ["mashed potato", "mashed potatoes", "mash"]},
+  "aliases": {"en": ["mashed potato", "mashed potatoes", "mash", "ready-made mash"]},
   "plurals": {},
   "uncountable": true,
   "is": "Boiled potatoes crushed while hot and beaten smooth with butter and hot milk.",
@@ -29,6 +29,7 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q322787", "tier": "sourced"}
   ]

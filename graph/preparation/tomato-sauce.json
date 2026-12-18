@@ -2,7 +2,17 @@
   "id": "preparation/tomato-sauce",
   "tier": "drafted",
   "names": {"en": "Tomato sauce", "fr": "Sauce tomate à l'italienne", "es": "salsa de tomate", "tr": "domates sosu"},
-  "aliases": {"en": ["salsa di pomodoro", "sugo di pomodoro"], "fr": ["sauce tomate"]},
+  "aliases": {
+    "en": [
+      "salsa di pomodoro",
+      "sugo di pomodoro",
+      "pasta sauce",
+      "jarred pasta sauce",
+      "marinara sauce",
+      "tomato pasta sauce"
+    ],
+    "fr": ["sauce tomate"]
+  },
   "plurals": {},
   "uncountable": true,
   "is": "A sauce of tomatoes cooked in olive oil until they break down, thick and bright. It is often scented with garlic or chilli and finished with torn basil.",
@@ -28,6 +38,7 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q3596097", "tier": "sourced"}
   ]

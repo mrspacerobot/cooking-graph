@@ -1,0 +1,48 @@
+{
+  "id": "dish/burritos",
+  "tier": "drafted",
+  "names": {"en": "Burritos"},
+  "aliases": {"en": ["burrito", "beef burrito", "beef burritos", "bean and rice burrito"]},
+  "is": "Large flour tortillas wrapped around rice, black beans and spiced minced beef with cheese, salsa and soured cream, folded into a tight parcel.",
+  "parts": [
+    {"id": "tortillas", "role": "base", "options": ["ingredient/flour-tortilla"], "optional": false, "tier": "drafted"},
+    {"id": "beef", "role": "main", "options": ["ingredient/minced-beef"], "optional": false, "tier": "drafted"},
+    {
+      "id": "beans",
+      "role": "main",
+      "options": ["ingredient/black-bean", "ingredient/kidney-bean"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "rice",
+      "role": "filling",
+      "options": ["ingredient/rice", "ingredient/long-grain-rice"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "spice", "role": "seasoning", "options": ["ingredient/chili-powder"], "optional": false, "tier": "drafted"},
+    {"id": "cumin", "role": "seasoning", "options": ["ingredient/cumin"], "optional": false, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {"id": "cheese", "role": "filling", "options": ["ingredient/cheddar"], "optional": false, "tier": "drafted"},
+    {"id": "salsa", "role": "sauce", "options": ["ingredient/tomato-salsa"], "optional": false, "tier": "drafted"},
+    {"id": "sour-cream", "role": "sauce", "options": ["ingredient/sour-cream"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/cook-rice", "tier": "drafted"},
+    {"thing": "technique/fry-onions-golden", "tier": "drafted"},
+    {"thing": "technique/brown-mince", "tier": "drafted"},
+    {"thing": "technique/bloom-ground-spices", "tier": "drafted"},
+    {"thing": "technique/simmer", "tier": "drafted"},
+    {"thing": "technique/griddle", "tier": "drafted"},
+    {"thing": "technique/roll", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

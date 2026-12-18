@@ -1,0 +1,45 @@
+{
+  "id": "ingredient/american-cheese",
+  "tier": "drafted",
+  "names": {"en": "American cheese"},
+  "aliases": {"en": ["processed cheese slices", "burger cheese slices", "cheese slices", "American slices"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A processed cheese made by melting young cheese with emulsifying salts, sold in thin, individually wrapped slices. It melts into a smooth, glossy layer without turning oily or stringy, which is why diners put it on burgers.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/milk", "basis": "It is made from cheese and milk solids.", "certain": true},
+      {
+        "fact": "fact/slaughter-product",
+        "basis": "Recorded strictly: the cheese it is made from is often set with animal rennet.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/cheddar",
+      "allows": true,
+      "when": ["technique/melt-cheese-on-top"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It melts smoothly but tastes much milder, and it does not brown or crisp.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "same_as": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dish/chilaquiles-rojos",
+  "tier": "drafted",
+  "names": {"en": "Chilaquiles rojos", "es": "Chilaquiles rojos"},
+  "aliases": {"en": ["red chilaquiles", "chilaquiles"]},
+  "is": "Crisp tortilla chips tossed in a red sauce of tomatoes and dried chillies until they just begin to soften, topped with fried eggs, crumbled cheese, soured cream and onion. A Mexican breakfast.",
+  "parts": [
+    {"id": "chips", "role": "base", "options": ["ingredient/tortilla-chip"], "optional": false, "tier": "drafted"},
+    {
+      "id": "tomatoes",
+      "role": "sauce",
+      "options": ["ingredient/tinned-tomatoes", "ingredient/tomato"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "chillies",
+      "role": "sauce",
+      "options": ["ingredient/guajillo-chilli", "ingredient/dried-red-chilli"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {"id": "eggs", "role": "topping", "options": ["ingredient/egg"], "optional": true, "tier": "drafted"},
+    {"id": "cheese", "role": "topping", "options": ["ingredient/feta"], "optional": false, "tier": "drafted"},
+    {"id": "cream", "role": "topping", "options": ["ingredient/sour-cream"], "optional": false, "tier": "drafted"},
+    {"id": "herbs", "role": "garnish", "options": ["ingredient/coriander-leaf"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/toast", "tier": "drafted"},
+    {"thing": "technique/puree", "tier": "drafted"},
+    {"thing": "technique/fry-the-sauce", "tier": "drafted"},
+    {"thing": "technique/toss", "tier": "drafted"},
+    {"thing": "technique/fry-eggs", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

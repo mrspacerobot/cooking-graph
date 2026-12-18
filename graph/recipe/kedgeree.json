@@ -1,0 +1,92 @@
+{
+  "id": "recipe/kedgeree",
+  "tier": "drafted",
+  "names": {"en": "Kedgeree"},
+  "aliases": {},
+  "makes": "dish/kedgeree",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/smoked-haddock", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "fish"},
+    {"thing": "ingredient/milk", "amount": {"value": 400, "unit": "millilitre"}, "forms": [], "part": "milk"},
+    {"thing": "ingredient/bay-leaf", "amount": {"value": 1, "unit": "leaf"}, "forms": [], "part": "bay-leaf"},
+    {"thing": "ingredient/egg", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "eggs"},
+    {"thing": "ingredient/butter", "amount": {"value": 40, "unit": "gram"}, "forms": [], "part": "butter"},
+    {"thing": "ingredient/onion", "amount": {"value": 1, "unit": "piece"}, "forms": ["form/chopped"], "part": "onion"},
+    {"thing": "ingredient/curry-powder", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "spice"},
+    {"thing": "ingredient/basmati-rice", "amount": {"value": 300, "unit": "gram"}, "forms": [], "part": "rice"},
+    {"thing": "ingredient/salt", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/parsley",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": ["form/chopped"],
+      "part": "herbs"
+    },
+    {"thing": "ingredient/lemon", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "lemon"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/saute-pan", "equipment/saucepan", "equipment/slotted-spoon",
+    "equipment/chefs-knife", "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/poach",
+      "works_on": ["ingredient/smoked-haddock"],
+      "with": ["ingredient/milk", "ingredient/bay-leaf"],
+      "text": "Lay the {fish} in a wide pan, pour over the {milk}[bay-leaf:  and add the {bay-leaf}] and bring to a bare simmer. Poach gently until the flesh flakes when pressed. Lift the {fish} out, keep the {milk}, and flake the flesh into large pieces, dropping the skin and any bones.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/boil-an-egg",
+      "works_on": ["ingredient/egg"],
+      "with": [],
+      "text": "Lower the {eggs:plural} into a pan of boiling water and boil until the yolks are just set. Cool them under cold water, peel and quarter them.",
+      "time": {"from": 8, "to": 9, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-onions-golden",
+      "works_on": ["ingredient/onion"],
+      "with": ["ingredient/butter"],
+      "text": "Melt the {butter} in a large pan over a medium heat and fry the {onion} until soft and golden.",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/bloom-ground-spices",
+      "works_on": ["ingredient/curry-powder"],
+      "with": [],
+      "text": "Stir in the {spice} and fry briefly until it smells toasty.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/cook-rice",
+      "works_on": ["ingredient/basmati-rice"],
+      "with": ["ingredient/milk", "ingredient/salt"],
+      "text": "Stir in the {rice} until every grain is coated. Make the kept {milk} up with water to about twice the volume of the {rice}, pour it in with the {salt} and bring to the boil. Cover tightly and cook over the lowest heat until the liquid is absorbed and the grains are tender.",
+      "time": {"from": 12, "to": 15, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/smoked-haddock", "ingredient/egg"],
+      "with": ["ingredient/parsley", "ingredient/lemon"],
+      "text": "Gently fold the flaked {fish} and most of the {herbs} through the rice with a fork. Top with the {eggs:plural} and the rest of the {herbs}[lemon: , and serve with wedges of the {lemon}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

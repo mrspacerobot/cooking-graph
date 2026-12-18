@@ -1,0 +1,39 @@
+{
+  "id": "dish/kedgeree",
+  "tier": "drafted",
+  "names": {"en": "Kedgeree"},
+  "aliases": {"en": ["smoked haddock kedgeree"]},
+  "is": "Basmati rice cooked with onion softened in butter and curry powder, folded with flakes of milk-poached smoked haddock, quartered boiled eggs and parsley. A British dish with roots in the Indian khichdi.",
+  "parts": [
+    {"id": "fish", "role": "main", "options": ["ingredient/smoked-haddock"], "optional": false, "tier": "drafted"},
+    {"id": "milk", "role": "liquid", "options": ["ingredient/milk"], "optional": false, "tier": "drafted"},
+    {"id": "bay-leaf", "role": "aromatic", "options": ["ingredient/bay-leaf"], "optional": true, "tier": "drafted"},
+    {"id": "rice", "role": "base", "options": ["ingredient/basmati-rice"], "optional": false, "tier": "drafted"},
+    {"id": "butter", "role": "fat", "options": ["ingredient/butter"], "optional": false, "tier": "drafted"},
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {"id": "spice", "role": "seasoning", "options": ["ingredient/curry-powder"], "optional": false, "tier": "drafted"},
+    {"id": "eggs", "role": "main", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
+    {
+      "id": "herbs",
+      "role": "garnish",
+      "options": ["ingredient/parsley", "ingredient/coriander-leaf"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "lemon", "role": "acid", "options": ["ingredient/lemon"], "optional": true, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/poach", "tier": "drafted"},
+    {"thing": "technique/boil-an-egg", "tier": "drafted"},
+    {"thing": "technique/fry-onions-golden", "tier": "drafted"},
+    {"thing": "technique/bloom-ground-spices", "tier": "drafted"},
+    {"thing": "technique/cook-rice", "tier": "drafted"},
+    {"thing": "technique/toss", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

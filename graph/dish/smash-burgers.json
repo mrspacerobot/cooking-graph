@@ -1,0 +1,54 @@
+{
+  "id": "dish/smash-burgers",
+  "tier": "drafted",
+  "names": {"en": "Smash burgers"},
+  "aliases": {"en": ["smash burger", "smashed burgers", "smash cheeseburgers", "smashed cheeseburgers"]},
+  "is": "Thin beef patties pressed flat onto a smoking-hot pan so they brown hard and crisp at the edges, topped with melting cheese and stacked in toasted buns with pickles, onion, ketchup and mustard.",
+  "parts": [
+    {"id": "beef", "role": "main", "options": ["ingredient/minced-beef"], "optional": false, "tier": "drafted"},
+    {"id": "buns", "role": "base", "options": ["ingredient/burger-bun"], "optional": false, "tier": "drafted"},
+    {
+      "id": "cheese",
+      "role": "topping",
+      "options": ["ingredient/american-cheese", "ingredient/cheddar"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "onion",
+      "role": "topping",
+      "options": ["ingredient/onion", "ingredient/red-onion"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "pickles",
+      "role": "topping",
+      "options": ["ingredient/pickled-cucumber"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {"id": "lettuce", "role": "topping", "options": ["ingredient/lettuce"], "optional": true, "tier": "drafted"},
+    {"id": "ketchup", "role": "sauce", "options": ["ingredient/ketchup"], "optional": false, "tier": "drafted"},
+    {"id": "mustard", "role": "sauce", "options": ["ingredient/yellow-mustard"], "optional": false, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/shape", "tier": "drafted"},
+    {"thing": "technique/toast", "tier": "drafted"},
+    {"thing": "technique/smash-a-burger", "tier": "drafted"},
+    {"thing": "technique/melt-cheese-on-top", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

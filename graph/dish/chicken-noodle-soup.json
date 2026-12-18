@@ -1,0 +1,57 @@
+{
+  "id": "dish/chicken-noodle-soup",
+  "tier": "drafted",
+  "names": {"en": "Chicken noodle soup"},
+  "aliases": {"en": ["homemade chicken soup with noodles", "chicken noodle"]},
+  "is": "A clear soup of chicken stock with onion, carrot and celery, chicken poached in it and pulled into shreds, and egg noodles cooked in the pot. Finished with parsley.",
+  "parts": [
+    {
+      "id": "chicken",
+      "role": "main",
+      "options": ["ingredient/chicken-thigh", "ingredient/chicken-breast"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "stock",
+      "role": "liquid",
+      "options": ["ingredient/chicken-stock", "preparation/white-chicken-stock"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "butter",
+      "role": "fat",
+      "options": ["ingredient/butter", "ingredient/oil"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {"id": "carrot", "role": "aromatic", "options": ["ingredient/carrot"], "optional": false, "tier": "drafted"},
+    {"id": "celery", "role": "aromatic", "options": ["ingredient/celery"], "optional": false, "tier": "drafted"},
+    {"id": "bay-leaf", "role": "aromatic", "options": ["ingredient/bay-leaf"], "optional": false, "tier": "drafted"},
+    {"id": "thyme", "role": "aromatic", "options": ["ingredient/thyme"], "optional": true, "tier": "drafted"},
+    {"id": "noodles", "role": "base", "options": ["ingredient/egg-noodle"], "optional": false, "tier": "drafted"},
+    {"id": "parsley", "role": "garnish", "options": ["ingredient/parsley"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/sweat", "tier": "drafted"},
+    {"thing": "technique/poach", "tier": "drafted"},
+    {"thing": "technique/shred-meat", "tier": "drafted"},
+    {"thing": "technique/boil-noodles", "tier": "drafted"},
+    {"thing": "technique/season", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

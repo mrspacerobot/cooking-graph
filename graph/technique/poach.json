@@ -2,7 +2,7 @@
   "id": "technique/poach",
   "tier": "drafted",
   "names": {"en": "Poach", "fr": "Pocher"},
-  "aliases": {"en": ["poach gently", "poaching", "poach eggs", "poach egg"]},
+  "aliases": {"en": ["poach gently", "poaching", "poach eggs", "poach egg", "poach chicken", "poach the chicken"]},
   "does": "Cooks delicate food gently in liquid that is hot but never boils.",
   "intro": {
     "what": "Poaching cooks delicate food in gently heated liquid without a rolling boil.",

@@ -1,0 +1,42 @@
+{
+  "id": "technique/melt-cheese-on-top",
+  "tier": "drafted",
+  "names": {"en": "Melt cheese on top"},
+  "aliases": {"en": ["melt cheese", "melt the cheese", "melt cheese over"]},
+  "does": "Lays sliced or grated cheese on hot food at the end of cooking and lets the food's heat, or steam trapped under a lid, soften it into a glossy layer.",
+  "intro": null,
+  "how": [
+    "Lay the cheese on the hot food just before it is done.",
+    "Cover with a lid or an upturned bowl, or splash a spoonful of water into the pan beside it and cover, to trap the steam.",
+    "Lift the lid as soon as the cheese has slumped and turned glossy."
+  ],
+  "cues": [
+    {"sense": "see", "text": "The cheese slumps over the edges and turns glossy."}
+  ],
+  "mistakes": [
+    {
+      "mistake": "Leaving it under the lid too long.",
+      "fix": "Lift it as soon as the cheese slumps; it goes on softening off the heat."
+    },
+    {
+      "mistake": "Cheese that is cut too thick.",
+      "fix": "Use thin slices or a fine grate so it melts before the food beneath overcooks."
+    }
+  ],
+  "quiz": [],
+  "works_on": [
+    {"thing": "group/grating-cheeses", "tier": "drafted"},
+    {"thing": "ingredient/american-cheese", "tier": "drafted"}
+  ],
+  "makes": [],
+  "needs": [],
+  "comes_after": [],
+  "variant_of": [
+    {
+      "thing": "technique/melt",
+      "differs": "The cheese melts on the hot food it tops, from that food's heat and trapped steam, rather than on its own in a pan.",
+      "tier": "drafted"
+    }
+  ],
+  "belongs_to": []
+}

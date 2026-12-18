@@ -55,6 +55,15 @@
       "ratio": null,
       "caveat": "Choose a mild blend and add it gradually. It seasons the mince with warm spices, often with more cumin or cardamom.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/curry-powder",
+      "allows": true,
+      "when": ["technique/bloom-ground-spices"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is warmer and sweeter, with no turmeric, so the dish stays brown rather than yellow.",
+      "tier": "drafted"
     }
   ],
   "belongs_to": [

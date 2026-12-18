@@ -32,6 +32,15 @@
       "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
       "caveat": "The skin is firmer and the bean needs longer.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/black-bean",
+      "allows": true,
+      "when": ["technique/simmer"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is larger and floury inside, and it needs longer if cooked from dried.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

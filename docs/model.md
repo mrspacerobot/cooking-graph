@@ -607,6 +607,12 @@ New ids: `fact/wheat`, `fact/celery`, `fact/mustard`, `fact/sulphites`, `fact/lu
 - **Not yet:** the cuisine sections and how a cook unlocks one belong to the server. A dish is familiar for everyone: the graph does not say for which country's cooks.
 - **No promotion:** every mark is drafted. The first pass of 79 is the owner's list in issue 33, for the owner to correct.
 
+### 39. Seven weeknight dishes leave the held-back set by the owner's ruling (issue 36)
+
+- **Example:** Tomi's familiar menu wanted chicken fajitas, smash burgers, kung pao chicken, kedgeree, chilaquiles rojos, burritos and chicken noodle soup, and held-back probes asked for each, so `drafted-towards-held-back` refused them (issue 33).
+- **Decision, logged here as asked:** on 18 December 2026 the owner ruled these dishes out of the held-back set so they could be drafted. Seven probes moved to the growing set: `dish-probe/chicken-fajitas` (`home-mexican-1`), `dish-probe/smash-burgers` (`home-american-1`), `dish-probe/kung-pao-chicken` (`home-chinese-1`), `dish-probe/kedgeree` (`home-british-1`), `dish-probe/burritos` and `dish-probe/chicken-noodle-soup` (`familiar-1`), and `compose-probe/chilaquiles-rojos-2` (`compose-2`). Nobody picked the replacements. The dishes were written and `./probe reset-sets` applied the rule of change 20, which passes over a probe whose dish is written. One probe of `compose-2` took a place in the held-back set. In the five dish batches every other probe that could be held back already has its dish written, so no dish probe took a place, and those batches now hold back fewer than one in five. Unlike change 20, this log does not name the replacement, because naming it would show a drafter a probe that is still held back.
+- **Now:** nothing in the model changes. The held-back dish probes fall from 116 to 110. Read the held-back share after this round knowing that these seven were answered by an owner's choice, not by the graph growing on its own.
+
 ## Home cooking names (issue 31)
 
 Egg fried rice and mapo tofu carry 蛋炒饭 and 麻婆豆腐. The closed language list now includes Greek, Chinese, Thai, Japanese and Arabic, and a name in those scripts carries a romanization. Name lookup retains letters and marks in the original script. Latin lookup keeps its accent folding.

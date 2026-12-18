@@ -6,6 +6,7 @@ so the recipe that uses it reports issues too: those tests ask only for the
 roux's own issue.
 """
 
+import copy
 import unittest
 
 from tests.small_kitchen import SmallKitchen, cover, review, reviewer
@@ -75,6 +76,22 @@ class TheShapeOfTheMark(BoughtCase):
     def test_a_dish_does_not_carry_the_mark(self):
         self.kitchen.change(DISH, lambda thing: with_bought(thing, mark()))
         self.assertIn((DISH, "unknown-field"), self.found())
+
+
+class TheSlugOfTheMark(BoughtCase):
+    def an_ingredient_named_roux(self):
+        roux = copy.deepcopy(self.kitchen.files["graph/ingredient/flour.json"])
+        roux.update(id="ingredient/roux", names={"en": "Shop roux"}, aliases={})
+        self.kitchen.add(roux)
+
+    def test_a_bought_preparation_may_not_share_its_slug_with_an_ingredient(self):
+        self.mark_preparation(mark())
+        self.an_ingredient_named_roux()
+        self.assertIn((PREPARATION, "bought-shares-a-slug"), self.found())
+
+    def test_a_preparation_the_cook_only_makes_may_share_its_slug(self):
+        self.an_ingredient_named_roux()
+        self.assertNotIn((PREPARATION, "bought-shares-a-slug"), self.found())
 
 
 class TheTierOfTheMark(BoughtCase):

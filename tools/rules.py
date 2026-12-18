@@ -416,6 +416,17 @@ def marks_only_say_yes(things):
     return issues
 
 
+def bought_has_its_own_slug(things):
+    """A cook's pantry names a bought preparation and an ingredient by their slug alone, so the two never share one."""
+    issues = []
+    for thing_id, thing in of_kind(things, "preparation"):
+        slug = thing_id.split("/", 1)[1]
+        if "bought" in thing.data and "ingredient/" + slug in things:
+            message = "ingredient/%s has the same slug: a pantry could not tell the two apart" % slug
+            issues.append(Issue(thing.path, "bought", "bought-shares-a-slug", message))
+    return issues
+
+
 def em_dashes(root):
     """The em dash appears in no file of the repository. A plain hyphen does its work."""
     issues = []
@@ -452,4 +463,5 @@ BASE_RULES = [
     no_loops,
     programs_hold_together,
     marks_only_say_yes,
+    bought_has_its_own_slug,
 ]

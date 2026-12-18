@@ -39,6 +39,15 @@
       "ratio": null,
       "caveat": "Pasta does not use floating as a cue and will not give the same soft potato bite.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/fresh-pasta",
+      "allows": true,
+      "when": ["technique/boil-pasta"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It needs much longer and is firmer.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

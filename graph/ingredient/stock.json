@@ -2,7 +2,7 @@
   "id": "ingredient/stock",
   "tier": "drafted",
   "names": {"en": "Stock", "fr": "Bouillon", "es": "caldo", "it": "Fondo di cucina"},
-  "aliases": {"en": ["broth"], "fr": ["fond"]},
+  "aliases": {"en": ["broth", "stock cube", "stock cubes", "bouillon cube"], "fr": ["fond"]},
   "plurals": {},
   "uncountable": true,
   "is_a": [],

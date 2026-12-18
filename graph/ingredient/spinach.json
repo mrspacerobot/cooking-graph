@@ -33,6 +33,15 @@
       "ratio": null,
       "caveat": "It has no stalks, shrinks more and tastes milder.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/kale",
+      "allows": true,
+      "when": ["technique/wilt"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It wilts in moments and gives off more water.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

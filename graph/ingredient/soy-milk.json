@@ -1,0 +1,39 @@
+{
+  "id": "ingredient/soy-milk",
+  "tier": "drafted",
+  "names": {"en": "Soy milk"},
+  "aliases": {"en": ["soya milk", "soy drink", "soya drink"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A plant milk pressed from soaked soybeans. It is the plant milk closest to cow's milk in body and works in sauces and batters, though it can curdle with strong acid.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/soy", "basis": "It is made from soybeans.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/sulphites", "fact/tree-nuts",
+      "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/milk",
+      "allows": true,
+      "when": ["technique/make-a-bechamel", "technique/make-crepes", "technique/whisk-a-batter"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "volume"},
+      "caveat": "It can curdle with strong acid; add lemon or wine off the heat.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

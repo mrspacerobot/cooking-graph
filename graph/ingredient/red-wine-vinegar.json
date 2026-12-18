@@ -80,6 +80,18 @@
       "ratio": null,
       "caveat": "It is darker and fruitier and tints what it touches. It would stain poached eggs or fish and spoil the pale colour of a bearnaise.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/balsamic-vinegar",
+      "allows": true,
+      "when": [
+        "dish/poireaux-vinaigrette", "technique/deglaze", "technique/make-agrodolce", "technique/marinate",
+        "technique/toss"
+      ],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is sharper; add a little sugar.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

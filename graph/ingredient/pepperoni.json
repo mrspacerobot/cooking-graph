@@ -1,0 +1,49 @@
+{
+  "id": "ingredient/pepperoni",
+  "tier": "drafted",
+  "names": {"en": "Pepperoni"},
+  "aliases": {"en": ["pepperoni slices"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/cooked-meats", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A spicy American cured sausage of pork and beef, sliced thin. Baked on a pizza its slices curl up, crisp at the edges and release a red, paprika-scented fat.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/meat", "basis": "It is a cured sausage of meat.", "certain": true},
+      {"fact": "fact/pork", "basis": "Recorded strictly: most pepperoni holds pork.", "certain": false},
+      {
+        "fact": "fact/sulphites",
+        "basis": "Recorded strictly: cured sausages are often kept with sulphites.",
+        "certain": false
+      },
+      {"fact": "fact/milk", "basis": "Recorded strictly: some are made with milk powder or lactose.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/sesame",
+      "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/salami",
+      "allows": true,
+      "when": ["technique/sandwich", "technique/fry-cured-sausage"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is spicier and its fat runs red.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "same_as": []
+}

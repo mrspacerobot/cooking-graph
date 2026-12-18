@@ -1,0 +1,45 @@
+{
+  "id": "ingredient/brie",
+  "tier": "drafted",
+  "names": {"en": "Brie"},
+  "aliases": {"en": ["brie cheese"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A soft, white-rinded cow's milk cheese of France, buttery and mild. It turns runny when it is warmed and is baked whole or laid on toast.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/milk", "basis": "It is made from milk.", "certain": true},
+      {
+        "fact": "fact/slaughter-product",
+        "basis": "Recorded strictly: cheese is often set with animal rennet.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/camembert",
+      "allows": true,
+      "when": ["technique/spread", "technique/sandwich", "technique/melt-cheese-on-top"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is milder and runnier when baked.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/french", "tier": "drafted"}
+  ],
+  "same_as": []
+}

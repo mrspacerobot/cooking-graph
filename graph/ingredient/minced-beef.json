@@ -70,6 +70,15 @@
       "ratio": null,
       "caveat": "Mince breaks into granules in the broth. The recipe depends on thin slices that can be separated and ladled over the rice.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/minced-turkey",
+      "allows": true,
+      "when": ["technique/brown-mince", "technique/mix-a-meatball-mixture"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is fattier and stronger in taste.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

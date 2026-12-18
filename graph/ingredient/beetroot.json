@@ -1,0 +1,29 @@
+{
+  "id": "ingredient/beetroot",
+  "tier": "drafted",
+  "names": {"en": "Beetroot"},
+  "aliases": {"en": ["beet", "beets", "cooked beetroot"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/root-vegetables", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A deep red, earthy root, sold raw or cooked and vacuum-packed. It roasts sweet, grates raw into salads and stains everything it touches.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [],
+  "same_as": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ingredient/minced-turkey",
+  "tier": "drafted",
+  "names": {"en": "Minced turkey"},
+  "aliases": {"en": ["turkey mince", "ground turkey"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/poultry", "tier": "drafted"},
+    {"thing": "group/minced-meat", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "Turkey meat put through a mincer, leaner and milder than beef mince. It dries out if it is cooked hard, so it is best in a sauce, meatballs or burgers with a little fat.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/meat", "basis": "It is turkey.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/minced-beef",
+      "allows": true,
+      "when": ["technique/brown-mince"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is leaner and milder; add a little more oil and season well.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

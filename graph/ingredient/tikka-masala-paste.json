@@ -1,0 +1,38 @@
+{
+  "id": "ingredient/tikka-masala-paste",
+  "tier": "drafted",
+  "names": {"en": "Tikka masala paste"},
+  "aliases": {"en": ["tikka paste", "Indian curry paste"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A bought paste of ground spices, tomato, garlic, ginger and oil for a quick Indian-style curry. It is fried until it smells toasty, then simmered with the meat and a liquid.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/mustard", "basis": "Recorded strictly: many curry pastes hold mustard.", "certain": false},
+      {
+        "fact": "fact/tree-nuts",
+        "basis": "Recorded strictly: some curry pastes hold almonds or cashews.",
+        "certain": false
+      },
+      {"fact": "fact/milk", "basis": "Recorded strictly: some curry pastes hold milk or cream.", "certain": false},
+      {"fact": "fact/celery", "basis": "Recorded strictly: some spice blends hold celery seed.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/molluscs", "fact/peanuts", "fact/pork", "fact/sesame",
+      "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/indian", "tier": "drafted"},
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "same_as": []
+}

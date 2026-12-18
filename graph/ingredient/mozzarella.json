@@ -32,6 +32,15 @@
       "ratio": null,
       "caveat": "Use low-moisture mozzarella and grate it. It melts well and tastes milder, with longer strands.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/burrata",
+      "allows": true,
+      "when": ["technique/garnish", "dish/insalata-caprese"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is firmer and less creamy.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

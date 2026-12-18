@@ -39,6 +39,15 @@
       "ratio": null,
       "caveat": "Ginger brings warmth and bite but not the clean chilli heat or green freshness.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/ginger-paste",
+      "allows": true,
+      "when": ["technique/stir-fry", "technique/marinate", "technique/fry-masala-base"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Grate it finely.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

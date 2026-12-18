@@ -1,0 +1,40 @@
+{
+  "id": "ingredient/chocolate-spread",
+  "tier": "drafted",
+  "names": {"en": "Chocolate spread"},
+  "aliases": {"en": ["chocolate hazelnut spread", "hazelnut spread"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A sweet, smooth spread of sugar, oil, cocoa and often hazelnuts. It is spread on bread, rolled into crêpes and swirled through cakes.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/tree-nuts", "basis": "Recorded strictly: most are made with hazelnuts.", "certain": false},
+      {"fact": "fact/milk", "basis": "Recorded strictly: most hold milk powder.", "certain": false},
+      {"fact": "fact/soy", "basis": "Recorded strictly: many hold soy lecithin.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/sulphites", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/dark-chocolate",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/melt", "technique/temper"],
+      "ratio": null,
+      "caveat": "It is much sweeter and oily, and it never sets like melted chocolate.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

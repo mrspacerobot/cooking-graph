@@ -1,0 +1,37 @@
+{
+  "id": "ingredient/mixed-herbs",
+  "tier": "drafted",
+  "names": {"en": "Mixed herbs"},
+  "aliases": {"en": ["dried mixed herbs", "Italian seasoning"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A dried blend of thyme, oregano, basil, marjoram and other herbs. It goes in early so the herbs soften in the liquid, and too much tastes dusty.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/oregano",
+      "allows": true,
+      "when": ["technique/make-a-tomato-sauce", "technique/marinate", "technique/simmer"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is less pungent and tastes of thyme too.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

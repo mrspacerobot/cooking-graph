@@ -2,7 +2,7 @@
   "id": "ingredient/milk",
   "tier": "drafted",
   "names": {"en": "Milk", "fr": "Lait", "es": "leche", "it": "latte", "tr": "süt"},
-  "aliases": {"en": ["whole milk"]},
+  "aliases": {"en": ["whole milk", "semi-skimmed milk", "full-fat milk"]},
   "plurals": {},
   "uncountable": true,
   "is_a": [],
@@ -48,6 +48,15 @@
       "not_when": ["technique/blanch", "technique/boil-pasta", "technique/deglaze", "technique/pressure-cook"],
       "ratio": null,
       "caveat": "It gives a richer, softer result and browns and scorches more easily. It curdles on a pan deglaze and foams over in a hard boil or a pressure cooker.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/oat-milk",
+      "allows": true,
+      "when": ["technique/make-a-bechamel", "technique/make-crepes", "technique/whisk-a-batter"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "volume"},
+      "caveat": "It holds milk, so it does not suit a cook who avoids dairy.",
       "tier": "drafted"
     }
   ],

@@ -1,0 +1,46 @@
+{
+  "id": "ingredient/margarine",
+  "tier": "drafted",
+  "names": {"en": "Margarine"},
+  "aliases": {"en": ["baking spread", "vegetable spread"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A spreadable fat of vegetable oils set firm. It spreads straight from the fridge and bakes soft cakes, but it holds water, so it fries and browns less well than butter.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/milk", "basis": "Recorded strictly: some brands hold buttermilk or whey.", "certain": false},
+      {
+        "fact": "fact/soy",
+        "basis": "Recorded strictly: many brands hold soy lecithin or soybean oil.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/butter",
+      "allows": true,
+      "when": [
+        "technique/bake", "technique/make-a-roux", "technique/make-shortcrust-pastry", "technique/spread",
+        "technique/whisk-a-batter"
+      ],
+      "not_when": ["technique/make-brown-butter", "technique/sear"],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It holds water and browns poorly, so it does not baste or brown like butter.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

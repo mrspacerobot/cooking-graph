@@ -1,0 +1,50 @@
+{
+  "id": "ingredient/salami",
+  "tier": "drafted",
+  "names": {"en": "Salami"},
+  "aliases": {"en": ["salame", "milano salami"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/cooked-meats", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A cured, air-dried sausage of seasoned pork, sliced thin and eaten as it is. Heated, its fat runs and its edges crisp, as on a pizza.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/meat", "basis": "It is a cured sausage of meat.", "certain": true},
+      {"fact": "fact/pork", "basis": "Recorded strictly: most salami is made of pork.", "certain": false},
+      {
+        "fact": "fact/sulphites",
+        "basis": "Recorded strictly: cured sausages are often kept with sulphites.",
+        "certain": false
+      },
+      {"fact": "fact/milk", "basis": "Recorded strictly: some are made with milk powder or lactose.", "certain": false},
+      {"fact": "fact/alcohol", "basis": "Recorded strictly: some are seasoned with wine.", "certain": false}
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/sesame",
+      "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/pepperoni",
+      "allows": true,
+      "when": ["technique/sandwich", "technique/fry-cured-sausage"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is milder and curls less when baked.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/italian", "tier": "drafted"}
+  ],
+  "same_as": []
+}

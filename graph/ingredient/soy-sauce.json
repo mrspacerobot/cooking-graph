@@ -44,6 +44,15 @@
       "ratio": null,
       "caveat": "Use a little for savoury depth and taste the glaze separately. Soy sauce is saltier and lacks the vinegar tang.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/teriyaki-sauce",
+      "allows": true,
+      "when": ["technique/glaze", "technique/glaze-with-teriyaki-sauce", "technique/stir-fry"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Add sugar and a splash of mirin, and reduce it until glossy.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

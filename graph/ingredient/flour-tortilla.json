@@ -2,7 +2,7 @@
   "id": "ingredient/flour-tortilla",
   "tier": "drafted",
   "names": {"en": "Flour tortilla", "es": "Tortilla de harina"},
-  "aliases": {"en": ["wheat tortilla", "tortilla wrap"]},
+  "aliases": {"en": ["wheat tortilla", "tortilla wrap", "tortilla wraps"]},
   "plurals": {"en": "Flour tortillas", "es": "Tortillas de harina"},
   "uncountable": false,
   "is_a": [],

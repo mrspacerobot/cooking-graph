@@ -1,0 +1,39 @@
+{
+  "id": "ingredient/sweet-potato",
+  "tier": "drafted",
+  "names": {"en": "Sweet potato"},
+  "aliases": {"en": ["kumara"]},
+  "plurals": {"en": "Sweet potatoes"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/root-vegetables", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "An orange-fleshed tuber, sweeter and softer than a potato. It roasts to a caramel edge and mashes smooth, and it cooks faster and holds less shape than a potato.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/potato",
+      "allows": true,
+      "when": ["technique/roast", "technique/mash"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is sweeter and softer and cooks faster.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

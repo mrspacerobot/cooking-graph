@@ -2,7 +2,7 @@
   "id": "preparation/fried-onions",
   "tier": "drafted",
   "names": {"en": "Fried onions"},
-  "aliases": {"en": ["birista", "beresta", "crisp fried onions"]},
+  "aliases": {"en": ["birista", "beresta", "crisp fried onions", "crispy onions", "crispy fried onions"]},
   "plurals": {"en": "Fried onions"},
   "uncountable": false,
   "is": "Thinly sliced onions fried in plenty of fat until deep brown and crisp, then drained. They are layered into rice, scattered on top of a dish or crushed into a gravy.",
@@ -31,5 +31,6 @@
   "belongs_to": [
     {"thing": "cuisine/indian", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": []
 }

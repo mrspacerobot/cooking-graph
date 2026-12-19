@@ -262,6 +262,11 @@
         "teaches": {"is": "list", "of": {"is": "link", "to": ["technique"]}},
         "stands_in_for": {"is": "list", "of": {"is": "shape", "name": "stand_in"}},
         "belongs_to": {"is": "list", "of": {"is": "link", "to": ["cuisine"]}},
+        "bought": {
+          "is": "object",
+          "or_absent": true,
+          "fields": {"value": {"is": "boolean"}, "tier": {"is": "word", "from": "tiers"}}
+        },
         "same_as": {"is": "list", "of": {"is": "shape", "name": "same_as"}}
       }
     },

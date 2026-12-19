@@ -41,5 +41,6 @@
   "belongs_to": [
     {"thing": "cuisine/lebanese", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": []
 }

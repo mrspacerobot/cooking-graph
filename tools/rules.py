@@ -399,14 +399,31 @@ def model_document(root, model):
     return issues
 
 
-def familiar_only_says_yes(things):
-    """A dish a home cook knows is marked familiar. Any other dish leaves the mark out, so no mark says false."""
+MARKS_THAT_ONLY_SAY_YES = {
+    "familiar": ("dish", "a dish that is not familiar leaves the mark out"),
+    "bought": ("preparation", "a preparation no shop sells ready-made leaves the mark out"),
+}
+
+
+def marks_only_say_yes(things):
+    """A mark such as familiar or bought is written only to say yes. A thing it does not hold for leaves it out."""
     issues = []
-    for thing_id, thing in of_kind(things, "dish"):
-        statement = thing.data.get("familiar")
-        if statement is not None and statement["value"] is not True:
-            message = "a dish that is not familiar leaves the mark out"
-            issues.append(Issue(thing.path, "familiar.value", "familiar-false", message))
+    for field, (kind, message) in MARKS_THAT_ONLY_SAY_YES.items():
+        for thing_id, thing in of_kind(things, kind):
+            statement = thing.data.get(field)
+            if statement is not None and statement["value"] is not True:
+                issues.append(Issue(thing.path, field + ".value", field + "-false", message))
+    return issues
+
+
+def bought_has_its_own_slug(things):
+    """A cook's pantry names a bought preparation and an ingredient by their slug alone, so the two never share one."""
+    issues = []
+    for thing_id, thing in of_kind(things, "preparation"):
+        slug = thing_id.split("/", 1)[1]
+        if "bought" in thing.data and "ingredient/" + slug in things:
+            message = "ingredient/%s has the same slug: a pantry could not tell the two apart" % slug
+            issues.append(Issue(thing.path, "bought", "bought-shares-a-slug", message))
     return issues
 
 
@@ -445,5 +462,6 @@ BASE_RULES = [
     names_once_per_kind,
     no_loops,
     programs_hold_together,
-    familiar_only_says_yes,
+    marks_only_say_yes,
+    bought_has_its_own_slug,
 ]

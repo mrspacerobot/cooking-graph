@@ -31,5 +31,6 @@
     }
   ],
   "belongs_to": [],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": []
 }

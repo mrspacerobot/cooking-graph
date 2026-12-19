@@ -2,7 +2,7 @@
   "id": "preparation/vinaigrette",
   "tier": "drafted",
   "names": {"en": "Vinaigrette", "fr": "Vinaigrette", "es": "vinagreta"},
-  "aliases": {"en": ["French dressing", "mustard vinaigrette"]},
+  "aliases": {"en": ["French dressing", "mustard vinaigrette", "salad dressing", "bottled salad dressing"]},
   "plurals": {},
   "uncountable": true,
   "is": "Oil whisked into vinegar and mustard until they hold together for a while: the dressing of French salads.",
@@ -47,6 +47,7 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q847441", "tier": "sourced"}
   ]

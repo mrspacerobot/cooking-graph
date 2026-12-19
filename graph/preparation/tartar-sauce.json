@@ -37,6 +37,7 @@
   ],
   "stands_in_for": [],
   "belongs_to": [],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q348947", "tier": "sourced"}
   ]

@@ -2,7 +2,7 @@
   "id": "preparation/pesto",
   "tier": "drafted",
   "names": {"en": "Pesto", "fr": "Pesto"},
-  "aliases": {"en": ["pesto alla genovese", "basil pesto"]},
+  "aliases": {"en": ["pesto alla genovese", "basil pesto", "green pesto", "jarred pesto"]},
   "plurals": {},
   "uncountable": true,
   "is": "A raw, thick, green sauce of Liguria, pounded from basil, garlic, pine nuts, grated hard cheese and olive oil. It is stirred into hot pasta off the heat.",
@@ -28,6 +28,7 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "bought": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q9896", "tier": "sourced"}
   ]

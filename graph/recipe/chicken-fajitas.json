@@ -1,0 +1,87 @@
+{
+  "id": "recipe/chicken-fajitas",
+  "tier": "drafted",
+  "names": {"en": "Chicken fajitas"},
+  "aliases": {},
+  "makes": "dish/chicken-fajitas",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {
+      "thing": "ingredient/chicken-breast",
+      "amount": {"value": 500, "unit": "gram"},
+      "forms": ["form/sliced"],
+      "part": "chicken"
+    },
+    {"thing": "ingredient/oil", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/chili-powder", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "spice"},
+    {"thing": "ingredient/cumin", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "cumin"},
+    {"thing": "ingredient/lime", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "lime"},
+    {"thing": "ingredient/salt", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/bell-pepper",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/sliced"],
+      "part": "peppers"
+    },
+    {"thing": "ingredient/onion", "amount": {"value": 1, "unit": "piece"}, "forms": ["form/sliced"], "part": "onion"},
+    {"thing": "ingredient/flour-tortilla", "amount": {"value": 8, "unit": "piece"}, "forms": [], "part": "tortillas"},
+    {"thing": "ingredient/sour-cream", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "sour-cream"},
+    {"thing": "ingredient/tomato-salsa", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "salsa"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/mixing-bowl", "equipment/chefs-knife",
+    "equipment/cutting-board", "equipment/tongs"
+  ],
+  "steps": [
+    {
+      "technique": "technique/slice",
+      "works_on": ["ingredient/bell-pepper", "ingredient/onion"],
+      "with": [],
+      "text": "Slice the {peppers:plural} and the {onion} into thin strips.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/marinate",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": ["ingredient/oil", "ingredient/chili-powder", "ingredient/cumin", "ingredient/lime", "ingredient/salt"],
+      "text": "Cut the {chicken} into strips about the width of a finger. In a bowl, mix half the {oil} with the {spice}, the {cumin}, the juice of the {lime} and the {salt}. Turn the strips of {chicken} in it and leave them.",
+      "time": {"from": 10, "to": 30, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["raw-meat-or-fish"],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": ["ingredient/bell-pepper"],
+      "with": ["ingredient/oil", "ingredient/onion"],
+      "text": "Heat the rest of the {oil} in a large frying pan over a high heat until it shimmers. Fry the {peppers:plural} and the {onion}, tossing often, until they soften and char at the edges. Tip them onto a plate.",
+      "time": {"from": 4, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sear",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": [],
+      "text": "Put the pan back over a high heat and add the {chicken} with its marinade in a single layer. Leave it until browned underneath, then toss and cook until golden all over. Check the thickest strip against a trusted guide to doneness. Return the vegetables and toss together.",
+      "time": {"from": 5, "to": 7, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/griddle",
+      "works_on": ["ingredient/flour-tortilla"],
+      "with": ["ingredient/sour-cream", "ingredient/tomato-salsa"],
+      "text": "Warm the {tortillas:plural} one at a time in a dry pan until soft, and wrap them in a clean cloth. Bring the pan to the table with the {tortillas:plural}[sour-cream: , the {sour-cream}][salsa: and the {salsa}], so that everyone fills their own.",
+      "time": {"from": 30, "to": 60, "unit": "second"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

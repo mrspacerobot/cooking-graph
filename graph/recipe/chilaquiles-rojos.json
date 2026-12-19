@@ -1,0 +1,96 @@
+{
+  "id": "recipe/chilaquiles-rojos",
+  "tier": "drafted",
+  "names": {"en": "Chilaquiles rojos"},
+  "aliases": {},
+  "makes": "dish/chilaquiles-rojos",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/guajillo-chilli", "amount": {"value": 3, "unit": "piece"}, "forms": [], "part": "chillies"},
+    {"thing": "ingredient/tinned-tomatoes", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "tomatoes"},
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 0.5, "unit": "piece"},
+      "forms": ["form/chopped"],
+      "part": "onion"
+    },
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": [], "part": "garlic"},
+    {"thing": "ingredient/oil", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/salt", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {"thing": "ingredient/tortilla-chip", "amount": {"value": 200, "unit": "gram"}, "forms": [], "part": "chips"},
+    {"thing": "ingredient/egg", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "eggs"},
+    {"thing": "ingredient/feta", "amount": {"value": 80, "unit": "gram"}, "forms": [], "part": "cheese"},
+    {"thing": "ingredient/sour-cream", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "cream"},
+    {
+      "thing": "ingredient/coriander-leaf",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": ["form/chopped"],
+      "part": "herbs"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/saucepan", "equipment/blender", "equipment/spatula"
+  ],
+  "steps": [
+    {
+      "technique": "technique/toast",
+      "works_on": ["ingredient/guajillo-chilli"],
+      "with": [],
+      "text": "Wipe the {chillies:plural}, split them and shake out the seeds. Toast them in a dry pan over a medium heat, pressing them flat, until they smell toasty and blister. Soak them in hot water until soft.",
+      "time": {"from": 15, "to": 20, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/puree",
+      "works_on": ["ingredient/tinned-tomatoes"],
+      "with": ["ingredient/guajillo-chilli", "ingredient/onion", "ingredient/garlic", "ingredient/salt"],
+      "text": "Drain the {chillies:plural} and blend them with the {tomatoes}, the {onion}, the {garlic} and the {salt} until smooth.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-the-sauce",
+      "works_on": ["ingredient/tinned-tomatoes"],
+      "with": ["ingredient/oil"],
+      "text": "Heat most of the {oil} in a wide pan over a medium-high heat. Pour in the sauce all at once, as it spits, and stir. Simmer until it darkens and thickens enough to coat a spoon.",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/tortilla-chip"],
+      "with": [],
+      "text": "Take the pan off the heat and toss the {chips} in the sauce until every one is coated but still has some crunch.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-eggs",
+      "works_on": ["ingredient/egg"],
+      "with": ["ingredient/oil"],
+      "text": "[eggs: Fry the {eggs:plural} in the rest of the {oil} in another pan until the whites set and the edges crisp.]",
+      "time": {"from": 3, "to": 4, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["raw-or-lightly-cooked-egg"],
+      "makes": []
+    },
+    {
+      "technique": "technique/garnish",
+      "works_on": ["ingredient/tortilla-chip"],
+      "with": ["ingredient/egg", "ingredient/feta", "ingredient/sour-cream", "ingredient/coriander-leaf"],
+      "text": "Share the {chips} between plates[eggs:  and top each with a fried {eggs}]. Crumble over the {cheese}, spoon on the {cream}[herbs: , scatter with the {herbs}] and serve at once.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

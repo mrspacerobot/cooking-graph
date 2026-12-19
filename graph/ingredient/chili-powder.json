@@ -34,6 +34,15 @@
       "ratio": null,
       "caveat": "It has no salt and less garlic and onion than the blend, so season the meat to taste.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/curry-powder",
+      "allows": false,
+      "when": [],
+      "not_when": ["technique/bloom-ground-spices"],
+      "ratio": null,
+      "caveat": "American chili powder is chilli, cumin, oregano and garlic, with no turmeric, coriander or fenugreek, so the dish tastes of chili con carne rather than curry.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

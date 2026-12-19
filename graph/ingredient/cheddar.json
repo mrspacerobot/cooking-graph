@@ -38,6 +38,15 @@
       "ratio": null,
       "caveat": "Choose mild cheddar. It will melt over the rolls, with a stronger flavour and a little more oil on top.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/american-cheese",
+      "allows": true,
+      "when": ["technique/melt-cheese-on-top"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It melts less smoothly and can turn oily under a lid; slice it thinly so it melts before the meat overcooks.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

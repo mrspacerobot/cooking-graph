@@ -1,0 +1,116 @@
+{
+  "id": "recipe/kung-pao-chicken",
+  "tier": "drafted",
+  "names": {"en": "Kung pao chicken"},
+  "aliases": {},
+  "makes": "dish/kung-pao-chicken",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {
+      "thing": "ingredient/chicken-thigh",
+      "amount": {"value": 500, "unit": "gram"},
+      "forms": ["form/diced"],
+      "part": "chicken"
+    },
+    {"thing": "ingredient/soy-sauce", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "marinade"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "marinade"},
+    {"thing": "ingredient/soy-sauce", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "sauce"},
+    {"thing": "ingredient/black-vinegar", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "sauce"},
+    {"thing": "ingredient/sugar", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "sauce"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "sauce"},
+    {"thing": "ingredient/oil", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/dried-red-chilli", "amount": {"value": 10, "unit": "piece"}, "forms": [], "part": "chillies"},
+    {
+      "thing": "ingredient/sichuan-pepper",
+      "amount": {"value": 1, "unit": "teaspoon"},
+      "forms": [],
+      "part": "sichuan-pepper"
+    },
+    {
+      "thing": "ingredient/garlic",
+      "amount": {"value": 3, "unit": "clove"},
+      "forms": ["form/sliced"],
+      "part": "aromatics"
+    },
+    {
+      "thing": "ingredient/ginger",
+      "amount": {"value": 10, "unit": "gram"},
+      "forms": ["form/sliced"],
+      "part": "aromatics"
+    },
+    {"thing": "ingredient/spring-onion", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "spring-onion"},
+    {"thing": "ingredient/peanut", "amount": {"value": 75, "unit": "gram"}, "forms": [], "part": "peanuts"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/wok", "equipment/mixing-bowl", "equipment/chefs-knife", "equipment/cutting-board",
+    "equipment/spatula"
+  ],
+  "steps": [
+    {
+      "technique": "technique/cut-into-small-pieces",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": [],
+      "text": "Cut the {chicken} into small cubes about the width of a fingertip.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/marinate",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": ["ingredient/soy-sauce", "ingredient/cornstarch"],
+      "text": "Mix the {chicken} with the {marinade.soy-sauce} and the {marinade.cornstarch} and leave it while you prepare the rest.",
+      "time": {"from": 10, "to": 20, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["raw-meat-or-fish"],
+      "makes": []
+    },
+    {
+      "technique": "technique/whisk",
+      "works_on": [],
+      "with": [
+        "ingredient/soy-sauce", "ingredient/black-vinegar", "ingredient/sugar", "ingredient/cornstarch",
+        "ingredient/spring-onion", "ingredient/dried-red-chilli"
+      ],
+      "text": "In a small bowl, stir together the {sauce.soy-sauce}, the {sauce.black-vinegar}, the {sauce.sugar}, the {sauce.cornstarch} and a splash of water until smooth. Cut the {spring-onion:plural} into short lengths and snip the {chillies:plural} into pieces, shaking out most of the seeds.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-dried-chillies",
+      "works_on": ["ingredient/dried-red-chilli", "ingredient/sichuan-pepper"],
+      "with": ["ingredient/oil"],
+      "text": "Heat the wok over a high heat, add the {oil} and lower the heat a little. Add the {chillies:plural}[sichuan-pepper:  and the {sichuan-pepper}] and stir briefly until the {chillies:plural} darken a shade and smell toasty.",
+      "time": {"from": 10, "to": 20, "unit": "second"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": [],
+      "with": ["ingredient/chicken-thigh", "ingredient/garlic", "ingredient/ginger", "ingredient/spring-onion"],
+      "text": "Turn the heat back up, add the {chicken} at once and stir-fry until it is opaque and lightly browned. Add the {aromatics.garlic}, the {aromatics.ginger} and the {spring-onion} and stir-fry until fragrant. Check the largest piece against a trusted guide to doneness.",
+      "time": {"from": 4, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": [
+        "ingredient/soy-sauce", "ingredient/black-vinegar", "ingredient/sugar", "ingredient/cornstarch",
+        "ingredient/peanut"
+      ],
+      "text": "Stir the sauce and pour it in. Toss until it thickens and coats the {chicken} with a gloss, then toss in the {peanuts:plural} and serve at once.",
+      "time": {"from": 30, "to": 60, "unit": "second"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

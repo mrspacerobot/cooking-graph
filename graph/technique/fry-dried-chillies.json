@@ -1,0 +1,43 @@
+{
+  "id": "technique/fry-dried-chillies",
+  "tier": "drafted",
+  "names": {"en": "Fry dried chillies"},
+  "aliases": {"en": ["fry dried chilli", "fry the dried chillies", "fry dried chillies and Sichuan pepper"]},
+  "does": "Fries dried chillies, often with Sichuan pepper, briefly in hot oil in a wok until they darken a shade and scent the oil, and then stir-fries the main food in that oil. It is the opening move of a Sichuan stir-fry such as kung pao chicken.",
+  "intro": null,
+  "how": [
+    "Snip the dried chillies into short lengths and shake out most of the seeds.",
+    "Heat the wok, add the oil and lower the heat a little.",
+    "Add the chillies, and the Sichuan pepper if using, and stir briefly until the chillies turn a shade darker and smell toasty.",
+    "Add the main food straight away so the chillies stop darkening."
+  ],
+  "cues": [
+    {"sense": "see", "text": "The chillies turn from bright red to a deep, shiny red-brown."},
+    {"sense": "smell", "text": "A toasty, fragrant smell that catches the back of the throat."}
+  ],
+  "mistakes": [
+    {
+      "mistake": "Burnt, black chillies.",
+      "fix": "Lower the heat before they go in and add the main food the moment they darken."
+    },
+    {"mistake": "Chillies that stay pale.", "fix": "Let the oil get hot enough to sizzle them at once."}
+  ],
+  "quiz": [],
+  "works_on": [
+    {"thing": "group/tempering-spices", "tier": "drafted"},
+    {"thing": "ingredient/sichuan-pepper", "tier": "drafted"}
+  ],
+  "makes": [],
+  "needs": [],
+  "comes_after": [],
+  "variant_of": [
+    {
+      "thing": "technique/temper-spices-in-hot-fat",
+      "differs": "The scented oil stays in the wok and the main food is stir-fried in it, rather than being poured over a finished dish.",
+      "tier": "drafted"
+    }
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ]
+}

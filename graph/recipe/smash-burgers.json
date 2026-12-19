@@ -1,0 +1,99 @@
+{
+  "id": "recipe/smash-burgers",
+  "tier": "drafted",
+  "names": {"en": "Smash burgers"},
+  "aliases": {},
+  "makes": "dish/smash-burgers",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/minced-beef", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "beef"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.5, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {"thing": "ingredient/american-cheese", "amount": {"value": 4, "unit": "slice"}, "forms": [], "part": "cheese"},
+    {
+      "thing": "ingredient/burger-bun",
+      "amount": {"value": 4, "unit": "piece"},
+      "forms": ["form/halved"],
+      "part": "buns"
+    },
+    {"thing": "ingredient/onion", "amount": {"value": 0.5, "unit": "piece"}, "forms": ["form/sliced"], "part": "onion"},
+    {
+      "thing": "ingredient/pickled-cucumber",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/sliced"],
+      "part": "pickles"
+    },
+    {"thing": "ingredient/lettuce", "amount": {"value": 4, "unit": "leaf"}, "forms": [], "part": "lettuce"},
+    {"thing": "ingredient/ketchup", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "ketchup"},
+    {
+      "thing": "ingredient/yellow-mustard",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": [],
+      "part": "mustard"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/spatula", "equipment/chefs-knife",
+    "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/shape",
+      "works_on": ["ingredient/minced-beef"],
+      "with": [],
+      "text": "Divide the {beef} into even portions and roll each loosely into a ball, without packing it tight. Keep them in the fridge until the pan is hot.",
+      "time": null,
+      "temperature": null,
+      "safety_points": ["raw-meat-or-fish"],
+      "makes": []
+    },
+    {
+      "technique": "technique/toast",
+      "works_on": ["ingredient/burger-bun"],
+      "with": [],
+      "text": "Heat a heavy frying pan over a medium heat and toast the {buns:plural} cut side down until golden. Set them aside.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/smash-a-burger",
+      "works_on": ["ingredient/minced-beef"],
+      "with": ["ingredient/salt", "ingredient/black-pepper"],
+      "text": "Turn the heat up until the pan smokes. Cook the balls of {beef} in batches: lay each in the dry pan and at once press it thin with a stiff spatula. Season the tops with the {salt} and the {black-pepper}. Leave them until the edges are dark brown and lacy, then scrape them up and turn them.",
+      "time": {"from": 2, "to": 3, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/melt-cheese-on-top",
+      "works_on": ["ingredient/american-cheese"],
+      "with": [],
+      "text": "Lay a slice of {cheese} on each patty at once and cook until it slumps and turns glossy. Check a patty against a trusted guide to doneness.",
+      "time": {"from": 30, "to": 60, "unit": "second"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/sandwich",
+      "works_on": ["ingredient/burger-bun"],
+      "with": [
+        "ingredient/minced-beef", "ingredient/american-cheese", "ingredient/ketchup", "ingredient/yellow-mustard",
+        "ingredient/pickled-cucumber", "ingredient/onion", "ingredient/lettuce"
+      ],
+      "text": "Spread the bottom of each bun with the {ketchup} and the {mustard}[pickles: , lay on the {pickles:plural}][onion: , scatter over the {onion}] and add the patty. [lettuce: Top with the {lettuce}. ]Close with the top of the bun and serve at once.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

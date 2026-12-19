@@ -3,7 +3,7 @@
 Written by `./safety strict`. An ingredient holds a fact for certain, or the fact is recorded strictly because a common form of the ingredient may hold it.
 The rows below are the strict ones. How strict to be is for the owner to rule, reason by reason. Every safety record is unverified either way.
 
-476 of the 818 facts that ingredients hold are strict.
+479 of the 822 facts that ingredients hold are strict.
 
 | Fact | Basis | Ingredients |
 |---|---|---|
@@ -33,7 +33,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/celery` | Recorded strictly: some brands are spiced with celery. | worcestershire-sauce |
 | `fact/celery` | Recorded strictly: some brands spice the sauce with celery. | baked-beans |
 | `fact/celery` | Recorded strictly: some ketchups are spiced with celery. | ketchup |
-| `fact/celery` | Recorded strictly: some spice blends hold celery seed. | chili-powder, taco-seasoning |
+| `fact/celery` | Recorded strictly: some spice blends hold celery seed. | chili-powder, curry-powder, taco-seasoning |
 | `fact/celery` | Some curry powders hold celery seed. | japanese-curry-roux |
 | `fact/celery` | Spice mixes and extracts for sausages often hold celery. | andouillette |
 | `fact/celery` | Stock is usually made with celery, and stock cubes often hold it. | beef-stock, chicken-stock, fish-stock, stock, vegetable-stock |
@@ -148,6 +148,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/mustard` | Often pickled with mustard seed. | cornichons |
 | `fact/mustard` | Recorded strictly: American-style baked beans are often seasoned with mustard. | baked-beans |
 | `fact/mustard` | Recorded strictly: a bought roast chicken may be seasoned with a mix that holds mustard. | cooked-chicken |
+| `fact/mustard` | Recorded strictly: many curry powders hold mustard seed or mustard flour. | curry-powder |
 | `fact/mustard` | Recorded strictly: some are spiced with mustard. | okonomiyaki-sauce, tonkatsu-sauce, yakisoba-sauce |
 | `fact/mustard` | Recorded strictly: some brands are spiced with mustard. | worcestershire-sauce |
 | `fact/mustard` | Recorded strictly: some hot sauces are made with mustard. | hot-sauce |
@@ -193,6 +194,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/slaughter-product` | Recorded strictly: cheese is often set with animal rennet. | cheddar, cottage-cheese, monterey-jack |
 | `fact/slaughter-product` | Recorded strictly: it is made from the whey of cheese that may be set with animal rennet. | ricotta |
 | `fact/slaughter-product` | Recorded strictly: some lighter ones are set with gelatine. | sour-cream |
+| `fact/slaughter-product` | Recorded strictly: the cheese it is made from is often set with animal rennet. | american-cheese |
 | `fact/slaughter-product` | Recorded strictly: the skin may be made of collagen from hide. | italian-sausage |
 | `fact/slaughter-product` | Ricotta is made from the whey of cheese that was set with animal rennet. | ricotta-salata |
 | `fact/slaughter-product` | Some cane sugar is whitened with bone char. | brown-sugar, savoiardi, sugar |

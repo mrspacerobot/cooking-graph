@@ -1,0 +1,107 @@
+{
+  "id": "recipe/burritos",
+  "tier": "drafted",
+  "names": {"en": "Burritos"},
+  "aliases": {},
+  "makes": "dish/burritos",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/rice", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "rice"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {"thing": "ingredient/oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/onion", "amount": {"value": 1, "unit": "piece"}, "forms": ["form/chopped"], "part": "onion"},
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": ["form/minced"], "part": "garlic"},
+    {"thing": "ingredient/minced-beef", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "beef"},
+    {"thing": "ingredient/chili-powder", "amount": {"value": 2, "unit": "teaspoon"}, "forms": [], "part": "spice"},
+    {"thing": "ingredient/cumin", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "cumin"},
+    {"thing": "ingredient/black-bean", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "beans"},
+    {"thing": "ingredient/flour-tortilla", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "tortillas"},
+    {
+      "thing": "ingredient/cheddar",
+      "amount": {"value": 100, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    },
+    {"thing": "ingredient/tomato-salsa", "amount": {"value": 6, "unit": "tablespoon"}, "forms": [], "part": "salsa"},
+    {"thing": "ingredient/sour-cream", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "sour-cream"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/saucepan", "equipment/frying-pan", "equipment/wooden-spoon",
+    "equipment/chefs-knife", "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/cook-rice",
+      "works_on": ["ingredient/rice"],
+      "with": [],
+      "text": "Rinse the {rice}, put it in a pan with twice its volume of water and a little of the {salt}, and bring to the boil. Cover and cook over the lowest heat until the water is absorbed, then leave it covered off the heat.",
+      "time": {"from": 12, "to": 15, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/fry-onions-golden",
+      "works_on": ["ingredient/onion"],
+      "with": ["ingredient/oil", "ingredient/garlic"],
+      "text": "Heat the {oil} in a frying pan over a medium heat and fry the {onion} until soft and golden. Add the {garlic} towards the end.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/brown-mince",
+      "works_on": ["ingredient/minced-beef"],
+      "with": [],
+      "text": "Turn the heat up, add the {beef} and fry it, breaking it up with a spoon, until browned all over and any liquid has cooked away.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/bloom-ground-spices",
+      "works_on": ["ingredient/chili-powder", "ingredient/cumin"],
+      "with": ["ingredient/salt"],
+      "text": "Stir in the {spice}, the {cumin} and the rest of the {salt} and fry briefly until fragrant.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/black-bean"],
+      "with": [],
+      "text": "Drain and rinse the {beans:plural}, stir them into the pan with a splash of water and simmer until hot, crushing a few with the spoon.",
+      "time": {"from": 3, "to": 4, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/griddle",
+      "works_on": ["ingredient/flour-tortilla"],
+      "with": [],
+      "text": "Warm the {tortillas:plural} one at a time in a dry pan until soft and pliable.",
+      "time": {"from": 20, "to": 30, "unit": "second"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/roll",
+      "works_on": ["ingredient/flour-tortilla"],
+      "with": [
+        "ingredient/rice", "ingredient/minced-beef", "ingredient/black-bean", "ingredient/cheddar",
+        "ingredient/tomato-salsa", "ingredient/sour-cream"
+      ],
+      "text": "Lay a line of the {rice} across the middle of each tortilla, then the meat and beans, the {cheese}, the {salsa}[sour-cream:  and a spoonful of the {sour-cream}]. Fold the bottom edge over the filling, fold in both sides and roll up tightly. Cut in half and serve.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

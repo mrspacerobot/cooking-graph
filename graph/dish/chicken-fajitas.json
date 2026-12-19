@@ -1,0 +1,44 @@
+{
+  "id": "dish/chicken-fajitas",
+  "tier": "drafted",
+  "names": {"en": "Chicken fajitas", "es": "Fajitas de pollo"},
+  "aliases": {"en": ["fajitas", "fajitas de pollo"]},
+  "is": "Strips of chicken marinated in lime, chili powder and cumin, fried hard over a high heat with sliced peppers and onion, and brought to the table sizzling with warm flour tortillas for each person to fill.",
+  "parts": [
+    {
+      "id": "chicken",
+      "role": "main",
+      "options": ["ingredient/chicken-breast", "ingredient/chicken-thigh"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "peppers", "role": "main", "options": ["ingredient/bell-pepper"], "optional": false, "tier": "drafted"},
+    {
+      "id": "onion",
+      "role": "aromatic",
+      "options": ["ingredient/onion", "ingredient/red-onion"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "spice", "role": "seasoning", "options": ["ingredient/chili-powder"], "optional": false, "tier": "drafted"},
+    {"id": "cumin", "role": "seasoning", "options": ["ingredient/cumin"], "optional": false, "tier": "drafted"},
+    {"id": "lime", "role": "acid", "options": ["ingredient/lime"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {"id": "tortillas", "role": "base", "options": ["ingredient/flour-tortilla"], "optional": false, "tier": "drafted"},
+    {"id": "sour-cream", "role": "topping", "options": ["ingredient/sour-cream"], "optional": true, "tier": "drafted"},
+    {"id": "salsa", "role": "topping", "options": ["ingredient/tomato-salsa"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/slice", "tier": "drafted"},
+    {"thing": "technique/marinate", "tier": "drafted"},
+    {"thing": "technique/stir-fry", "tier": "drafted"},
+    {"thing": "technique/sear", "tier": "drafted"},
+    {"thing": "technique/griddle", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

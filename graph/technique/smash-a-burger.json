@@ -1,0 +1,46 @@
+{
+  "id": "technique/smash-a-burger",
+  "tier": "drafted",
+  "names": {"en": "Smash a burger"},
+  "aliases": {"en": ["smash on a hot pan", "smash burger", "smash the patties", "smash the burgers"]},
+  "does": "Presses a loose ball of minced beef flat onto a very hot, dry pan the moment it goes in, so that the thin patty browns hard across its whole face.",
+  "intro": null,
+  "how": [
+    "Heat a heavy pan, without fat, until it is smoking hot.",
+    "Lay in a loose ball of cold minced beef and at once press it flat and thin with a stiff spatula, leaning on it firmly.",
+    "Season the top and leave it alone until the edges are lacy and dark brown.",
+    "Scrape it up with the edge of the spatula, keeping the crust on the meat, and turn it once."
+  ],
+  "cues": [
+    {"sense": "hear", "text": "A loud sizzle the moment the meat touches the pan."},
+    {"sense": "see", "text": "Crisp, dark brown edges and red juices beading on top before it is turned."}
+  ],
+  "mistakes": [
+    {
+      "mistake": "Smashing again once the meat has started to brown.",
+      "fix": "Press only once, at the start. Later the juices are squeezed out."
+    },
+    {"mistake": "A pan that is not hot enough.", "fix": "Wait until it smokes. A cooler pan steams the meat grey."},
+    {
+      "mistake": "Leaving the crust stuck to the pan.",
+      "fix": "Scrape under it firmly with a stiff, sharp-edged spatula."
+    }
+  ],
+  "quiz": [],
+  "works_on": [
+    {"thing": "group/minced-meat", "tier": "drafted"}
+  ],
+  "makes": [],
+  "needs": [],
+  "comes_after": [],
+  "variant_of": [
+    {
+      "thing": "technique/sear",
+      "differs": "The meat goes in as a loose ball and is pressed thin against the pan as it goes in, so that the whole face browns at once, and it is turned only once.",
+      "tier": "drafted"
+    }
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ]
+}

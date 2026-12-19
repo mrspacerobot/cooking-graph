@@ -3,7 +3,15 @@
   "tier": "drafted",
   "names": {"en": "Brown mince"},
   "aliases": {
-    "en": ["brown minced meat", "brown the mince", "brown ground beef", "brown ground meat", "brown the meat"]
+    "en": [
+      "brown minced meat",
+      "brown the mince",
+      "brown ground beef",
+      "brown ground meat",
+      "brown the meat",
+      "fry mince",
+      "fry the mince"
+    ]
   },
   "does": "Fries minced meat over a high heat, broken into small crumbs, until the water it sheds has cooked away and the crumbs turn brown. The browning gives a sauce, a pie filling or a chili its deep, meaty base.",
   "intro": null,

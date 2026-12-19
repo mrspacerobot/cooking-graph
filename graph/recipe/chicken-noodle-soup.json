@@ -1,0 +1,88 @@
+{
+  "id": "recipe/chicken-noodle-soup",
+  "tier": "drafted",
+  "names": {"en": "Chicken noodle soup"},
+  "aliases": {},
+  "makes": "dish/chicken-noodle-soup",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/butter", "amount": {"value": 25, "unit": "gram"}, "forms": [], "part": "butter"},
+    {"thing": "ingredient/onion", "amount": {"value": 1, "unit": "piece"}, "forms": ["form/chopped"], "part": "onion"},
+    {"thing": "ingredient/carrot", "amount": {"value": 2, "unit": "piece"}, "forms": ["form/sliced"], "part": "carrot"},
+    {"thing": "ingredient/celery", "amount": {"value": 2, "unit": "piece"}, "forms": ["form/sliced"], "part": "celery"},
+    {"thing": "ingredient/chicken-stock", "amount": {"value": 1.5, "unit": "litre"}, "forms": [], "part": "stock"},
+    {"thing": "ingredient/bay-leaf", "amount": {"value": 1, "unit": "leaf"}, "forms": [], "part": "bay-leaf"},
+    {"thing": "ingredient/thyme", "amount": {"value": 2, "unit": "sprig"}, "forms": [], "part": "thyme"},
+    {"thing": "ingredient/chicken-thigh", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "chicken"},
+    {"thing": "ingredient/egg-noodle", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "noodles"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {
+      "thing": "ingredient/parsley",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": ["form/chopped"],
+      "part": "parsley"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/stockpot", "equipment/slotted-spoon", "equipment/ladle", "equipment/chefs-knife",
+    "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/sweat",
+      "works_on": ["ingredient/onion", "ingredient/carrot", "ingredient/celery"],
+      "with": ["ingredient/butter"],
+      "text": "Melt the {butter} in a large pot over a medium-low heat. Add the {onion}, the {carrot:plural} and the {celery} and cook gently, stirring now and then, until soft but not coloured.",
+      "time": {"from": 8, "to": 10, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/poach",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": ["ingredient/chicken-stock", "ingredient/bay-leaf", "ingredient/thyme"],
+      "text": "Pour in the {stock}, add the {bay-leaf}[thyme:  and the {thyme}] and bring to a simmer. Lower in the {chicken} and poach at a bare simmer until tender. Check the thickest piece against a trusted guide to doneness.",
+      "time": {"from": 20, "to": 25, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/shred-meat",
+      "works_on": ["ingredient/chicken-thigh"],
+      "with": [],
+      "text": "Lift out the {chicken} and pull it into shreds with a pair of forks. Take out the {bay-leaf}[thyme:  and the {thyme}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/boil-noodles",
+      "works_on": ["ingredient/egg-noodle"],
+      "with": [],
+      "text": "Bring the soup to the boil, add the {noodles} and cook until just tender, stirring to keep them apart.",
+      "time": {"from": 4, "to": 6, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/season",
+      "works_on": ["ingredient/chicken-stock"],
+      "with": ["ingredient/salt", "ingredient/black-pepper", "ingredient/parsley", "ingredient/chicken-thigh"],
+      "text": "Return the {chicken} to the pot and heat through. Season with the {salt} and the {black-pepper}, stir in the {parsley} and serve.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

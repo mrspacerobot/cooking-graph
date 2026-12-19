@@ -1,0 +1,75 @@
+{
+  "id": "dish/kung-pao-chicken",
+  "tier": "drafted",
+  "names": {"en": "Kung pao chicken", "zh": "宫保鸡丁", "zh-Latn": "Gōngbǎo jīdīng"},
+  "aliases": {"en": ["gong bao chicken", "kung po chicken", "Sichuan kung pao chicken"]},
+  "is": "Diced chicken stir-fried with dried chillies and Sichuan pepper, then tossed with peanuts and spring onion in a glossy sweet, sour and salty sauce. A Sichuan dish that is a takeaway favourite the world over.",
+  "parts": [
+    {
+      "id": "chicken",
+      "role": "main",
+      "options": ["ingredient/chicken-thigh", "ingredient/chicken-breast"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "marinade",
+      "role": "seasoning",
+      "options": ["ingredient/soy-sauce", "ingredient/cornstarch"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "chillies",
+      "role": "aromatic",
+      "options": ["ingredient/dried-red-chilli"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "sichuan-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/sichuan-pepper"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "aromatics",
+      "role": "aromatic",
+      "options": ["ingredient/garlic", "ingredient/ginger"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "spring-onion",
+      "role": "aromatic",
+      "options": ["ingredient/spring-onion"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "peanuts", "role": "topping", "options": ["ingredient/peanut"], "optional": false, "tier": "drafted"},
+    {
+      "id": "sauce",
+      "role": "sauce",
+      "options": [
+        "ingredient/soy-sauce", "ingredient/black-vinegar", "ingredient/rice-vinegar", "ingredient/sugar",
+        "ingredient/cornstarch"
+      ],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/cut-into-small-pieces", "tier": "drafted"},
+    {"thing": "technique/marinate", "tier": "drafted"},
+    {"thing": "technique/fry-dried-chillies", "tier": "drafted"},
+    {"thing": "technique/stir-fry", "tier": "drafted"},
+    {"thing": "technique/toss", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

@@ -3,7 +3,17 @@
   "tier": "drafted",
   "names": {"en": "Toss", "fr": "Mélanger"},
   "aliases": {
-    "en": ["toss a salad", "dress", "bind", "mix", "combine", "toss in sauce", "toss in oil"],
+    "en": [
+      "toss a salad",
+      "dress",
+      "bind",
+      "mix",
+      "combine",
+      "toss in sauce",
+      "toss in oil",
+      "toss chips",
+      "toss the chips"
+    ],
     "fr": ["fatiguer la salade"]
   },
   "does": "Coats every piece evenly with a dressing or a sauce by lifting and turning.",

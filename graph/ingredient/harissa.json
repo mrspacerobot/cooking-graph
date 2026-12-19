@@ -1,0 +1,39 @@
+{
+  "id": "ingredient/harissa",
+  "tier": "drafted",
+  "names": {"en": "Harissa"},
+  "aliases": {"en": ["harissa paste", "rose harissa"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A hot North African paste of dried chillies, garlic, caraway and olive oil. A spoonful seasons a stew, a marinade or a dressing, and frying it briefly deepens its taste.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/red-pepper-paste",
+      "allows": true,
+      "when": ["technique/simmer", "technique/marinate"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is hotter and tastes of caraway and garlic; use less.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/moroccan", "tier": "drafted"}
+  ],
+  "same_as": []
+}

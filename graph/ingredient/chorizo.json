@@ -2,7 +2,7 @@
   "id": "ingredient/chorizo",
   "tier": "drafted",
   "names": {"en": "Chorizo", "fr": "Chorizo", "tr": "çorizo"},
-  "aliases": {"en": ["Spanish chorizo"]},
+  "aliases": {"en": ["Spanish chorizo", "cured chorizo"]},
   "plurals": {"en": "Chorizos", "fr": "Chorizos", "tr": "çorizolar"},
   "uncountable": false,
   "is_a": [],

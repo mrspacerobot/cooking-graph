@@ -58,6 +58,15 @@
       "ratio": null,
       "caveat": "It gives a milder, creamier tang and a thicker paste that clings to food.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/buttermilk",
+      "allows": true,
+      "when": ["technique/batter", "technique/make-crepes", "technique/marinate", "technique/whisk-a-batter"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Thin it with a little milk to the pouring thickness of buttermilk.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

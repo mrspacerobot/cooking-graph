@@ -1,0 +1,46 @@
+{
+  "id": "ingredient/wholegrain-mustard",
+  "tier": "drafted",
+  "names": {"en": "Wholegrain mustard"},
+  "aliases": {"en": ["grain mustard", "moutarde à l'ancienne", "seeded mustard"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Mustard with its seeds left whole, milder and more textured than smooth mustard. It is stirred into dressings, sauces and mash off the heat, where its seeds pop between the teeth.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/mustard", "basis": "It is made from mustard seed.", "certain": true},
+      {"fact": "fact/alcohol", "basis": "It holds vinegar, which keeps a trace of alcohol.", "certain": false},
+      {
+        "fact": "fact/sulphites",
+        "basis": "Recorded strictly: it is often made with wine or vinegar kept with sulphites.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/dijon-mustard",
+      "allows": true,
+      "when": ["technique/marinate", "technique/make-a-sauce", "technique/dip"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "volume"},
+      "caveat": "It is milder and seedy, and a sauce is less smooth.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/french", "tier": "drafted"}
+  ],
+  "same_as": []
+}

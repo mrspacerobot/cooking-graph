@@ -41,6 +41,15 @@
       "ratio": null,
       "caveat": "Peas do not give a crisp, starchy, fluffy roasted result.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/sweetcorn",
+      "allows": true,
+      "when": ["technique/stir-fry", "technique/cook-pilaf"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "They are less sweet and turn grey if cooked long.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

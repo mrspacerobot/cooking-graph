@@ -35,6 +35,15 @@
       "ratio": null,
       "caveat": "Raw chicken breast needs cooking before it can be pulled into shreds. These steps start with meat ready to shred and use as a filling.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/turkey-breast",
+      "allows": true,
+      "when": ["technique/fry-a-cutlet", "technique/stir-fry", "technique/pan-fry"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is smaller and a little juicier.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

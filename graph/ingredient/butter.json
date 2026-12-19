@@ -2,7 +2,7 @@
   "id": "ingredient/butter",
   "tier": "drafted",
   "names": {"en": "Butter", "fr": "Beurre", "es": "mantequilla", "it": "burro", "tr": "tereyağı"},
-  "aliases": {"en": ["unsalted butter", "cold butter"]},
+  "aliases": {"en": ["unsalted butter", "cold butter", "salted butter"]},
   "plurals": {},
   "uncountable": true,
   "is_a": [],
@@ -53,6 +53,17 @@
       ],
       "ratio": null,
       "caveat": "It gives a buttery taste and a softer finish, but its milk solids burn at high heat. It cannot stand in where olive oil is the main flavour or a raw finish.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/margarine",
+      "allows": true,
+      "when": [
+        "technique/make-shortcrust-pastry", "technique/make-a-roux", "technique/spread", "technique/whisk-a-batter"
+      ],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is firmer from the fridge; soften it before creaming.",
       "tier": "drafted"
     }
   ],

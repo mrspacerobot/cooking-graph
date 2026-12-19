@@ -1,0 +1,33 @@
+{
+  "id": "ingredient/teriyaki-sauce",
+  "tier": "drafted",
+  "names": {"en": "Teriyaki sauce"},
+  "aliases": {"en": ["teriyaki marinade"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A sweet, glossy Japanese-style sauce of soy sauce, mirin and sugar. It glazes chicken or salmon in the pan at the end, and burns if it is added too soon.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/soy", "basis": "It is made with soy sauce.", "certain": true},
+      {"fact": "fact/gluten", "basis": "Recorded strictly: most soy sauce is brewed with wheat.", "certain": false},
+      {"fact": "fact/wheat", "basis": "Recorded strictly: most soy sauce is brewed with wheat.", "certain": false},
+      {"fact": "fact/alcohol", "basis": "Recorded strictly: it is often made with mirin or sake.", "certain": false}
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish", "fact/lupin",
+      "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork", "fact/sesame",
+      "fact/slaughter-product", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/japanese", "tier": "drafted"}
+  ],
+  "same_as": []
+}

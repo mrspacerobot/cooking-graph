@@ -1,0 +1,52 @@
+{
+  "id": "ingredient/red-curry-paste",
+  "tier": "drafted",
+  "names": {"en": "Red curry paste"},
+  "aliases": {"en": ["Thai red curry paste"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A Thai paste of dried red chillies, lemongrass, galangal, garlic and shrimp paste. It is fried in coconut cream until fragrant before the liquid goes in.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/crustaceans", "basis": "Recorded strictly: most are made with shrimp paste.", "certain": false},
+      {"fact": "fact/fish", "basis": "Recorded strictly: some are made with fish sauce.", "certain": false},
+      {"fact": "fact/soy", "basis": "Recorded strictly: some bought ones hold soy sauce.", "certain": false},
+      {
+        "fact": "fact/wheat",
+        "basis": "Recorded strictly: some bought ones hold soy sauce, which is brewed with wheat.",
+        "certain": false
+      },
+      {
+        "fact": "fact/gluten",
+        "basis": "Recorded strictly: some bought ones hold soy sauce, which is brewed with wheat.",
+        "certain": false
+      }
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/egg", "fact/lupin", "fact/meat",
+      "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork", "fact/sesame",
+      "fact/slaughter-product", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/green-curry-paste",
+      "allows": true,
+      "when": ["technique/fry-the-paste"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is less herby and the curry turns red; heat differs by brand.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/thai", "tier": "drafted"}
+  ],
+  "same_as": []
+}

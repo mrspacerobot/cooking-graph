@@ -35,6 +35,15 @@
       "ratio": null,
       "caveat": "It is all dark meat, so it stays juicier but has no white meat.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/chicken-drumstick",
+      "allows": true,
+      "when": ["technique/roast"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Boneless thighs cook faster.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

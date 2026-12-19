@@ -51,6 +51,15 @@
       "ratio": null,
       "caveat": "Use a little in the glaze, then taste. Dijon is sharper and less bright yellow.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/wholegrain-mustard",
+      "allows": true,
+      "when": ["technique/marinate", "technique/make-a-sauce", "technique/dip"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "volume"},
+      "caveat": "It is hotter and smooth.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

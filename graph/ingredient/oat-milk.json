@@ -1,0 +1,38 @@
+{
+  "id": "ingredient/oat-milk",
+  "tier": "drafted",
+  "names": {"en": "Oat milk"},
+  "aliases": {"en": ["oat drink", "oatmilk"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A plant milk made from oats blended with water and strained. It is creamy and slightly sweet, warms and froths like milk, and thickens a little when it is boiled.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/gluten", "basis": "Oats are listed among the cereals containing gluten.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/milk",
+      "allows": true,
+      "when": ["technique/make-a-bechamel", "technique/make-crepes", "technique/whisk-a-batter"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "volume"},
+      "caveat": "It is slightly sweet and thickens a little more when it boils.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

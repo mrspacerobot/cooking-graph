@@ -1,0 +1,38 @@
+{
+  "id": "ingredient/frankfurter",
+  "tier": "drafted",
+  "names": {"en": "Frankfurter"},
+  "aliases": {"en": ["hot dog", "hot dog sausage", "wiener", "frankfurter sausage"]},
+  "plurals": {"en": "Frankfurters"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/cooked-meats", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A smoked, cooked sausage of finely ground meat, sold ready to eat. It only needs warming in hot water or a pan and splits if it boils hard.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/meat", "basis": "It is a sausage of meat.", "certain": true},
+      {"fact": "fact/pork", "basis": "Recorded strictly: many are made of pork.", "certain": false},
+      {"fact": "fact/milk", "basis": "Recorded strictly: some are made with milk protein.", "certain": false},
+      {"fact": "fact/gluten", "basis": "Recorded strictly: some are made with a cereal filler.", "certain": false},
+      {"fact": "fact/wheat", "basis": "Recorded strictly: some are made with a cereal filler.", "certain": false},
+      {"fact": "fact/mustard", "basis": "Recorded strictly: some are spiced with mustard.", "certain": false},
+      {"fact": "fact/celery", "basis": "Recorded strictly: some are spiced with celery.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/lupin", "fact/molluscs", "fact/peanuts", "fact/sesame", "fact/slaughter-product", "fact/soy",
+      "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "same_as": []
+}

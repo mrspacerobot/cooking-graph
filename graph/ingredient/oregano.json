@@ -32,6 +32,15 @@
       "ratio": null,
       "caveat": "It tastes sharper and more peppery, so use a little less.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/mixed-herbs",
+      "allows": true,
+      "when": ["technique/make-a-tomato-sauce", "technique/marinate", "technique/simmer"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is stronger; use a little less.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

@@ -1,0 +1,41 @@
+{
+  "id": "ingredient/oven-chips",
+  "tier": "drafted",
+  "names": {"en": "Oven chips"},
+  "aliases": {"en": ["frozen chips", "frozen fries", "oven fries"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Potato chips par-fried and frozen, to be baked on a tray. They crisp best spread out in a single layer in a very hot oven.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/gluten", "basis": "Recorded strictly: some are coated in a wheat batter.", "certain": false},
+      {"fact": "fact/wheat", "basis": "Recorded strictly: some are coated in a wheat batter.", "certain": false}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/potato",
+      "allows": true,
+      "when": ["dish/fish-and-chips"],
+      "not_when": ["technique/mash"],
+      "ratio": null,
+      "caveat": "Bake them on a tray instead of frying the chips.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "same_as": []
+}

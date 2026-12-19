@@ -1,0 +1,30 @@
+{
+  "id": "ingredient/sweet-chilli-sauce",
+  "tier": "drafted",
+  "names": {"en": "Sweet chilli sauce"},
+  "aliases": {"en": ["sweet chili sauce", "Thai sweet chilli sauce"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "A sticky, sweet and mildly hot sauce of chilli, garlic, sugar and vinegar. It is a dip and a glaze, and it caramelises quickly over heat.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/alcohol", "basis": "It holds vinegar, which keeps a trace of alcohol.", "certain": false}
+    ],
+    "free_of": [
+      "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg", "fact/fish",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [],
+  "in_pantry_of": [
+    {"thing": "cuisine/thai", "tier": "drafted"}
+  ],
+  "same_as": []
+}

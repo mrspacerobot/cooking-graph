@@ -2,7 +2,7 @@
   "id": "ingredient/ham",
   "tier": "drafted",
   "names": {"en": "Ham", "fr": "Jambon", "es": "jamón", "it": "prosciutto"},
-  "aliases": {"en": ["cooked ham", "jambon blanc"]},
+  "aliases": {"en": ["cooked ham", "jambon blanc", "sliced ham"]},
   "plurals": {},
   "uncountable": true,
   "is_a": [],

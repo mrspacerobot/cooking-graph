@@ -1,0 +1,40 @@
+{
+  "id": "ingredient/smoked-mackerel",
+  "tier": "drafted",
+  "names": {"en": "Smoked mackerel"},
+  "aliases": {"en": ["hot-smoked mackerel", "peppered mackerel"]},
+  "plurals": {"en": "Smoked mackerels"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Mackerel fillets hot-smoked and sold ready to eat. The rich, oily flesh flakes easily into pâtés, salads and kedgeree.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/fish", "basis": "It is a fish.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/smoked-haddock",
+      "allows": true,
+      "when": ["dish/kedgeree"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is oilier and already cooked: flake it in at the end instead of poaching it.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "same_as": []
+}

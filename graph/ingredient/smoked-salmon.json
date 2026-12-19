@@ -1,0 +1,38 @@
+{
+  "id": "ingredient/smoked-salmon",
+  "tier": "drafted",
+  "names": {"en": "Smoked salmon"},
+  "aliases": {"en": ["lox", "cold-smoked salmon"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [],
+  "forms": [],
+  "behaviour": "Salmon cured in salt and cold-smoked, sold in thin slices and eaten as it is. It needs no cooking, and a moment's heat in a pasta or eggs turns it opaque.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/fish", "basis": "It is a fish.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts",
+      "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/smoked-mackerel",
+      "allows": true,
+      "when": ["technique/sandwich"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is milder and silkier, and it is not flaked.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

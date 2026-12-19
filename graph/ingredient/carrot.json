@@ -33,6 +33,15 @@
       "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
       "caveat": "It is less sweet and browns less, but holds its shape well.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/beetroot",
+      "allows": true,
+      "when": ["technique/roast"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is sweeter and not earthy, and it does not stain.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

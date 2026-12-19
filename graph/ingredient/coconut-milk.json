@@ -31,7 +31,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/coconut-cream",
+      "allows": true,
+      "when": ["technique/simmer"],
+      "not_when": ["technique/fry-the-paste"],
+      "ratio": null,
+      "caveat": "It is thinner and does not fry until its oil separates.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

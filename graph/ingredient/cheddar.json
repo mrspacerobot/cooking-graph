@@ -47,6 +47,15 @@
       "ratio": null,
       "caveat": "It melts less smoothly and can turn oily under a lid; slice it thinly so it melts before the meat overcooks.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/gouda",
+      "allows": true,
+      "when": ["technique/gratinate", "technique/melt-cheese-on-top", "technique/sandwich"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It is sharper and can turn oily when melted hard.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [],

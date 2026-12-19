@@ -1,8 +1,8 @@
 {
   "id": "recipe/gratin-dauphinois",
   "tier": "drafted",
-  "names": {"en": "Gratin dauphinois"},
-  "aliases": {},
+  "names": {"en": "Potato gratin"},
+  "aliases": {"en": ["Gratin dauphinois"]},
   "makes": "dish/gratin-dauphinois",
   "yields": {"value": 6, "unit": "serving"},
   "ingredients": [

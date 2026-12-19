@@ -1,7 +1,7 @@
 {
   "id": "recipe/cannelloni-ricotta-e-spinaci",
   "tier": "drafted",
-  "names": {"en": "Cannelloni ricotta e spinaci", "it": "cannelloni ricotta e spinaci"},
+  "names": {"en": "Spinach and ricotta cannelloni", "it": "cannelloni ricotta e spinaci"},
   "aliases": {},
   "makes": "dish/cannelloni-ricotta-e-spinaci",
   "yields": {"value": 4, "unit": "serving"},

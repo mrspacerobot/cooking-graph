@@ -1,0 +1,22 @@
+{
+  "id": "dish-probe/nachos",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "mexican",
+  "written_for": "snacks",
+  "dish": "nachos",
+  "also_called": ["loaded nachos", "cheesy nachos", "tortilla chips with cheese"],
+  "techniques": ["grate cheese", "layer", "bake", "melt", "assemble"],
+  "ingredients": [
+    "tortilla chip",
+    "cheddar",
+    "minced beef",
+    "kidney bean",
+    "jalapeno",
+    "salsa",
+    "soured cream",
+    "avocado"
+  ]
+}

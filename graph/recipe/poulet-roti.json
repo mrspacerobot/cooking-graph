@@ -1,8 +1,8 @@
 {
   "id": "recipe/poulet-roti",
   "tier": "drafted",
-  "names": {"en": "Poulet rôti"},
-  "aliases": {},
+  "names": {"en": "Roast chicken"},
+  "aliases": {"en": ["Poulet rôti"]},
   "makes": "dish/poulet-roti",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

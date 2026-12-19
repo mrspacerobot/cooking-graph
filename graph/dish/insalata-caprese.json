@@ -1,8 +1,8 @@
 {
   "id": "dish/insalata-caprese",
   "tier": "drafted",
-  "names": {"en": "Insalata caprese", "it": "Insalata caprese"},
-  "aliases": {"en": ["caprese salad", "tomato mozzarella salad", "caprese", "tomato and mozzarella salad"]},
+  "names": {"en": "Caprese salad", "it": "Insalata caprese"},
+  "aliases": {"en": ["tomato mozzarella salad", "caprese", "tomato and mozzarella salad"]},
   "is": "A summer salad from Capri of ripe tomato and fresh mozzarella in slices, layered with whole basil leaves, seasoned and dressed only with good olive oil. It needs no vinegar and is only as good as its tomatoes.",
   "parts": [
     {
@@ -27,5 +27,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

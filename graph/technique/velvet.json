@@ -26,7 +26,8 @@
   "works_on": [
     {"thing": "group/poultry", "tier": "drafted"},
     {"thing": "ingredient/pork-loin", "tier": "drafted"},
-    {"thing": "ingredient/pork-tenderloin", "tier": "drafted"}
+    {"thing": "ingredient/pork-tenderloin", "tier": "drafted"},
+    {"thing": "ingredient/flank-steak", "tier": "drafted"}
   ],
   "makes": [],
   "needs": [

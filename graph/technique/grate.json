@@ -2,7 +2,7 @@
   "id": "technique/grate",
   "tier": "drafted",
   "names": {"en": "Grate", "fr": "Râper"},
-  "aliases": {"en": ["shred"]},
+  "aliases": {"en": ["shred", "grate cheese", "grate the cheese"]},
   "does": "Rubs firm food against a rough surface to turn it into fine shreds.",
   "intro": {
     "what": "Grating rubs firm food against a rough surface to make fine shreds.",

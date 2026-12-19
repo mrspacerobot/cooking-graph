@@ -1,0 +1,54 @@
+{
+  "id": "dish/chicken-fried-rice",
+  "tier": "drafted",
+  "names": {"en": "Chicken fried rice"},
+  "aliases": {"en": ["chicken egg fried rice", "fried rice with chicken"]},
+  "is": "Takeaway-style chicken fried rice made at home: cold cooked rice stir-fried in a very hot wok with small pieces of chicken, soft scrambled egg, spring onion and often peas, seasoned with soy sauce.",
+  "parts": [
+    {"id": "rice", "role": "base", "options": ["ingredient/cooked-rice"], "optional": false, "tier": "drafted"},
+    {
+      "id": "chicken",
+      "role": "main",
+      "options": ["ingredient/chicken-breast", "ingredient/chicken-thigh"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "egg", "role": "main", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {
+      "id": "spring-onion",
+      "role": "aromatic",
+      "options": ["ingredient/spring-onion"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": true, "tier": "drafted"},
+    {"id": "peas", "role": "side", "options": ["ingredient/peas"], "optional": true, "tier": "drafted"},
+    {"id": "soy", "role": "seasoning", "options": ["ingredient/soy-sauce"], "optional": false, "tier": "drafted"},
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "white-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/white-pepper"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "sesame-oil",
+      "role": "seasoning",
+      "options": ["ingredient/sesame-oil"],
+      "optional": true,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/stir-fry", "tier": "drafted"},
+    {"thing": "technique/wok-scramble", "tier": "drafted"},
+    {"thing": "technique/chill", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

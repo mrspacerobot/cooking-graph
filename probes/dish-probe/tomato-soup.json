@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/tomato-soup",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "british",
+  "written_for": "soups",
+  "dish": "tomato soup",
+  "also_called": ["cream of tomato soup", "homemade tomato soup"],
+  "techniques": ["sweat onion", "simmer", "blend", "season", "stir in cream"],
+  "ingredients": ["tinned tomato", "onion", "garlic", "vegetable stock", "tomato puree", "butter", "cream", "basil"]
+}

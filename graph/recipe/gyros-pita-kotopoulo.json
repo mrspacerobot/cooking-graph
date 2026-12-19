@@ -1,7 +1,7 @@
 {
   "id": "recipe/gyros-pita-kotopoulo",
   "tier": "drafted",
-  "names": {"en": "Gyros pita kotopoulo", "el": "Γύρος πίτα κοτόπουλο", "el-Latn": "Gyros pita kotopoulo"},
+  "names": {"en": "Chicken gyros", "el": "Γύρος πίτα κοτόπουλο", "el-Latn": "Gyros pita kotopoulo"},
   "aliases": {},
   "makes": "dish/gyros-pita-kotopoulo",
   "yields": {"value": 4, "unit": "serving"},

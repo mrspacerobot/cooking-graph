@@ -1,0 +1,13 @@
+{
+  "id": "dish-probe/jacket-potatoes",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "british",
+  "written_for": "baking",
+  "dish": "jacket potatoes",
+  "also_called": ["baked potatoes", "oven baked potato"],
+  "techniques": ["prick", "bake", "split", "season", "fill"],
+  "ingredients": ["baking potato", "butter", "cheddar", "baked bean", "salt", "olive oil"]
+}

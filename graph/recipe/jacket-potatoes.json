@@ -1,0 +1,72 @@
+{
+  "id": "recipe/jacket-potatoes",
+  "tier": "drafted",
+  "names": {"en": "Jacket potatoes"},
+  "aliases": {},
+  "makes": "dish/jacket-potatoes",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/baking-potato", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "potato"},
+    {"thing": "ingredient/oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/salt", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {"thing": "ingredient/butter", "amount": {"value": 40, "unit": "gram"}, "forms": [], "part": "butter"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.25, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {"thing": "ingredient/baked-beans", "amount": {"value": 415, "unit": "gram"}, "forms": [], "part": "beans"},
+    {
+      "thing": "ingredient/cheddar",
+      "amount": {"value": 100, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    }
+  ],
+  "equipment": [
+    "equipment/oven", "equipment/stovetop", "equipment/saucepan", "equipment/paring-knife", "equipment/wooden-spoon"
+  ],
+  "steps": [
+    {
+      "technique": "technique/bake",
+      "works_on": ["ingredient/baking-potato"],
+      "with": ["ingredient/oil", "ingredient/salt"],
+      "text": "Scrub the {potato:plural} and dry them well. Prick each one a few times with a fork, rub them all over with the {oil} and sprinkle them with the {salt}. Bake them straight on the oven shelf until the skins are crisp and the potatoes give easily when squeezed in a cloth.",
+      "time": {"from": 60, "to": 75, "unit": "minute"},
+      "temperature": {"value": 200, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/reheat",
+      "works_on": ["ingredient/baked-beans"],
+      "with": [],
+      "text": "[beans: Shortly before the potatoes are ready, warm the {beans:plural} in a small pan over a gentle heat, stirring now and then, until they bubble.]",
+      "time": {"from": 4, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/split-open",
+      "works_on": ["ingredient/baking-potato"],
+      "with": ["ingredient/butter", "ingredient/black-pepper"],
+      "text": "Hold each hot {potato} in a folded cloth and cut a deep cross in the top, stopping short of the base. Squeeze it gently from the sides so that it opens and the fluffy inside rises. Push a piece of the {butter} into each and season with {black-pepper}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/baking-potato"],
+      "with": ["ingredient/baked-beans", "ingredient/cheddar"],
+      "text": "Set the potatoes on plates.[beans: Spoon the hot {beans:plural} over them.][cheese: Scatter the {cheese} on top and let it melt a little.] Serve at once.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

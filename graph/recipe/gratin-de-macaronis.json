@@ -1,8 +1,8 @@
 {
   "id": "recipe/gratin-de-macaronis",
   "tier": "drafted",
-  "names": {"en": "Gratin de macaronis"},
-  "aliases": {},
+  "names": {"en": "Macaroni gratin"},
+  "aliases": {"en": ["Gratin de macaronis"]},
   "makes": "dish/gratin-de-macaronis",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

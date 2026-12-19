@@ -1,8 +1,8 @@
 {
   "id": "dish/quesadillas-de-pollo",
   "tier": "drafted",
-  "names": {"en": "Quesadillas de pollo", "es": "Quesadillas de pollo"},
-  "aliases": {"en": ["chicken quesadillas", "quesadilla", "chicken quesadilla"]},
+  "names": {"en": "Chicken quesadillas", "es": "Quesadillas de pollo"},
+  "aliases": {"en": ["quesadilla", "chicken quesadilla"]},
   "is": "Flour tortillas filled with melting cheese, shredded cooked chicken, softened pepper and spring onion, folded and cooked in a dry pan until golden and melted, cut into wedges and served with salsa.",
   "parts": [
     {
@@ -66,5 +66,6 @@
   "belongs_to": [
     {"thing": "cuisine/mexican", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

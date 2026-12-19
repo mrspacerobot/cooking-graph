@@ -1,8 +1,8 @@
 {
   "id": "dish/gratin-de-chou-fleur",
   "tier": "drafted",
-  "names": {"en": "Gratin de chou-fleur", "fr": "Gratin de chou-fleur"},
-  "aliases": {"en": ["cauliflower gratin", "cauliflower cheese", "cauliflower in béchamel"]},
+  "names": {"en": "Cauliflower gratin", "fr": "Gratin de chou-fleur"},
+  "aliases": {"en": ["cauliflower cheese", "cauliflower in béchamel"]},
   "is": "Cauliflower boiled until just tender, covered with a béchamel enriched with cheese, and browned in the oven.",
   "parts": [
     {"id": "cauliflower", "role": "main", "options": ["ingredient/cauliflower"], "optional": false, "tier": "drafted"},
@@ -18,5 +18,6 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

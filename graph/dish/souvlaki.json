@@ -24,6 +24,7 @@
   "belongs_to": [
     {"thing": "cuisine/greek", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q240923", "tier": "sourced"}
   ]

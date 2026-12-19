@@ -1,8 +1,14 @@
 {
   "id": "dish/tortilla-espanola",
   "tier": "drafted",
-  "names": {"en": "Tortilla española", "fr": "Tortilla espagnole", "it": "tortilla di patate", "tr": "İspanyol omleti"},
-  "aliases": {"en": ["Spanish omelette", "tortilla de patatas", "Spanish potato omelette"]},
+  "names": {
+    "en": "Spanish omelette",
+    "fr": "Tortilla espagnole",
+    "it": "tortilla di patate",
+    "tr": "İspanyol omleti",
+    "es": "Tortilla española"
+  },
+  "aliases": {"en": ["tortilla de patatas", "Spanish potato omelette"]},
   "is": "A thick round cake of eggs and potato, with onion if it is liked. The potato is cooked soft and slowly in olive oil, folded into beaten egg and set in a small pan, then turned over with a plate. It is eaten warm or at room temperature and the middle may be left soft or set firm.",
   "parts": [
     {"id": "potato", "role": "main", "options": ["ingredient/potato"], "optional": false, "tier": "drafted"},
@@ -19,6 +25,7 @@
   "belongs_to": [
     {"thing": "cuisine/spanish", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q281751", "tier": "sourced"}
   ]

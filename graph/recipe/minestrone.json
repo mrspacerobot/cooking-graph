@@ -1,0 +1,149 @@
+{
+  "id": "recipe/minestrone",
+  "tier": "drafted",
+  "names": {"en": "Minestrone"},
+  "aliases": {},
+  "makes": "dish/minestrone",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {
+      "thing": "ingredient/pancetta",
+      "amount": {"value": 80, "unit": "gram"},
+      "forms": ["form/lardons"],
+      "part": "pancetta"
+    },
+    {
+      "thing": "ingredient/onion",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "soffritto"
+    },
+    {
+      "thing": "ingredient/carrot",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "soffritto"
+    },
+    {
+      "thing": "ingredient/celery",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/diced"],
+      "part": "soffritto"
+    },
+    {"thing": "ingredient/olive-oil", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "soffritto"},
+    {"thing": "ingredient/garlic", "amount": {"value": 2, "unit": "clove"}, "forms": ["form/minced"], "part": "garlic"},
+    {
+      "thing": "ingredient/potato",
+      "amount": {"value": 300, "unit": "gram"},
+      "forms": ["form/peeled", "form/diced"],
+      "part": "potato"
+    },
+    {
+      "thing": "ingredient/courgette",
+      "amount": {"value": 1, "unit": "piece"},
+      "forms": ["form/diced"],
+      "part": "courgette"
+    },
+    {
+      "thing": "ingredient/green-beans",
+      "amount": {"value": 100, "unit": "gram"},
+      "forms": ["form/chopped"],
+      "part": "green-beans"
+    },
+    {"thing": "ingredient/tinned-tomatoes", "amount": {"value": 400, "unit": "gram"}, "forms": [], "part": "tomatoes"},
+    {"thing": "ingredient/vegetable-stock", "amount": {"value": 1.5, "unit": "litre"}, "forms": [], "part": "stock"},
+    {"thing": "ingredient/parmesan-rind", "amount": {"value": 1, "unit": "piece"}, "forms": [], "part": "rind"},
+    {"thing": "ingredient/white-beans", "amount": {"value": 240, "unit": "gram"}, "forms": [], "part": "beans"},
+    {
+      "thing": "ingredient/cavolo-nero",
+      "amount": {"value": 100, "unit": "gram"},
+      "forms": ["form/shredded"],
+      "part": "greens"
+    },
+    {"thing": "ingredient/small-pasta", "amount": {"value": 100, "unit": "gram"}, "forms": [], "part": "pasta"},
+    {"thing": "ingredient/salt", "amount": {"value": 1.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.5, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {"thing": "ingredient/basil", "amount": {"value": 8, "unit": "leaf"}, "forms": [], "part": "basil"},
+    {"thing": "ingredient/olive-oil", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {
+      "thing": "ingredient/parmesan",
+      "amount": {"value": 40, "unit": "gram"},
+      "forms": ["form/grated"],
+      "part": "cheese"
+    }
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/dutch-oven", "equipment/wooden-spoon", "equipment/ladle", "equipment/chefs-knife",
+    "equipment/cutting-board", "equipment/colander", "equipment/grater"
+  ],
+  "steps": [
+    {
+      "technique": "technique/render",
+      "works_on": ["ingredient/pancetta"],
+      "with": [],
+      "text": "[pancetta: Put the {pancetta} in a large, heavy pot over a medium heat and cook, stirring, until its fat runs and the pieces begin to crisp.]",
+      "time": {"from": 4, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/make-a-soffritto",
+      "works_on": ["ingredient/onion", "ingredient/carrot", "ingredient/celery"],
+      "with": ["ingredient/olive-oil", "ingredient/salt", "ingredient/garlic"],
+      "text": "Add the {soffritto.olive-oil} to the pot, then the {soffritto.onion}, the {soffritto.carrot} and the {soffritto.celery} with a little of the {salt}. Cook gently over a low heat, stirring often, until soft and pale gold. Stir in the {garlic} for the last few moments.",
+      "time": {"from": 10, "to": 12, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": ["preparation/soffritto"]
+    },
+    {
+      "technique": "technique/simmer",
+      "works_on": ["ingredient/potato", "ingredient/courgette", "ingredient/green-beans"],
+      "with": [
+        "preparation/soffritto", "ingredient/tinned-tomatoes", "ingredient/vegetable-stock", "ingredient/parmesan-rind",
+        "ingredient/salt"
+      ],
+      "text": "Add the {potato:plural}, the {courgette}[green-beans: , the {green-beans:plural}] and the {tomatoes:plural} and stir them into the soffritto. Pour in the {stock}[rind: , tuck in the {rind}] and season with some of the {salt}. Bring to a boil, then lower the heat and simmer with the lid ajar until the {potato:plural} are tender.",
+      "time": {"from": 20, "to": 25, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/cook-pasta-in-broth",
+      "works_on": ["ingredient/small-pasta"],
+      "with": ["ingredient/white-beans", "ingredient/cavolo-nero", "ingredient/vegetable-stock"],
+      "text": "Add the drained {beans:plural}[greens: , the {greens}] and the {pasta}. Simmer, stirring often so that nothing sticks, until the {pasta} is tender with a little bite. Add a splash of hot water if the soup grows too thick.",
+      "time": {"from": 10, "to": 12, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/season",
+      "works_on": ["ingredient/small-pasta"],
+      "with": ["ingredient/salt", "ingredient/black-pepper", "ingredient/parmesan-rind"],
+      "text": "[rind: Lift out the {rind}.] Taste, and adjust with the rest of the {salt} and the {black-pepper}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/small-pasta"],
+      "with": ["ingredient/basil", "ingredient/olive-oil", "ingredient/parmesan"],
+      "text": "Ladle into warm bowls[basil: , tear the {basil} over] and finish each with a thread of {oil}[cheese: and some of the {cheese}].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

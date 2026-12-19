@@ -1,7 +1,7 @@
 {
   "id": "recipe/gnocchi-alla-sorrentina",
   "tier": "drafted",
-  "names": {"en": "Gnocchi alla sorrentina", "it": "gnocchi alla sorrentina"},
+  "names": {"en": "Baked gnocchi", "it": "gnocchi alla sorrentina"},
   "aliases": {},
   "makes": "dish/gnocchi-alla-sorrentina",
   "yields": {"value": 4, "unit": "serving"},

@@ -55,6 +55,15 @@
       "ratio": null,
       "caveat": "Use dried spaghetti and judge the boil by its bite. The strands are smoother, so the pesto will coat them more lightly.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/egg-noodle",
+      "allows": true,
+      "when": ["technique/boil-noodles"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is firmer and less springy, and tastes of wheat instead of egg.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

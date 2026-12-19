@@ -1,7 +1,7 @@
 {
   "id": "recipe/insalata-caprese",
   "tier": "drafted",
-  "names": {"en": "Insalata caprese", "it": "Insalata caprese"},
+  "names": {"en": "Caprese salad", "it": "Insalata caprese"},
   "aliases": {},
   "makes": "dish/insalata-caprese",
   "yields": {"value": 4, "unit": "serving"},

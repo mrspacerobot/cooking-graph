@@ -1,0 +1,128 @@
+{
+  "id": "recipe/chicken-caesar-salad",
+  "tier": "drafted",
+  "names": {"en": "Chicken Caesar salad"},
+  "aliases": {},
+  "makes": "dish/chicken-caesar-salad",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/stale-bread", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "bread"},
+    {"thing": "ingredient/olive-oil", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "crouton-oil"},
+    {"thing": "ingredient/chicken-breast", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "chicken"},
+    {"thing": "ingredient/olive-oil", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "chicken-oil"},
+    {"thing": "ingredient/salt", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "salt"},
+    {
+      "thing": "ingredient/black-pepper",
+      "amount": {"value": 0.5, "unit": "teaspoon"},
+      "forms": [],
+      "part": "black-pepper"
+    },
+    {
+      "thing": "preparation/mayonnaise",
+      "amount": {"value": 6, "unit": "tablespoon"},
+      "forms": [],
+      "part": "mayonnaise"
+    },
+    {
+      "thing": "ingredient/lemon-juice",
+      "amount": {"value": 1, "unit": "tablespoon"},
+      "forms": [],
+      "part": "lemon-juice"
+    },
+    {"thing": "ingredient/garlic", "amount": {"value": 1, "unit": "clove"}, "forms": ["form/minced"], "part": "garlic"},
+    {
+      "thing": "ingredient/worcestershire-sauce",
+      "amount": {"value": 1, "unit": "teaspoon"},
+      "forms": [],
+      "part": "worcestershire"
+    },
+    {
+      "thing": "ingredient/anchovy",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/minced"],
+      "part": "anchovy"
+    },
+    {"thing": "ingredient/parmesan", "amount": {"value": 50, "unit": "gram"}, "forms": [], "part": "parmesan"},
+    {"thing": "ingredient/cos-lettuce", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "lettuce"}
+  ],
+  "equipment": [
+    "equipment/oven", "equipment/baking-sheet", "equipment/stovetop", "equipment/frying-pan", "equipment/chefs-knife",
+    "equipment/cutting-board", "equipment/mixing-bowl", "equipment/whisk", "equipment/grater",
+    "equipment/vegetable-peeler"
+  ],
+  "steps": [
+    {
+      "technique": "technique/toast",
+      "works_on": ["ingredient/stale-bread"],
+      "with": ["ingredient/olive-oil", "ingredient/salt"],
+      "text": "Cut the {bread} into bite-sized cubes, toss them on a baking tray with the {crouton-oil} and a little of the {salt}, and bake until golden and crisp right through, turning them once. Let them cool on the tray.",
+      "time": {"from": 10, "to": 12, "unit": "minute"},
+      "temperature": {"value": 200, "unit": "celsius"},
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/season",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": ["ingredient/olive-oil", "ingredient/salt", "ingredient/black-pepper"],
+      "text": "Slice each {chicken} in half through its thickness, so that you have thin, even fillets. Rub them with the {chicken-oil} and season with the rest of the {salt} and some of the {black-pepper}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sear",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": [],
+      "text": "Heat a frying pan over a medium-high heat. Lay in the {chicken:plural} and cook without moving them until golden underneath, then turn them and cook the other side. Check the thickest piece against a trusted guide to doneness.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    },
+    {
+      "technique": "technique/rest",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": [],
+      "text": "Move the {chicken:plural} to a board and let them rest while you make the dressing, then slice them.",
+      "time": {"value": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/whisk",
+      "works_on": ["preparation/mayonnaise"],
+      "with": [
+        "ingredient/parmesan", "ingredient/lemon-juice", "ingredient/garlic", "ingredient/worcestershire-sauce",
+        "ingredient/anchovy", "ingredient/black-pepper"
+      ],
+      "text": "Finely grate half of the {parmesan} into a bowl[anchovy: and mash in the {anchovy:plural}]. Whisk in the {mayonnaise}, the {lemon-juice}, the {garlic}, the {worcestershire} and the rest of the {black-pepper} until smooth. It should be thick enough to coat a leaf.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/cos-lettuce", "ingredient/stale-bread"],
+      "with": ["preparation/mayonnaise"],
+      "text": "Tear the {lettuce} into large bite-sized pieces and put them in a big bowl with most of the croutons. Spoon over the dressing and toss until every piece is coated.",
+      "time": null,
+      "temperature": null,
+      "safety_points": ["raw-or-lightly-cooked-egg"],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/cos-lettuce", "ingredient/chicken-breast"],
+      "with": ["ingredient/parmesan"],
+      "text": "Divide the salad between plates, lay the sliced {chicken} on top and scatter over the rest of the croutons. Shave the rest of the {parmesan} over with a vegetable peeler and serve at once.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

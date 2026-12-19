@@ -1,0 +1,62 @@
+{
+  "id": "dish/beef-tacos",
+  "tier": "drafted",
+  "names": {"en": "Beef tacos", "es": "Tacos de carne molida"},
+  "aliases": {"en": ["minced beef tacos", "taco night", "ground beef tacos", "beef taco", "crunchy beef tacos"]},
+  "is": "Minced beef browned with onion and cooked down with taco seasoning, spooned into crisp taco shells or soft tortillas and topped with shredded lettuce, tomato, grated cheese and soured cream.",
+  "parts": [
+    {
+      "id": "shells",
+      "role": "base",
+      "options": ["ingredient/taco-shell", "ingredient/corn-tortilla", "ingredient/flour-tortilla"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "beef", "role": "main", "options": ["ingredient/minced-beef"], "optional": false, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "onion", "role": "aromatic", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {
+      "id": "seasoning",
+      "role": "seasoning",
+      "options": ["ingredient/taco-seasoning"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "water", "role": "liquid", "options": ["ingredient/water"], "optional": false, "tier": "drafted"},
+    {
+      "id": "lettuce",
+      "role": "topping",
+      "options": ["ingredient/lettuce", "ingredient/cos-lettuce"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "tomato", "role": "topping", "options": ["ingredient/tomato"], "optional": false, "tier": "drafted"},
+    {
+      "id": "cheese",
+      "role": "topping",
+      "options": ["ingredient/cheddar", "ingredient/monterey-jack"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "raw-onion",
+      "role": "topping",
+      "options": ["ingredient/red-onion", "ingredient/spring-onion"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {"id": "sour-cream", "role": "topping", "options": ["ingredient/sour-cream"], "optional": true, "tier": "drafted"},
+    {"id": "salsa", "role": "sauce", "options": ["ingredient/tomato-salsa"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/brown-mince", "tier": "drafted"},
+    {"thing": "technique/bloom-ground-spices", "tier": "drafted"},
+    {"thing": "technique/chop", "tier": "drafted"},
+    {"thing": "technique/dice", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/mexican", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

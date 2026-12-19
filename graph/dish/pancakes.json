@@ -1,0 +1,29 @@
+{
+  "id": "dish/pancakes",
+  "tier": "drafted",
+  "names": {"en": "Pancakes"},
+  "aliases": {
+    "en": [
+      "shrove tuesday pancakes",
+      "thin pancakes",
+      "British pancakes",
+      "pancake day pancakes",
+      "lemon and sugar pancakes"
+    ]
+  },
+  "is": "Thin, flat pancakes of a runny batter of flour, egg and milk, cooked one at a time in a hot buttered pan, sprinkled with sugar and lemon juice and rolled or folded. They are eaten on Shrove Tuesday in Britain.",
+  "parts": [
+    {"id": "pancake", "role": "main", "options": ["preparation/crepe"], "optional": false, "tier": "drafted"},
+    {"id": "sugar", "role": "sweetener", "options": ["ingredient/sugar"], "optional": false, "tier": "drafted"},
+    {"id": "lemon", "role": "acid", "options": ["ingredient/lemon"], "optional": false, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/whisk-a-batter", "tier": "drafted"},
+    {"thing": "technique/make-crepes", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/british", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

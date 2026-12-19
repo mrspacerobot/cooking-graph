@@ -1,0 +1,63 @@
+{
+  "id": "dish/sweet-and-sour-chicken",
+  "tier": "drafted",
+  "names": {"en": "Sweet and sour chicken"},
+  "aliases": {"en": ["sweet and sour chicken balls", "sweet & sour chicken", "chicken in sweet and sour sauce"]},
+  "is": "A British Chinese takeaway favourite made at home: pieces of chicken coated in egg and cornflour and fried crisp, then tossed with pepper, onion and pineapple in a glossy sauce of ketchup, vinegar and sugar.",
+  "parts": [
+    {
+      "id": "chicken",
+      "role": "main",
+      "options": ["ingredient/chicken-breast", "ingredient/chicken-thigh"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "egg", "role": "coating", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
+    {"id": "coating", "role": "coating", "options": ["ingredient/cornstarch"], "optional": false, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/oil"], "optional": false, "tier": "drafted"},
+    {"id": "onion", "role": "main", "options": ["ingredient/onion"], "optional": false, "tier": "drafted"},
+    {
+      "id": "pepper",
+      "role": "main",
+      "options": ["ingredient/bell-pepper", "ingredient/red-pepper", "ingredient/green-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "pineapple", "role": "main", "options": ["ingredient/pineapple"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": true, "tier": "drafted"},
+    {"id": "ketchup", "role": "sauce", "options": ["ingredient/ketchup"], "optional": false, "tier": "drafted"},
+    {
+      "id": "vinegar",
+      "role": "acid",
+      "options": ["ingredient/rice-vinegar", "ingredient/white-wine-vinegar", "ingredient/white-vinegar"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "sugar",
+      "role": "sweetener",
+      "options": ["ingredient/sugar", "ingredient/brown-sugar"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "soy", "role": "seasoning", "options": ["ingredient/soy-sauce"], "optional": false, "tier": "drafted"},
+    {"id": "water", "role": "liquid", "options": ["ingredient/water"], "optional": false, "tier": "drafted"},
+    {
+      "id": "thickener",
+      "role": "thickener",
+      "options": ["ingredient/cornstarch"],
+      "optional": false,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/coat-in-starch", "tier": "drafted"},
+    {"thing": "technique/deep-fry", "tier": "drafted"},
+    {"thing": "technique/thicken", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

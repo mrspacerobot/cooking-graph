@@ -1,0 +1,41 @@
+{
+  "id": "ingredient/baking-potato",
+  "tier": "drafted",
+  "names": {"en": "Baking potato"},
+  "aliases": {"en": ["russet potato", "large floury potato", "potato for baking"]},
+  "plurals": {"en": "Baking potatoes"},
+  "uncountable": false,
+  "is_a": [
+    {"thing": "ingredient/potato", "tier": "drafted"}
+  ],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/root-vegetables", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A large potato of a floury kind. Baked whole in its skin, the skin crisps and the inside turns dry and fluffy, ready to take butter.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/potato",
+      "allows": false,
+      "when": [],
+      "not_when": ["dish/pulpo-a-la-gallega", "dish/salade-piemontaise", "dish/tartiflette"],
+      "ratio": null,
+      "caveat": "Its floury flesh crumbles when it is boiled and cut, so the pieces do not hold their shape.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

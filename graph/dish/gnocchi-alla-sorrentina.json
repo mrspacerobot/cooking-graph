@@ -1,8 +1,8 @@
 {
   "id": "dish/gnocchi-alla-sorrentina",
   "tier": "drafted",
-  "names": {"en": "Gnocchi alla sorrentina", "it": "gnocchi alla sorrentina"},
-  "aliases": {"en": ["baked gnocchi", "gnocchi sorrento style", "gnocchi with tomato and mozzarella"]},
+  "names": {"en": "Baked gnocchi", "it": "gnocchi alla sorrentina"},
+  "aliases": {"en": ["gnocchi sorrento style", "gnocchi with tomato and mozzarella"]},
   "is": "Potato gnocchi folded into a garlicky tomato and basil sauce, covered with mozzarella and Parmesan and baked until the cheese melts and bubbles. A dish from Sorrento and the Naples coast.",
   "parts": [
     {"id": "gnocchi", "role": "main", "options": ["ingredient/potato-gnocchi"], "optional": false, "tier": "drafted"},
@@ -30,5 +30,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

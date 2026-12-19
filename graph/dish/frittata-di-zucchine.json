@@ -1,8 +1,8 @@
 {
   "id": "dish/frittata-di-zucchine",
   "tier": "drafted",
-  "names": {"en": "Frittata di zucchine", "it": "Frittata di zucchine"},
-  "aliases": {"en": ["zucchini frittata", "courgette frittata"]},
+  "names": {"en": "Courgette frittata", "it": "Frittata di zucchine"},
+  "aliases": {"en": ["zucchini frittata"]},
   "is": "A thick, flat Italian egg cake with sliced courgette and onion softened in olive oil, beaten egg and grated cheese, set slowly in the pan and turned once with a plate. It is eaten warm or at room temperature, in wedges.",
   "parts": [
     {"id": "egg", "role": "main", "options": ["ingredient/egg"], "optional": false, "tier": "drafted"},
@@ -48,5 +48,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

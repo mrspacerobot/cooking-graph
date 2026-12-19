@@ -1,0 +1,99 @@
+{
+  "id": "technique/split-open",
+  "tier": "drafted",
+  "names": {"en": "Split open"},
+  "aliases": {"en": ["split", "split a baked potato", "split a jacket potato", "cut a cross and squeeze"]},
+  "does": "Cuts a cross into the top of a hot baked potato and squeezes it from the sides, so that the skin opens and the soft, floury inside rises up to take butter and a filling.",
+  "intro": {
+    "what": "Splitting opens a baked potato along the top so that its fluffy inside comes up to meet the butter.",
+    "why": "It teaches you to open a hot, soft food without crushing it, and to let the steam out so that the inside stays light instead of turning heavy.",
+    "idea": "Let the steam out",
+    "tier": "drafted"
+  },
+  "how": [
+    "Hold the hot potato in a folded cloth.",
+    "Cut a deep cross into the top with a knife, stopping short of the skin underneath.",
+    "Squeeze gently from the sides and the base, so that the cross opens and the inside puffs up.",
+    "Loosen the inside with a fork and add the butter at once, while it still steams."
+  ],
+  "cues": [
+    {"sense": "see", "text": "The cross opens into flaps and the white inside rises above the skin in fluffy crumbs."},
+    {"sense": "feel", "text": "The potato gives easily under a gentle squeeze."}
+  ],
+  "mistakes": [
+    {
+      "mistake": "Cutting right through, so that the potato falls apart and the filling runs out.",
+      "fix": "Cut only through the top and stop before the base."
+    },
+    {
+      "mistake": "Leaving the potato closed long after baking, so that trapped steam makes the inside heavy and the skin soft.",
+      "fix": "Split it as soon as it comes out of the oven."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "purpose",
+      "question": "Why split a baked potato as soon as it leaves the oven?",
+      "choices": [
+        "To let the steam out, so that the inside stays fluffy.",
+        "To cool the skin so that it turns soft.",
+        "To make the potato easier to slice into rounds."
+      ],
+      "answer": 0,
+      "because": "Trapped steam makes the inside heavy and softens the crisp skin.",
+      "tier": "drafted"
+    },
+    {
+      "id": "method",
+      "question": "How deep should the cross go?",
+      "choices": [
+        "Only a scratch on the skin.",
+        "Deep, but stopping short of the base.",
+        "Right through, into quarters."
+      ],
+      "answer": 1,
+      "because": "A deep cut lets the potato open wide, and the base holds it together with its filling.",
+      "tier": "drafted"
+    },
+    {
+      "id": "observation",
+      "question": "What shows the potato was baked long enough to split well?",
+      "choices": [
+        "It feels hard when squeezed.",
+        "The skin is pale and damp.",
+        "It gives easily when squeezed in a cloth."
+      ],
+      "answer": 2,
+      "because": "A soft give means the inside has turned floury all the way to the middle.",
+      "tier": "drafted"
+    },
+    {
+      "id": "correction",
+      "question": "The potato breaks into pieces when you split it. What should change next time?",
+      "choices": [
+        "Cut less deep and keep the base whole.",
+        "Squeeze harder before cutting.",
+        "Let it cool for longer in its foil."
+      ],
+      "answer": 0,
+      "because": "A cut that reaches the base leaves nothing to hold the potato together.",
+      "tier": "drafted"
+    }
+  ],
+  "works_on": [
+    {"thing": "ingredient/baking-potato", "tier": "drafted"}
+  ],
+  "makes": [],
+  "needs": [
+    {"role": "tool", "options": ["equipment/paring-knife", "equipment/chefs-knife"], "tier": "drafted"}
+  ],
+  "comes_after": [
+    {
+      "thing": "technique/bake",
+      "why": "A potato is split straight from the oven, so it has to be baked soft first.",
+      "tier": "drafted"
+    }
+  ],
+  "variant_of": [],
+  "belongs_to": []
+}

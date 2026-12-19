@@ -1,7 +1,7 @@
 {
   "id": "dish/saumon-a-l-unilaterale",
   "tier": "drafted",
-  "names": {"en": "Saumon à l'unilatérale", "fr": "Saumon à l'unilatérale"},
+  "names": {"en": "Pan-seared salmon", "fr": "Saumon à l'unilatérale"},
   "aliases": {"en": ["salmon cooked on the skin", "crisp-skinned salmon", "salmon cooked on one side"]},
   "is": "A fillet of salmon cooked on its skin side only, so that the skin turns crisp while the heat climbs gently through the flesh, which stays soft at the top.",
   "parts": [
@@ -21,5 +21,6 @@
   "belongs_to": [
     {"thing": "cuisine/french", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

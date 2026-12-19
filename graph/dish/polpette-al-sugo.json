@@ -1,8 +1,8 @@
 {
   "id": "dish/polpette-al-sugo",
   "tier": "drafted",
-  "names": {"en": "Polpette al sugo", "it": "Polpette al sugo"},
-  "aliases": {"en": ["Italian meatballs", "meatballs in tomato sauce", "polpette", "meatballs in sugo"]},
+  "names": {"en": "Meatballs in tomato sauce", "it": "Polpette al sugo"},
+  "aliases": {"en": ["Italian meatballs", "polpette", "meatballs in sugo"]},
   "is": "Soft meatballs of beef and pork mince with milk-soaked bread, egg, cheese, garlic and parsley, browned and then simmered slowly in a tomato sauce. In Italy they are a main course with bread; the sauce often dresses pasta first.",
   "parts": [
     {"id": "beef", "role": "main", "options": ["ingredient/minced-beef"], "optional": false, "tier": "drafted"},
@@ -55,5 +55,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

@@ -41,6 +41,7 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q876624", "tier": "sourced"}
   ]

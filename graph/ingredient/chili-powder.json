@@ -25,7 +25,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/taco-seasoning",
+      "allows": true,
+      "when": ["technique/bloom-ground-spices"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It has no salt and less garlic and onion than the blend, so season the meat to taste.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [
     {"thing": "cuisine/american", "tier": "drafted"}
   ],

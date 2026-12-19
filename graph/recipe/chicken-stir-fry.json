@@ -1,0 +1,103 @@
+{
+  "id": "recipe/chicken-stir-fry",
+  "tier": "drafted",
+  "names": {"en": "Chicken stir-fry"},
+  "aliases": {},
+  "makes": "dish/chicken-stir-fry",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/chicken-breast", "amount": {"value": 500, "unit": "gram"}, "forms": [], "part": "chicken"},
+    {"thing": "ingredient/cornstarch", "amount": {"value": 1, "unit": "tablespoon"}, "forms": [], "part": "cornflour"},
+    {"thing": "ingredient/soy-sauce", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "soy"},
+    {"thing": "ingredient/oil", "amount": {"value": 3, "unit": "tablespoon"}, "forms": [], "part": "oil"},
+    {"thing": "ingredient/bell-pepper", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "pepper"},
+    {"thing": "ingredient/carrot", "amount": {"value": 2, "unit": "piece"}, "forms": [], "part": "carrot"},
+    {"thing": "ingredient/spring-onion", "amount": {"value": 4, "unit": "piece"}, "forms": [], "part": "spring-onion"},
+    {"thing": "ingredient/garlic", "amount": {"value": 3, "unit": "clove"}, "forms": [], "part": "garlic"},
+    {"thing": "ingredient/ginger", "amount": {"value": 15, "unit": "gram"}, "forms": [], "part": "ginger"},
+    {
+      "thing": "ingredient/oyster-sauce",
+      "amount": {"value": 2, "unit": "tablespoon"},
+      "forms": [],
+      "part": "oyster-sauce"
+    },
+    {"thing": "ingredient/egg-noodle", "amount": {"value": 250, "unit": "gram"}, "forms": [], "part": "noodles"},
+    {"thing": "ingredient/sesame-oil", "amount": {"value": 1, "unit": "teaspoon"}, "forms": [], "part": "sesame-oil"}
+  ],
+  "equipment": [
+    "equipment/wok", "equipment/spatula", "equipment/mixing-bowl", "equipment/saucepan", "equipment/colander",
+    "equipment/chefs-knife", "equipment/cutting-board", "equipment/stovetop"
+  ],
+  "steps": [
+    {
+      "technique": "technique/velvet",
+      "works_on": ["ingredient/chicken-breast"],
+      "with": ["ingredient/soy-sauce", "ingredient/cornstarch", "ingredient/oil"],
+      "text": "Cut the {chicken:plural} into thin strips. Mix the strips with a little of the {soy} and the {cornflour}, then stir in a little of the {oil} to keep them apart. Leave them while you prepare the vegetables.",
+      "time": {"from": 10, "to": 15, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/slice",
+      "works_on": ["ingredient/bell-pepper", "ingredient/carrot", "ingredient/spring-onion"],
+      "with": [],
+      "text": "Seed the {pepper:plural} and cut them into strips. Peel the {carrot:plural} and slice them thinly on the diagonal. Cut the {spring-onion:plural} into short lengths, keeping the white and green parts apart.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/mince",
+      "works_on": ["ingredient/garlic", "ingredient/ginger"],
+      "with": [],
+      "text": "Finely chop the {garlic} and the {ginger}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/boil-noodles",
+      "works_on": ["ingredient/egg-noodle"],
+      "with": ["ingredient/oil"],
+      "text": "[noodles: Cook the {noodles:plural} in a pan of boiling water until just tender, drain them, rinse them under the cold tap and toss them with a few drops of the {oil} so that they do not stick.]",
+      "time": {"from": 3, "to": 4, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": [],
+      "with": ["ingredient/oil", "ingredient/chicken-breast"],
+      "text": "Heat most of the {oil} in a wok over high heat until it shimmers. Add the strips and stir-fry, separating them, until they are pale all over and golden at the edges. Tip them onto a plate.",
+      "time": {"from": 3, "to": 4, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/stir-fry",
+      "works_on": ["ingredient/carrot", "ingredient/bell-pepper"],
+      "with": ["ingredient/oil", "ingredient/garlic", "ingredient/ginger", "ingredient/spring-onion"],
+      "text": "Add the rest of the {oil} and the {carrot:plural}, and a moment later the {pepper:plural}, the {garlic}, the {ginger} and the white parts of the {spring-onion:plural}. Stir-fry until the vegetables are bright and just tender but still crisp.",
+      "time": {"from": 2, "to": 3, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/toss",
+      "works_on": ["ingredient/chicken-breast", "ingredient/bell-pepper", "ingredient/carrot", "ingredient/egg-noodle"],
+      "with": ["ingredient/soy-sauce", "ingredient/oyster-sauce", "ingredient/spring-onion", "ingredient/sesame-oil"],
+      "text": "Return the {chicken:plural}[noodles: , add the {noodles:plural}] and pour in the rest of the {soy} [oyster-sauce: with the {oyster-sauce}]. Toss over high heat until everything is glossy and hot, then toss in the green parts of the {spring-onion:plural}. Check a strip of the meat against a trusted guide to doneness. [sesame-oil: Finish with a few drops of {sesame-oil}.] Serve at once.",
+      "time": {"from": 1, "to": 2, "unit": "minute"},
+      "temperature": null,
+      "safety_points": ["doneness"],
+      "makes": []
+    }
+  ]
+}

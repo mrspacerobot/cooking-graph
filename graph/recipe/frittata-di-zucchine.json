@@ -1,7 +1,7 @@
 {
   "id": "recipe/frittata-di-zucchine",
   "tier": "drafted",
-  "names": {"en": "Frittata di zucchine", "it": "Frittata di zucchine"},
+  "names": {"en": "Courgette frittata", "it": "Frittata di zucchine"},
   "aliases": {},
   "makes": "dish/frittata-di-zucchine",
   "yields": {"value": 4, "unit": "serving"},

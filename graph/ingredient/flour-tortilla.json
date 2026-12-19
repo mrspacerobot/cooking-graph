@@ -44,6 +44,15 @@
       "ratio": null,
       "caveat": "Choose small tortillas and warm them briefly. They will wrap the filling but taste softer and wheaty. Flour tortillas can be fried, but they blister and give a different strip from the crisp corn garnish intended here.",
       "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/taco-shell",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It makes a soft, wheaty taco, so warm it on a dry pan instead of crisping it in the oven.",
+      "tier": "drafted"
     }
   ],
   "in_pantry_of": [

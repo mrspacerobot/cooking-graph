@@ -1,0 +1,64 @@
+{
+  "id": "recipe/nachos",
+  "tier": "drafted",
+  "names": {"en": "Nachos"},
+  "aliases": {},
+  "makes": "dish/nachos",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/tortilla-chip", "amount": {"value": 200, "unit": "gram"}, "forms": [], "part": "chips"},
+    {"thing": "ingredient/cheddar", "amount": {"value": 200, "unit": "gram"}, "forms": [], "part": "cheese"},
+    {"thing": "ingredient/pickled-jalapeno", "amount": {"value": 40, "unit": "gram"}, "forms": [], "part": "jalapenos"},
+    {"thing": "ingredient/tomato-salsa", "amount": {"value": 200, "unit": "gram"}, "forms": [], "part": "salsa"},
+    {"thing": "ingredient/sour-cream", "amount": {"value": 150, "unit": "gram"}, "forms": [], "part": "sour-cream"},
+    {
+      "thing": "ingredient/spring-onion",
+      "amount": {"value": 2, "unit": "piece"},
+      "forms": ["form/sliced"],
+      "part": "spring-onion"
+    }
+  ],
+  "equipment": ["equipment/grater", "equipment/baking-sheet", "equipment/grill"],
+  "steps": [
+    {
+      "technique": "technique/grate",
+      "works_on": ["ingredient/cheddar"],
+      "with": [],
+      "text": "Grate the {cheese} on the coarse side of the grater.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/layer",
+      "works_on": ["ingredient/tortilla-chip", "ingredient/cheddar"],
+      "with": ["ingredient/pickled-jalapeno"],
+      "text": "Spread half of the {chips:plural} over a large baking tray and scatter over half of the {cheese}[jalapenos: and half of the {jalapenos:plural}]. Make a second layer with the rest, finishing with {cheese}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/gratinate",
+      "works_on": ["ingredient/cheddar"],
+      "with": [],
+      "text": "Slide the tray under a hot grill until the {cheese} has melted and bubbles in spots. Watch it closely, as the edges of the {chips:plural} catch fast.",
+      "time": {"from": 3, "to": 5, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/tortilla-chip"],
+      "with": ["ingredient/tomato-salsa", "ingredient/sour-cream", "ingredient/spring-onion"],
+      "text": "Spoon the {salsa} over the middle. [sour-cream: Add spoonfuls of {sour-cream}.] [spring-onion: Scatter over the {spring-onion:plural}.] Serve straight from the tray while the {cheese} is still soft.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

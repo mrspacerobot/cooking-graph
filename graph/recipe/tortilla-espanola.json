@@ -1,7 +1,7 @@
 {
   "id": "recipe/tortilla-espanola",
   "tier": "drafted",
-  "names": {"en": "Tortilla española", "fr": "Tortilla espagnole"},
+  "names": {"en": "Spanish omelette", "fr": "Tortilla espagnole", "es": "Tortilla española"},
   "aliases": {},
   "makes": "dish/tortilla-espanola",
   "yields": {"value": 4, "unit": "serving"},

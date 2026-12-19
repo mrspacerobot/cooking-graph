@@ -1,8 +1,8 @@
 {
   "id": "recipe/gratin-de-chou-fleur",
   "tier": "drafted",
-  "names": {"en": "Gratin de chou-fleur"},
-  "aliases": {},
+  "names": {"en": "Cauliflower gratin"},
+  "aliases": {"en": ["Gratin de chou-fleur"]},
   "makes": "dish/gratin-de-chou-fleur",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

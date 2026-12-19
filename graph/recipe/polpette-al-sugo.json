@@ -1,7 +1,7 @@
 {
   "id": "recipe/polpette-al-sugo",
   "tier": "drafted",
-  "names": {"en": "Polpette al sugo", "it": "Polpette al sugo"},
+  "names": {"en": "Meatballs in tomato sauce", "it": "Polpette al sugo"},
   "aliases": {},
   "makes": "dish/polpette-al-sugo",
   "yields": {"value": 4, "unit": "serving"},

@@ -1,8 +1,8 @@
 {
   "id": "recipe/murgh-curry",
   "tier": "drafted",
-  "names": {"en": "Murgh curry"},
-  "aliases": {},
+  "names": {"en": "Chicken curry"},
+  "aliases": {"en": ["Murgh curry"]},
   "makes": "dish/murgh-curry",
   "yields": {"value": 4, "unit": "serving"},
   "ingredients": [

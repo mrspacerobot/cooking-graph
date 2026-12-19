@@ -1,0 +1,63 @@
+{
+  "id": "recipe/french-toast",
+  "tier": "drafted",
+  "names": {"en": "French toast"},
+  "aliases": {},
+  "makes": "dish/french-toast",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/stale-bread", "amount": {"value": 8, "unit": "slice"}, "forms": [], "part": "bread"},
+    {"thing": "ingredient/egg", "amount": {"value": 3, "unit": "piece"}, "forms": [], "part": "egg"},
+    {"thing": "ingredient/milk", "amount": {"value": 250, "unit": "millilitre"}, "forms": [], "part": "milk"},
+    {"thing": "ingredient/sugar", "amount": {"value": 2, "unit": "tablespoon"}, "forms": [], "part": "sugar"},
+    {"thing": "ingredient/cinnamon", "amount": {"value": 0.5, "unit": "teaspoon"}, "forms": [], "part": "cinnamon"},
+    {"thing": "ingredient/vanilla", "amount": {"value": 0.5, "unit": "piece"}, "forms": [], "part": "vanilla"},
+    {"thing": "ingredient/butter", "amount": {"value": 40, "unit": "gram"}, "forms": [], "part": "butter"},
+    {"thing": "ingredient/maple-syrup", "amount": {"value": 4, "unit": "tablespoon"}, "forms": [], "part": "topping"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/mixing-bowl", "equipment/whisk", "equipment/fish-slice"
+  ],
+  "steps": [
+    {
+      "technique": "technique/whisk",
+      "works_on": ["ingredient/egg"],
+      "with": ["ingredient/milk", "ingredient/sugar", "ingredient/cinnamon", "ingredient/vanilla"],
+      "text": "Whisk the {egg:plural}, the {milk} and the {sugar} together in a wide, shallow dish until smooth. [cinnamon: Whisk in the ground {cinnamon}.] [vanilla: Split the {vanilla} and scrape in the seeds.]",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/soak",
+      "works_on": ["ingredient/stale-bread"],
+      "with": ["ingredient/milk", "ingredient/egg"],
+      "text": "Lay the slices of {bread} in the mixture and leave them, turning once, until they are soaked to the middle but still hold together. Drier bread needs longer.",
+      "time": {"from": 1, "to": 3, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/pan-fry",
+      "works_on": ["ingredient/stale-bread"],
+      "with": ["ingredient/butter"],
+      "text": "Melt a little of the {butter} in a frying pan over a medium heat until it foams. Lift in as many slices as fit, letting the extra drip back into the dish, and fry until deep golden underneath. Turn and fry the other side. Add more {butter} for each batch.",
+      "time": {"from": 4, "to": 6, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/plate",
+      "works_on": ["ingredient/stale-bread"],
+      "with": ["ingredient/maple-syrup"],
+      "text": "Serve hot from the pan[topping: , with the {topping} poured over].",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

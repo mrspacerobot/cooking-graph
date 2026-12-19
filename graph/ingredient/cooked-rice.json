@@ -1,0 +1,51 @@
+{
+  "id": "ingredient/cooked-rice",
+  "tier": "drafted",
+  "names": {"en": "Cooked rice"},
+  "aliases": {"en": ["leftover rice", "day-old rice", "cold cooked rice", "leftover cooked rice"]},
+  "plurals": {},
+  "uncountable": true,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/starches", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "Rice that is already boiled or steamed, from an earlier meal or a ready-cooked pouch. Chilled overnight, its grains firm up and dry at the surface, so they fry separate; freshly cooked rice is soft and moist and turns sticky in a wok. It spoils fast when it is left warm.",
+  "safety": {
+    "state": "unverified",
+    "contains": [],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/egg",
+      "fact/fish", "fact/gluten", "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard",
+      "fact/peanuts", "fact/pork", "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites",
+      "fact/tree-nuts", "fact/wheat"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/jasmine-rice",
+      "allows": true,
+      "when": ["dish/khao-pad", "technique/toss"],
+      "not_when": [],
+      "ratio": {"stand_in": 1.0, "original": 1, "by": "weight"},
+      "caveat": "It may lack the floral smell of jasmine rice; chilled overnight it fries into separate grains.",
+      "tier": "drafted"
+    },
+    {
+      "thing": "ingredient/rice",
+      "allows": false,
+      "when": [],
+      "not_when": [
+        "technique/cook-a-paella", "technique/cook-pilaf", "technique/cook-rice-with-lentils", "technique/cook-sutlac",
+        "technique/roll", "technique/soak-rice"
+      ],
+      "ratio": null,
+      "caveat": "It is already cooked, so it turns to mush instead of taking up the liquid and its flavour.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [],
+  "same_as": []
+}

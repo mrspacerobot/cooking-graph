@@ -1,8 +1,8 @@
 {
   "id": "dish/arroz-a-la-mexicana",
   "tier": "drafted",
-  "names": {"en": "Arroz a la mexicana", "es": "Arroz a la mexicana"},
-  "aliases": {"en": ["Mexican rice", "arroz rojo", "red rice"]},
+  "names": {"en": "Mexican rice", "es": "Arroz a la mexicana"},
+  "aliases": {"en": ["arroz rojo", "red rice"]},
   "is": "Mexican red rice: long-grain rice fried in oil until golden, then simmered in a blended sauce of tomato, onion and garlic with stock, carrot and peas, and left to steam until fluffy.",
   "parts": [
     {
@@ -56,5 +56,6 @@
   "belongs_to": [
     {"thing": "cuisine/mexican", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

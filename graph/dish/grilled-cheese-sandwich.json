@@ -1,0 +1,29 @@
+{
+  "id": "dish/grilled-cheese-sandwich",
+  "tier": "drafted",
+  "names": {"en": "Grilled cheese sandwich"},
+  "aliases": {"en": ["grilled cheese", "cheese toastie", "toasted cheese sandwich", "grilled cheese sandwiches"]},
+  "is": "Slices of cheese between slices of white bread buttered on the outside, cooked in a pan until the bread is crisp and golden and the cheese has melted.",
+  "parts": [
+    {"id": "bread", "role": "base", "options": ["ingredient/sandwich-bread"], "optional": false, "tier": "drafted"},
+    {"id": "butter", "role": "fat", "options": ["ingredient/butter"], "optional": false, "tier": "drafted"},
+    {
+      "id": "cheese",
+      "role": "filling",
+      "options": ["ingredient/cheddar", "ingredient/monterey-jack"],
+      "optional": false,
+      "tier": "drafted"
+    }
+  ],
+  "teaches": [
+    {"thing": "technique/spread", "tier": "drafted"},
+    {"thing": "technique/slice", "tier": "drafted"},
+    {"thing": "technique/sandwich", "tier": "drafted"},
+    {"thing": "technique/pan-fry", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/american", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

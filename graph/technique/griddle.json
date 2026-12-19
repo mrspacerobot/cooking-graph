@@ -2,7 +2,17 @@
   "id": "technique/griddle",
   "tier": "drafted",
   "names": {"en": "Griddle", "fr": "Cuire sur une plaque"},
-  "aliases": {"en": ["cook on a griddle", "griddle cook", "cook on a plancha"], "fr": ["cuire à la plancha"]},
+  "aliases": {
+    "en": [
+      "cook on a griddle",
+      "griddle cook",
+      "cook on a plancha",
+      "warm tortilla",
+      "warm tortillas",
+      "warm the tortillas"
+    ],
+    "fr": ["cuire à la plancha"]
+  },
   "does": "Cooks flat foods on a wide, flat, heavy surface that is dry or only lightly oiled, so that they brown in speckles and spots on each face and stay soft within, without being fried in a pool of fat.",
   "intro": {
     "what": "Griddling browns flat foods on a heavy flat surface with little or no added oil.",

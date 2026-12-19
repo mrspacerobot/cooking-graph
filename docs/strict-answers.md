@@ -3,11 +3,11 @@
 Written by `./safety strict`. An ingredient holds a fact for certain, or the fact is recorded strictly because a common form of the ingredient may hold it.
 The rows below are the strict ones. How strict to be is for the owner to rule, reason by reason. Every safety record is unverified either way.
 
-449 of the 788 facts that ingredients hold are strict.
+476 of the 818 facts that ingredients hold are strict.
 
 | Fact | Basis | Ingredients |
 |---|---|---|
-| `fact/alcohol` | It holds vinegar, which keeps a trace of alcohol. | ketchup, worcestershire-sauce, yellow-mustard |
+| `fact/alcohol` | It holds vinegar, which keeps a trace of alcohol. | hot-sauce, ketchup, sriracha, worcestershire-sauce, yellow-mustard |
 | `fact/alcohol` | It is often kept in vinegar, which keeps a trace of the alcohol it is made from. | pork-brawn |
 | `fact/alcohol` | Often made with white wine or wine vinegar. | dijon-mustard |
 | `fact/alcohol` | Prepared foie gras is often seasoned with wine or spirits. | foie-gras |
@@ -17,10 +17,11 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/alcohol` | Recorded strictly: ready-packed udon is sometimes kept with alcohol. | udon-noodle |
 | `fact/alcohol` | Recorded strictly: some are seasoned with wine. | italian-sausage |
 | `fact/alcohol` | Recorded strictly: some miso has alcohol added to keep it. | miso, red-miso, white-miso |
+| `fact/alcohol` | Recorded strictly: the sauce holds vinegar, which keeps a trace of alcohol. | baked-beans |
 | `fact/alcohol` | Recorded strictly: they hold vinegar, which keeps a trace of alcohol. | okonomiyaki-sauce, tonkatsu-sauce, yakisoba-sauce |
 | `fact/alcohol` | Some are seasoned with wine or spirits. | lyon-sausage |
 | `fact/alcohol` | Some are seasoned with wine. | andouillette |
-| `fact/alcohol` | Vinegar keeps a trace of the alcohol it is made from. | capers, cornichons, red-wine-vinegar, rice-vinegar, sherry-vinegar, vinegar, white-vinegar, white-wine-vinegar |
+| `fact/alcohol` | Vinegar keeps a trace of the alcohol it is made from. | capers, cornichons, pickled-jalapeno, red-wine-vinegar, rice-vinegar, sherry-vinegar, vinegar, white-vinegar, white-wine-vinegar |
 | `fact/animal-product` | Recorded strictly: some are sweetened with honey. | umeboshi |
 | `fact/animal-product` | Wine may be cleared with gelatine, isinglass, egg white or milk protein. | dry-vermouth |
 | `fact/buckwheat` | Some crozets are made of buckwheat flour. | crozets |
@@ -30,8 +31,9 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/celery` | Recorded strictly: a bought roast chicken may be seasoned with celery salt. | cooked-chicken |
 | `fact/celery` | Recorded strictly: some are spiced with celery. | okonomiyaki-sauce, tonkatsu-sauce, yakisoba-sauce |
 | `fact/celery` | Recorded strictly: some brands are spiced with celery. | worcestershire-sauce |
+| `fact/celery` | Recorded strictly: some brands spice the sauce with celery. | baked-beans |
 | `fact/celery` | Recorded strictly: some ketchups are spiced with celery. | ketchup |
-| `fact/celery` | Recorded strictly: some spice blends hold celery seed. | chili-powder |
+| `fact/celery` | Recorded strictly: some spice blends hold celery seed. | chili-powder, taco-seasoning |
 | `fact/celery` | Some curry powders hold celery seed. | japanese-curry-roux |
 | `fact/celery` | Spice mixes and extracts for sausages often hold celery. | andouillette |
 | `fact/celery` | Stock is usually made with celery, and stock cubes often hold it. | beef-stock, chicken-stock, fish-stock, stock, vegetable-stock |
@@ -84,6 +86,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/gluten` | Recorded strictly: it is brewed with a wheat starter. | shaoxing-wine |
 | `fact/gluten` | Recorded strictly: it may be made from grain. | white-vinegar |
 | `fact/gluten` | Recorded strictly: many are bound with wheat starch or flour. | fish-cake, kamaboko |
+| `fact/gluten` | Recorded strictly: many blends are thickened with wheat flour. | taco-seasoning |
 | `fact/gluten` | Recorded strictly: many brands thicken it with wheat flour. | oyster-sauce |
 | `fact/gluten` | Recorded strictly: many supermarket corn tortillas are part wheat flour. | corn-tortilla |
 | `fact/gluten` | Recorded strictly: most soba is blended with wheat flour. | soba-noodle |
@@ -91,6 +94,8 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/gluten` | Recorded strictly: some bottled mirin-style seasonings are made with other grains. | mirin |
 | `fact/gluten` | Recorded strictly: some bought ones are boosted with hydrolysed wheat protein. | fish-sauce |
 | `fact/gluten` | Recorded strictly: some bought ones hold soy sauce, which is brewed with wheat. | green-curry-paste, massaman-curry-paste |
+| `fact/gluten` | Recorded strictly: some brands are made with part wheat flour or fried alongside wheat. | taco-shell, tortilla-chip |
+| `fact/gluten` | Recorded strictly: some brands thicken the sauce with wheat flour. | baked-beans |
 | `fact/gluten` | Recorded strictly: some brands use malt vinegar made from barley. | worcestershire-sauce |
 | `fact/gluten` | Recorded strictly: some fresh sheets are made with wheat starch. | wide-rice-noodle |
 | `fact/gluten` | Recorded strictly: some miso is made with wheat or barley. | miso, red-miso, white-miso |
@@ -108,6 +113,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/lupin` | Some bread is made with lupin flour. | bread, stale-bread |
 | `fact/meat` | A pork fact counts as meat as well. | gelatin |
 | `fact/meat` | A stock of unknown kind is taken to be a meat stock. | stock |
+| `fact/meat` | Recorded strictly: American-style baked beans are often cooked with bacon or salt pork. | baked-beans |
 | `fact/meat` | Recorded strictly: the gelatine in some lighter ones may come from pigs. | sour-cream |
 | `fact/meat` | Recorded strictly: traditional flour tortillas are made with lard. | flour-tortilla |
 | `fact/meat` | Some brands hold beef, pork or chicken extract. | japanese-curry-roux |
@@ -140,19 +146,23 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/milk` | Wine may be cleared with milk protein. | dry-vermouth, madeira, marsala, red-wine, riesling, vin-jaune, white-wine |
 | `fact/molluscs` | Recorded strictly: some are blended with squid or other molluscs. | fish-cake, kamaboko |
 | `fact/mustard` | Often pickled with mustard seed. | cornichons |
+| `fact/mustard` | Recorded strictly: American-style baked beans are often seasoned with mustard. | baked-beans |
 | `fact/mustard` | Recorded strictly: a bought roast chicken may be seasoned with a mix that holds mustard. | cooked-chicken |
 | `fact/mustard` | Recorded strictly: some are spiced with mustard. | okonomiyaki-sauce, tonkatsu-sauce, yakisoba-sauce |
 | `fact/mustard` | Recorded strictly: some brands are spiced with mustard. | worcestershire-sauce |
+| `fact/mustard` | Recorded strictly: some hot sauces are made with mustard. | hot-sauce |
 | `fact/mustard` | Recorded strictly: some ketchups are spiced with mustard. | ketchup |
-| `fact/mustard` | Recorded strictly: some spice blends hold mustard. | chili-powder |
+| `fact/mustard` | Recorded strictly: some spice blends hold mustard. | chili-powder, taco-seasoning |
 | `fact/mustard` | Recorded strictly: tube wasabi is often made with horseradish and mustard. | wasabi |
 | `fact/mustard` | Some curry powders hold mustard. | japanese-curry-roux |
 | `fact/mustard` | Some pickles are spiced with mustard seed. | pickled-cucumber |
 | `fact/mustard` | Spice mixes for sausages often hold mustard. | andouillette |
 | `fact/peanuts` | Oil sold only as vegetable oil may be pressed from peanuts. | oil |
+| `fact/peanuts` | Recorded strictly: some chili oils hold peanuts or are made with peanut oil. | chili-oil |
 | `fact/pork` | It may come from a pig or from a lamb, so the stricter answer is recorded. | caul-fat |
 | `fact/pork` | Most cervelas hold pork, though some are made of beef alone. | cervelas |
 | `fact/pork` | Most gelatin is made from pig skin. | gelatin |
+| `fact/pork` | Recorded strictly: American-style baked beans are often cooked with bacon or salt pork. | baked-beans |
 | `fact/pork` | Recorded strictly: the gelatine in some lighter ones may come from pigs. | sour-cream |
 | `fact/pork` | Recorded strictly: traditional flour tortillas are made with lard. | flour-tortilla |
 | `fact/pork` | Some brands are made with lard or pork extract. | japanese-curry-roux |
@@ -160,6 +170,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/pork` | Traditional sucuk holds no pork, but some bought kinds may blend it in. | sucuk |
 | `fact/sesame` | Many loaves carry sesame seeds. | bread, stale-bread |
 | `fact/sesame` | Recorded strictly: many buns are topped with sesame seeds. | burger-bun |
+| `fact/sesame` | Recorded strictly: many chili oils hold sesame seeds or sesame oil. | chili-oil |
 | `fact/sesame` | Recorded strictly: the blend usually holds sesame seeds. | shichimi |
 | `fact/sesame` | Some brands hold sesame. | japanese-curry-roux |
 | `fact/sesame` | Some pita is brushed with oil or topped with sesame seeds. | pita-bread |
@@ -206,6 +217,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/soy` | Recorded strictly: some brands hold soy sauce. | oyster-sauce, worcestershire-sauce |
 | `fact/soy` | Recorded strictly: some brands hold soybeans. | doubanjiang |
 | `fact/soy` | Recorded strictly: some bread is made with soy flour. | panko |
+| `fact/soy` | Recorded strictly: some chili oils hold fried soybeans or soy sauce. | chili-oil |
 | `fact/soy` | Recorded strictly: some is packed in soybean oil or in a broth that holds soy. | canned-tuna |
 | `fact/soy` | Recorded strictly: some sausages hold soy protein. | italian-sausage |
 | `fact/soy` | Recorded strictly: some sprouts sold under this name are grown from soybeans. | bean-sprout |
@@ -240,10 +252,14 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/sulphites` | Preserved peppercorns may use sulphites; the maker has not been checked. | green-peppercorns |
 | `fact/sulphites` | Preserves are sometimes kept with sulphites. | redcurrant-jelly |
 | `fact/sulphites` | Recorded strictly, as vinegars are often kept with sulphites. | rice-vinegar, white-vinegar |
+| `fact/sulphites` | Recorded strictly: jarred chillies are sometimes kept with sulphites. | pickled-jalapeno |
 | `fact/sulphites` | Recorded strictly: most wines hold sulphites. | shaoxing-wine |
 | `fact/sulphites` | Recorded strictly: pickled foods are often kept with sulphites. | pickled-ginger, umeboshi |
+| `fact/sulphites` | Recorded strictly: some American-style beans are sweetened with molasses, which may hold sulphites. | baked-beans |
+| `fact/sulphites` | Recorded strictly: some bottles are kept with sulphites. | hot-sauce, sriracha |
 | `fact/sulphites` | Recorded strictly: some brands are kept with sulphites. | worcestershire-sauce, yellow-mustard |
 | `fact/sulphites` | Recorded strictly: some fresh sausages are kept with sulphites. | italian-sausage |
+| `fact/sulphites` | Recorded strictly: some jams are made with fruit or syrup kept with sulphites. | jam |
 | `fact/sulphites` | Recorded strictly: some jars are kept with sulphites. | tamarind-paste |
 | `fact/sulphites` | Recorded strictly: some ketchups are kept with sulphites. | ketchup |
 | `fact/sulphites` | Recorded strictly: some sold coconut milk is kept with sulphites. | coconut-milk |
@@ -278,6 +294,7 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/wheat` | Recorded strictly: a bought roast chicken may be seasoned with a mix that holds wheat. | cooked-chicken |
 | `fact/wheat` | Recorded strictly: it is brewed with a wheat starter. | shaoxing-wine |
 | `fact/wheat` | Recorded strictly: many are bound with wheat starch or flour. | fish-cake, kamaboko |
+| `fact/wheat` | Recorded strictly: many blends are thickened with wheat flour. | taco-seasoning |
 | `fact/wheat` | Recorded strictly: many brands thicken it with wheat flour. | oyster-sauce |
 | `fact/wheat` | Recorded strictly: many supermarket corn tortillas are part wheat flour. | corn-tortilla |
 | `fact/wheat` | Recorded strictly: most soba is blended with wheat flour. | soba-noodle |
@@ -285,7 +302,9 @@ The rows below are the strict ones. How strict to be is for the owner to rule, r
 | `fact/wheat` | Recorded strictly: some bottled mirin-style seasonings are made with other grains. | mirin |
 | `fact/wheat` | Recorded strictly: some bought ones are boosted with hydrolysed wheat protein. | fish-sauce |
 | `fact/wheat` | Recorded strictly: some bought ones hold soy sauce, which is brewed with wheat. | green-curry-paste, massaman-curry-paste |
+| `fact/wheat` | Recorded strictly: some brands are made with part wheat flour or fried alongside wheat. | taco-shell, tortilla-chip |
 | `fact/wheat` | Recorded strictly: some brands hold wheat in their flavourings. | worcestershire-sauce |
+| `fact/wheat` | Recorded strictly: some brands thicken the sauce with wheat flour. | baked-beans |
 | `fact/wheat` | Recorded strictly: some fresh sheets are made with wheat starch. | wide-rice-noodle |
 | `fact/wheat` | Recorded strictly: some miso is made with wheat or barley. | miso, red-miso, white-miso |
 | `fact/wheat` | Recorded strictly: some sausages are bound with breadcrumbs. | italian-sausage |

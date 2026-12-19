@@ -1,8 +1,8 @@
 {
   "id": "dish/torta-di-mele",
   "tier": "drafted",
-  "names": {"en": "Torta di mele", "it": "Torta di mele"},
-  "aliases": {"en": ["Italian apple cake", "apple cake", "torta di mele della nonna"]},
+  "names": {"en": "Italian apple cake", "it": "Torta di mele"},
+  "aliases": {"en": ["apple cake", "torta di mele della nonna"]},
   "is": "A plain, moist Italian home cake: eggs and sugar whisked until pale and thick, with milk, melted butter, flour and lemon zest, packed with thin apple slices and more fanned over the top. It is eaten at breakfast or with coffee.",
   "parts": [
     {"id": "apple", "role": "main", "options": ["ingredient/apple"], "optional": false, "tier": "drafted"},
@@ -38,5 +38,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

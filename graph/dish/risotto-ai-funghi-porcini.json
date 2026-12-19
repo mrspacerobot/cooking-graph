@@ -1,7 +1,7 @@
 {
   "id": "dish/risotto-ai-funghi-porcini",
   "tier": "drafted",
-  "names": {"en": "Risotto ai funghi porcini", "fr": "Risotto aux cèpes"},
+  "names": {"en": "Porcini mushroom risotto", "fr": "Risotto aux cèpes", "it": "Risotto ai funghi porcini"},
   "aliases": {"en": ["porcini risotto"]},
   "is": "A northern Italian risotto of short-grained rice cooked with hot stock added a ladle at a time, with porcini mushrooms and the water they were soaked in, and finished off the heat with butter and cheese until it flows like a slow wave.",
   "parts": [
@@ -49,5 +49,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

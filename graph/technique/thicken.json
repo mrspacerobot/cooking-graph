@@ -2,7 +2,10 @@
   "id": "technique/thicken",
   "tier": "drafted",
   "names": {"en": "Thicken", "fr": "Lier"},
-  "aliases": {"en": ["thicken a sauce", "thicken with starch", "thicken with cornstarch"], "fr": ["lier une sauce"]},
+  "aliases": {
+    "en": ["thicken a sauce", "thicken with starch", "thicken with cornstarch", "thicken sauce"],
+    "fr": ["lier une sauce"]
+  },
   "does": "Gives a thin hot liquid more body by stirring in a starch, mixed smooth in a little cold liquid first, and bringing it to a simmer so that the starch swells and the liquid turns glossy and coats a spoon.",
   "intro": {
     "what": "This method thickens hot liquid with starch first dispersed in cold liquid.",

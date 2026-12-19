@@ -1,0 +1,23 @@
+{
+  "id": "dish-probe/chicken-stir-fry",
+  "tier": "drafted",
+  "batch": "familiar-1",
+  "set": "growing",
+  "written_by": "claude-sonnet-5-5",
+  "cuisine": "chinese",
+  "written_for": "stir-frying",
+  "dish": "chicken stir-fry",
+  "also_called": ["chicken and vegetable stir-fry", "chicken stir fry"],
+  "techniques": ["slice", "marinate", "stir fry", "toss", "cook noodles"],
+  "ingredients": [
+    "chicken breast",
+    "pepper",
+    "carrot",
+    "spring onion",
+    "garlic",
+    "ginger",
+    "soy sauce",
+    "vegetable oil",
+    "egg noodle"
+  ]
+}

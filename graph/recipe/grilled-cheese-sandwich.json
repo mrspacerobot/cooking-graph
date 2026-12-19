@@ -1,0 +1,64 @@
+{
+  "id": "recipe/grilled-cheese-sandwich",
+  "tier": "drafted",
+  "names": {"en": "Grilled cheese sandwich"},
+  "aliases": {},
+  "makes": "dish/grilled-cheese-sandwich",
+  "yields": {"value": 4, "unit": "serving"},
+  "ingredients": [
+    {"thing": "ingredient/sandwich-bread", "amount": {"value": 8, "unit": "slice"}, "forms": [], "part": "bread"},
+    {
+      "thing": "ingredient/butter",
+      "amount": {"value": 40, "unit": "gram"},
+      "forms": ["form/room-temperature"],
+      "part": "butter"
+    },
+    {"thing": "ingredient/cheddar", "amount": {"value": 200, "unit": "gram"}, "forms": [], "part": "cheese"}
+  ],
+  "equipment": [
+    "equipment/stovetop", "equipment/frying-pan", "equipment/fish-slice", "equipment/chefs-knife",
+    "equipment/cutting-board"
+  ],
+  "steps": [
+    {
+      "technique": "technique/slice",
+      "works_on": ["ingredient/cheddar"],
+      "with": [],
+      "text": "Cut the {cheese} into thin, even slices.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/spread",
+      "works_on": ["ingredient/sandwich-bread"],
+      "with": ["ingredient/butter"],
+      "text": "Spread the soft {butter} thinly over one side of each slice of {bread}.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/sandwich",
+      "works_on": ["ingredient/sandwich-bread"],
+      "with": ["ingredient/cheddar"],
+      "text": "Lay half of the slices buttered side down and cover them with the {cheese}, keeping it just inside the crusts. Close with the other slices, buttered side up.",
+      "time": null,
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    },
+    {
+      "technique": "technique/pan-fry",
+      "works_on": ["ingredient/sandwich-bread"],
+      "with": [],
+      "text": "Heat a frying pan over a medium-low heat with no fat. Cook the sandwiches in batches, pressing them lightly with a fish slice, until the underside is crisp and deep golden. Turn them and cook the other side until golden and the {cheese} has melted. Cut them in half and serve hot.",
+      "time": {"from": 6, "to": 8, "unit": "minute"},
+      "temperature": null,
+      "safety_points": [],
+      "makes": []
+    }
+  ]
+}

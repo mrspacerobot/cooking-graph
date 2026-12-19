@@ -23,6 +23,7 @@
   "belongs_to": [
     {"thing": "cuisine/spanish", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q2457586", "tier": "sourced"}
   ]

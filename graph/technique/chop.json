@@ -2,7 +2,7 @@
   "id": "technique/chop",
   "tier": "drafted",
   "names": {"en": "Chop", "fr": "Hacher"},
-  "aliases": {"en": ["chop finely", "chop roughly", "hand-chop"]},
+  "aliases": {"en": ["chop finely", "chop roughly", "hand-chop", "chop salad", "chop the salad"]},
   "does": "Cuts food into small, uneven pieces, where the exact shape does not matter.",
   "intro": {
     "what": "Food is cut into small pieces when a precise geometric shape is unnecessary.",
@@ -82,7 +82,8 @@
   "works_on": [
     {"thing": "group/tender-herbs", "tier": "drafted"},
     {"thing": "group/pickles", "tier": "drafted"},
-    {"thing": "ingredient/beef-fillet", "tier": "drafted"}
+    {"thing": "ingredient/beef-fillet", "tier": "drafted"},
+    {"thing": "group/salad-leaves", "tier": "drafted"}
   ],
   "makes": [
     {"thing": "form/chopped", "tier": "drafted"}

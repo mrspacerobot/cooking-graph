@@ -1,10 +1,8 @@
 {
   "id": "dish/spaghetti-al-pomodoro",
   "tier": "drafted",
-  "names": {"en": "Spaghetti al pomodoro e basilico", "it": "spaghetti al pomodoro e basilico"},
-  "aliases": {
-    "en": ["spaghetti al pomodoro", "spaghetti with tomato sauce", "pasta al pomodoro", "tomato and basil pasta"]
-  },
+  "names": {"en": "Spaghetti with tomato sauce", "it": "spaghetti al pomodoro e basilico"},
+  "aliases": {"en": ["spaghetti al pomodoro", "pasta al pomodoro", "tomato and basil pasta"]},
   "is": "Spaghetti finished in a simple tomato sauce: tinned tomatoes simmered in olive oil scented with garlic until thick and sweet, with torn basil stirred in at the end.",
   "parts": [
     {"id": "pasta", "role": "main", "options": ["ingredient/spaghetti"], "optional": false, "tier": "drafted"},
@@ -37,5 +35,6 @@
   "belongs_to": [
     {"thing": "cuisine/italian", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

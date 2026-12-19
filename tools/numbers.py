@@ -78,6 +78,12 @@ def count_parts(things, kinds=("dish", "preparation")):
     return (sum(len(part["options"]) > 1 for part in parts), len(parts))
 
 
+def count_familiar(things):
+    """How many dishes are marked familiar, of all dishes: the dishes a first menu may offer."""
+    dishes = [thing for thing_id, thing in things.items() if thing.kind == "dish"]
+    return sum("familiar" in thing.data for thing in dishes), len(dishes)
+
+
 def count_stand_ins(things):
     rows = [row for thing in things.values() for row in thing.data.get("stands_in_for", [])]
     positive = sum(row["allows"] for row in rows)
@@ -115,6 +121,7 @@ def count(things):
         "parts_with_options": count_parts(things),
         "question_probes": question_probes.counts(question_probes.run(things)),
         "parts_by_kind": {kind: count_parts(things, (kind,)) for kind in ("dish", "preparation")},
+        "familiar_dishes": count_familiar(things),
         "stand_in_statements": count_stand_ins(things),
         "swap_gaps": swap_gaps.counts(things),
         "safety_probes": safety_probes.counts(safety_probes.run(things)),
@@ -186,6 +193,7 @@ def render(counts, model, words):
     lines.append("Parts with more than one option: %s" % probes.as_share(counts["parts_with_options"]))
     for kind, pair in counts["parts_by_kind"].items():
         lines.append("%s parts with more than one option: %s" % (kind.capitalize(), probes.as_share(pair)))
+    lines.append("Dishes marked familiar: %s" % probes.as_share(counts["familiar_dishes"]))
     stand_ins = counts["stand_in_statements"]
     lines.append("Stand-in statements: %d positive, %d exclusion-only" % (stand_ins["positive"], stand_ins["exclusion_only"]))
     gaps = counts["swap_gaps"]

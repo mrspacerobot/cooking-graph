@@ -42,6 +42,7 @@
   "belongs_to": [
     {"thing": "cuisine/provencal", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": [
     {"source": "source/wikidata", "id": "Q183095", "tier": "sourced"}
   ]

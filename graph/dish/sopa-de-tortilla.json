@@ -1,8 +1,8 @@
 {
   "id": "dish/sopa-de-tortilla",
   "tier": "drafted",
-  "names": {"en": "Sopa de tortilla", "es": "Sopa de tortilla"},
-  "aliases": {"en": ["tortilla soup", "sopa azteca", "Mexican tortilla soup"]},
+  "names": {"en": "Tortilla soup", "es": "Sopa de tortilla"},
+  "aliases": {"en": ["sopa azteca", "Mexican tortilla soup"]},
   "is": "A tomato and dried chilli soup from central Mexico: a blended base of tomato, onion, garlic and chilli fried in hot oil, simmered with stock, and served over crisp fried tortilla strips with avocado, fresh cheese, coriander and lime.",
   "parts": [
     {
@@ -65,5 +65,6 @@
   "belongs_to": [
     {"thing": "cuisine/mexican", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

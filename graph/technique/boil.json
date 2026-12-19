@@ -2,7 +2,10 @@
   "id": "technique/boil",
   "tier": "drafted",
   "names": {"en": "Boil", "fr": "Bouillir"},
-  "aliases": {"en": ["boil in salted water", "cook in boiling water"], "fr": ["cuire à l'anglaise"]},
+  "aliases": {
+    "en": ["boil in salted water", "cook in boiling water", "boil potato", "boil potatoes"],
+    "fr": ["cuire à l'anglaise"]
+  },
   "does": "Cooks food in plenty of fast-bubbling salted water, so that it is done quickly and evenly.",
   "intro": {
     "what": "Food cooks in a large pot of actively bubbling water.",

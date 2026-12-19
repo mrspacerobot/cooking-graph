@@ -22,7 +22,17 @@
     ],
     "note": null
   },
-  "stands_in_for": [],
+  "stands_in_for": [
+    {
+      "thing": "ingredient/jam",
+      "allows": true,
+      "when": [],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "It is clear, smooth and sharper, with no pieces of fruit.",
+      "tier": "drafted"
+    }
+  ],
   "in_pantry_of": [],
   "same_as": []
 }

@@ -1,0 +1,72 @@
+{
+  "id": "dish/minestrone",
+  "tier": "drafted",
+  "names": {"en": "Minestrone", "it": "Minestrone"},
+  "aliases": {"en": ["Italian vegetable soup", "minestrone soup"], "it": ["minestrone di verdure"]},
+  "is": "A thick Italian soup of vegetables simmered in stock on a soffritto, with tomatoes, white beans, greens and small pasta cooked in at the end. It changes with the season and whatever is in the kitchen, and is finished with olive oil and Parmesan.",
+  "parts": [
+    {"id": "pancetta", "role": "fat", "options": ["ingredient/pancetta"], "optional": true, "tier": "drafted"},
+    {"id": "soffritto", "role": "aromatic", "options": ["preparation/soffritto"], "optional": false, "tier": "drafted"},
+    {"id": "garlic", "role": "aromatic", "options": ["ingredient/garlic"], "optional": false, "tier": "drafted"},
+    {"id": "potato", "role": "main", "options": ["ingredient/potato"], "optional": false, "tier": "drafted"},
+    {"id": "courgette", "role": "main", "options": ["ingredient/courgette"], "optional": false, "tier": "drafted"},
+    {"id": "green-beans", "role": "main", "options": ["ingredient/green-beans"], "optional": true, "tier": "drafted"},
+    {
+      "id": "tomatoes",
+      "role": "base",
+      "options": ["ingredient/tinned-tomatoes", "ingredient/tomato"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "stock",
+      "role": "liquid",
+      "options": ["ingredient/vegetable-stock", "ingredient/stock", "ingredient/chicken-stock"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "rind", "role": "aromatic", "options": ["ingredient/parmesan-rind"], "optional": true, "tier": "drafted"},
+    {
+      "id": "beans",
+      "role": "main",
+      "options": ["ingredient/white-beans", "ingredient/borlotti-bean"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {
+      "id": "greens",
+      "role": "main",
+      "options": ["ingredient/cavolo-nero", "ingredient/cabbage"],
+      "optional": true,
+      "tier": "drafted"
+    },
+    {
+      "id": "pasta",
+      "role": "main",
+      "options": ["ingredient/small-pasta", "ingredient/ditalini"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "salt", "role": "seasoning", "options": ["ingredient/salt"], "optional": false, "tier": "drafted"},
+    {
+      "id": "black-pepper",
+      "role": "seasoning",
+      "options": ["ingredient/black-pepper"],
+      "optional": false,
+      "tier": "drafted"
+    },
+    {"id": "basil", "role": "garnish", "options": ["ingredient/basil"], "optional": true, "tier": "drafted"},
+    {"id": "oil", "role": "fat", "options": ["ingredient/olive-oil"], "optional": false, "tier": "drafted"},
+    {"id": "cheese", "role": "topping", "options": ["ingredient/parmesan"], "optional": true, "tier": "drafted"}
+  ],
+  "teaches": [
+    {"thing": "technique/make-a-soffritto", "tier": "drafted"},
+    {"thing": "technique/simmer", "tier": "drafted"},
+    {"thing": "technique/cook-pasta-in-broth", "tier": "drafted"}
+  ],
+  "belongs_to": [
+    {"thing": "cuisine/italian", "tier": "drafted"}
+  ],
+  "familiar": {"value": true, "tier": "drafted"},
+  "same_as": []
+}

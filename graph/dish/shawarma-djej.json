@@ -1,8 +1,8 @@
 {
   "id": "dish/shawarma-djej",
   "tier": "drafted",
-  "names": {"en": "Shawarma djej", "fr": "Chawarma au poulet", "ar": "شاورما دجاج", "ar-Latn": "Shawarma djej"},
-  "aliases": {"en": ["homemade chicken shawarma", "chicken shawarma", "shawarma", "chicken shawarma wrap"]},
+  "names": {"en": "Chicken shawarma", "fr": "Chawarma au poulet", "ar": "شاورما دجاج", "ar-Latn": "Shawarma djej"},
+  "aliases": {"en": ["homemade chicken shawarma", "shawarma", "chicken shawarma wrap"]},
   "is": "Home chicken shawarma: chicken thighs marinated in yogurt, garlic, lemon and baharat, roasted hot until charred at the edges, sliced thin and rolled in flatbread with toum, tomato and pickles.",
   "parts": [
     {
@@ -64,5 +64,6 @@
   "belongs_to": [
     {"thing": "cuisine/lebanese", "tier": "drafted"}
   ],
+  "familiar": {"value": true, "tier": "drafted"},
   "same_as": []
 }

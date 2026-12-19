@@ -2,7 +2,7 @@
   "id": "technique/chill",
   "tier": "drafted",
   "names": {"en": "Chill", "fr": "Refroidir"},
-  "aliases": {"en": ["cool", "cool down", "cool quickly"]},
+  "aliases": {"en": ["cool", "cool down", "cool quickly", "cool rice"]},
   "does": "Brings hot food down to the cold of the fridge quickly, so that it keeps well and so that a cold dish is truly cold.",
   "intro": {
     "what": "Food is cooled in shallow containers, with an iced-water bath assisting the temperature change.",
@@ -81,7 +81,8 @@
     {"thing": "group/sauces", "tier": "drafted"},
     {"thing": "group/vegetables", "tier": "drafted"},
     {"thing": "group/fish-and-shellfish", "tier": "drafted"},
-    {"thing": "group/firm-fruits", "tier": "drafted"}
+    {"thing": "group/firm-fruits", "tier": "drafted"},
+    {"thing": "ingredient/cooked-rice", "tier": "drafted"}
   ],
   "makes": [],
   "needs": [

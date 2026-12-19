@@ -1,7 +1,7 @@
 {
   "id": "recipe/pasta-al-forno",
   "tier": "drafted",
-  "names": {"en": "Pasta al forno", "it": "pasta al forno"},
+  "names": {"en": "Pasta bake", "it": "pasta al forno"},
   "aliases": {},
   "makes": "dish/pasta-al-forno",
   "yields": {"value": 4, "unit": "serving"},

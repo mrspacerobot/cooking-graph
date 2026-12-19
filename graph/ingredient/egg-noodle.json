@@ -1,0 +1,44 @@
+{
+  "id": "ingredient/egg-noodle",
+  "tier": "drafted",
+  "names": {"en": "Egg noodle"},
+  "aliases": {"en": ["egg noodles", "Chinese egg noodles", "egg noodle nests"]},
+  "plurals": {"en": "Egg noodles"},
+  "uncountable": false,
+  "is_a": [],
+  "part_of": [],
+  "groups": [
+    {"thing": "group/noodles", "tier": "drafted"}
+  ],
+  "forms": [],
+  "behaviour": "A thin, springy noodle of wheat flour and egg, sold dried in nests or fresh. It softens quickly in boiling water, and once drained and rinsed it fries in a wok without clumping and takes up the sauce.",
+  "safety": {
+    "state": "unverified",
+    "contains": [
+      {"fact": "fact/wheat", "basis": "It is made of wheat flour.", "certain": true},
+      {"fact": "fact/gluten", "basis": "It is made of wheat flour.", "certain": true},
+      {"fact": "fact/egg", "basis": "It is made with egg.", "certain": true}
+    ],
+    "free_of": [
+      "fact/alcohol", "fact/animal-product", "fact/buckwheat", "fact/celery", "fact/crustaceans", "fact/fish",
+      "fact/lupin", "fact/meat", "fact/milk", "fact/molluscs", "fact/mustard", "fact/peanuts", "fact/pork",
+      "fact/sesame", "fact/slaughter-product", "fact/soy", "fact/sulphites", "fact/tree-nuts"
+    ],
+    "note": null
+  },
+  "stands_in_for": [
+    {
+      "thing": "ingredient/yakisoba-noodle",
+      "allows": true,
+      "when": ["technique/fry-noodles-in-sauce"],
+      "not_when": [],
+      "ratio": null,
+      "caveat": "Boil them until just tender, then rinse and drain them well before frying.",
+      "tier": "drafted"
+    }
+  ],
+  "in_pantry_of": [
+    {"thing": "cuisine/chinese", "tier": "drafted"}
+  ],
+  "same_as": []
+}

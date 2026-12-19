@@ -1,7 +1,7 @@
 {
   "id": "recipe/shawarma-djej",
   "tier": "drafted",
-  "names": {"en": "Shawarma djej", "ar": "شاورما دجاج", "ar-Latn": "Shawarma djej"},
+  "names": {"en": "Chicken shawarma", "ar": "شاورما دجاج", "ar-Latn": "Shawarma djej"},
   "aliases": {},
   "makes": "dish/shawarma-djej",
   "yields": {"value": 4, "unit": "serving"},

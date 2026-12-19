@@ -1,7 +1,7 @@
 {
   "id": "recipe/pommes-puree",
   "tier": "drafted",
-  "names": {"en": "Pommes purée", "fr": "Pommes purée"},
+  "names": {"en": "Creamy mashed potatoes", "fr": "Pommes purée"},
   "aliases": {},
   "makes": "dish/pommes-puree",
   "yields": {"value": 4, "unit": "serving"},

@@ -1,7 +1,7 @@
 {
   "id": "recipe/spaghetti-al-pomodoro",
   "tier": "drafted",
-  "names": {"en": "Spaghetti al pomodoro e basilico", "it": "spaghetti al pomodoro e basilico"},
+  "names": {"en": "Spaghetti with tomato sauce", "it": "spaghetti al pomodoro e basilico"},
   "aliases": {},
   "makes": "dish/spaghetti-al-pomodoro",
   "yields": {"value": 4, "unit": "serving"},
